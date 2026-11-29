@@ -1,8 +1,96 @@
 {
-  "updatedAt": "2026-11-28T20:27:58.968Z",
+  "updatedAt": "2026-11-29T01:32:58.421Z",
   "count": 150,
-  "translatedCount": 150,
+  "translatedCount": 142,
   "items": [
+    {
+      "id": "worldnews:79436",
+      "titleOriginal": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "url": "https://www.yahoo.com/news/articles/iran-used-starlink-attacks-us-232701117.html",
+      "lang": "en",
+      "publishedAt": "2026-11-29T01:14:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79435",
+      "titleOriginal": "Sweden's Saab lands $492 million radar order from Ukraine",
+      "url": "https://www.reuters.com/business/aerospace-defense/swedens-saab-lands-492-million-radar-order-ukraine-2026-11-28/",
+      "lang": "en",
+      "publishedAt": "2026-11-29T00:29:17.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Sweden's Saab lands $492 million radar order from Ukraine",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79434",
+      "titleOriginal": "Russia Extends Jet Fuel Export Ban as Ukrainian Strikes Hit Refineries",
+      "url": "https://www.kyivpost.com/post/91444",
+      "lang": "en",
+      "publishedAt": "2026-11-28T23:09:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Russia Extends Jet Fuel Export Ban as Ukrainian Strikes Hit Refineries",
+      "translated": false
+    },
+    {
+      "id": "sciencealert:92388",
+      "titleOriginal": "Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis",
+      "url": "https://www.sciencealert.com/breakthrough-that-restores-aging-joints-may-help-treat-osteoarthritis",
+      "lang": "en",
+      "publishedAt": "2026-11-28T22:00:27.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79433",
+      "titleOriginal": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+      "lang": "en",
+      "publishedAt": "2026-11-28T21:44:21.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "translated": false
+    },
+    {
+      "id": "theverge_news:10590",
+      "titleOriginal": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://telegra.ph/Govees-smart-outdoor-lights-are-30-percent-off-just-in-time-11-28",
+      "lang": "en",
+      "publishedAt": "2026-11-28T21:18:22.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79432",
+      "titleOriginal": "By Putin’s Own Logic, Russia Should Belong to Mongolia, Lukashenko Says",
+      "url": "https://united24media.com/war-in-ukraine/by-putins-own-logic-russia-should-belong-to-mongolia-lukashenko-says-24799",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:59:31.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "By Putin’s Own Logic, Russia Should Belong to Mongolia, Lukashenko Says",
+      "translated": false
+    },
+    {
+      "id": "sciencealert:92387",
+      "titleOriginal": "Putting Strain on Your Bones May Help You Live Longer, Study in Mice Suggests",
+      "url": "https://www.sciencealert.com/putting-strain-on-your-bones-may-help-you-live-longer-study-in-mice-suggests",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:30:31.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "Putting Strain on Your Bones May Help You Live Longer, Study in Mice Suggests",
+      "translated": false
+    },
     {
       "id": "theverge_news:10589",
       "titleOriginal": "A tech girlie’s Black Friday guide to fabulous nails",
@@ -1563,94 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "유럽에서 발생한 러시아의 사보타주 사건이 1년 새 16% 증가했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46208",
-      "titleOriginal": "lrm;NEW: NATO jets scrambled after drone enters Latvian airspace",
-      "url": "https://insiderpaper.com/nato-jets-scrambled-after-drone-enters-latvian-airspace/",
-      "lang": "en",
-      "publishedAt": "2026-11-27T13:20:09.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 드론이 라트비아 영공에 진입하자 나토 전투기가 긴급 출격",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79394",
-      "titleOriginal": "Taliban strips Afghan women of their names, replacing them with 'granny or goat'",
-      "url": "https://www.lbc.co.uk/article/taliban-strips-afghan-women-of-their-names-replacing-them-with-granny-or-goat-5Hjdnbg_2/",
-      "lang": "en",
-      "publishedAt": "2026-11-27T13:19:31.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "탈레반, 아프가니스탄 여성들의 이름을 '할머니'나 '염소'로 대체",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10552",
-      "titleOriginal": "Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending",
-      "url": "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-      "lang": "en",
-      "publishedAt": "2026-11-27T13:03:21.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Grand Theft Auto VI는 다른 종류의 GTA이기 때문에 다른 종류의 엔딩이 필요했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79393",
-      "titleOriginal": "AfD co-leader calls for parts of Ukraine to be ceded to Russia and accuses Kyiv of attacking its own citizens",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/27/8064946/",
-      "lang": "en",
-      "publishedAt": "2026-11-27T12:49:26.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "독일 대안당(AfD) 공동 대표, 우크라이나 일부 지역을 러시아에 양도할 것을 촉구하고 키이우가 자국 시민을 공격했다고 비난",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20626",
-      "titleOriginal": "General Cherry's Bullet interceptor drone destroyed 1,200 Shaheds in a month, the second most of any weapon. Its share of interceptor sales on Brave1 Market rose from 14.65% in September to 36.75% in November. General Cherry still leads dro",
-      "url": "https://t.me/wartranslated/20626",
-      "lang": "en",
-      "publishedAt": "2026-11-27T12:37:35.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "General Cherry의 Bullet 요격 드론은 한 달 동안 샤헤드 1,200대를 격추했으며, 이는 모든 무기 중 두 번째로 많은 수치입니다. Brave1 마켓에서 이 드론의 요격기 판매 비중은 9월 14.65%에서 11월 36.75%로 증가했습니다. General Cherry는 ",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10551",
-      "titleOriginal": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday",
-      "url": "https://telegra.ph/Some-of-our-favorite-Sony-LG-and-TCL-TVs-are-over-50-perce-11-27",
-      "lang": "en",
-      "publishedAt": "2026-11-27T12:33:48.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "저희가 좋아하는 소니, LG, TCL TV 중 일부가 블랙프라이데이를 맞아 50% 이상 할인됩니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46207",
-      "titleOriginal": "lrm;NEW: Fleeing murder suspect crashes into elephant in Sri Lanka",
-      "url": "https://insiderpaper.com/fleeing-murder-suspect-crashes-into-elephant-in-sri-lanka",
-      "lang": "en",
-      "publishedAt": "2026-11-27T12:31:16.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;새 소식: 살인 용의자가 도주하다 스리랑카에서 코끼리와 충돌",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92375",
-      "titleOriginal": "Physicist Finds a Mathematical Way to Make Wormholes Safe For Human Travel",
-      "url": "https://www.sciencealert.com/physicist-finds-a-mathematical-way-to-make-wormholes-safe-for-human-travel",
-      "lang": "en",
-      "publishedAt": "2026-11-27T12:09:11.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "물리학자가 인간의 이동을 위해 웜홀을 안전하게 만드는 수학적 방법을 발견했습니다",
       "translated": true
     }
   ]
