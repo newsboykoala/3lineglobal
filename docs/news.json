@@ -1,8 +1,415 @@
 {
-  "updatedAt": "2026-12-04T17:44:38.614Z",
+  "updatedAt": "2026-12-05T00:40:54.117Z",
   "count": 150,
-  "translatedCount": 125,
+  "translatedCount": 149,
   "items": [
+    {
+      "id": "liveuamap:12768",
+      "titleOriginal": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued, two sources told CNN. An unmanned naval vessel was the first to reach the pilot in the water. The cause of the crash remains unclear, but initial indicati",
+      "url": "https://iran.liveuamap.com/en/2026/4-december-23-a-us-f16-fighter-jet-crashed-near-the-strait",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:17:23.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미국 F-16 전투기가 호르무즈 해협 근처에서 추락했으며 조종사는 구조되었다고 두 명의 소식통이 CNN에 전했습니다. 무인 해군 함정이 물에 빠진 조종사에게 가장 먼저 도착했습니다. 추락 원인은 아직 명확하지 않지만, 초기 정황에 따르면..",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46385",
+      "titleOriginal": "JUST IN - Economist Peter Schiff warns Bitcoin could crash to as low as $1,000, urging holders to sell before suffering further losses.",
+      "url": "https://t.me/insiderpaper/46385",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:16:35.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "방금 입수 - 경제학자 피터 시프가 비트코인이 1,000달러까지 폭락할 수 있다고 경고하며, 추가 손실을 입기 전에 비트코인을 매도하라고 촉구했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22336",
+      "titleOriginal": "NOW - Fox News hosts push for Trump to resume a military campaign against Iran after U.S. F-16 shot down near Iran.",
+      "url": "https://t.me/disclosetv/22336",
+      "lang": "en",
+      "publishedAt": "2026-12-04T23:52:14.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 폭스뉴스의 진행자들이 미국 F-16 전투기가 이란 근처에서 격추된 후 트럼프 대통령에게 이란에 대한 군사 작전을 재개하라고 촉구하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10735",
+      "titleOriginal": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "lang": "en",
+      "publishedAt": "2026-12-04T23:33:03.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Chamberlain은 귀하의 데이터에 대한 영구적인 사용 권한을 부여받으며, 이를 AI 학습에 사용할 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22335",
+      "titleOriginal": "JUST IN - U.S. Air Force F-16 shot down by a surface-to-air missile near the Strait of Hormuz — WaPo",
+      "url": "https://t.me/disclosetv/22335",
+      "lang": "en",
+      "publishedAt": "2026-12-04T23:20:52.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 호르무즈 해협 인근에서 미 공군 F-16이 지대공 미사일에 격추됨 — 워싱턴 포스트",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10734",
+      "titleOriginal": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:58:26.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "TSMC, 애리조나주에 다섯 번째 반도체 공장 착공",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10733",
+      "titleOriginal": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:58:25.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "약물은 모든 사람에게 좋은 것이 아닙니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46384",
+      "titleOriginal": "NEW: China attempted to shoot down a missile launched from Earth using a weapon fired from an orbiting satellite in October, Reuters reports.",
+      "url": "https://t.me/insiderpaper/46384",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:04:35.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "새로운 소식: 로이터 통신은 중국이 10월에 궤도 위성을 이용해 발사한 무기로 지상에서 발사된 미사일을 격추하려 시도했다고 보도했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22334",
+      "titleOriginal": "JUST IN - Nvidia board probes CEO Jensen Huang.",
+      "url": "https://t.me/disclosetv/22334",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:57:26.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - 엔비디아 이사회가 젠슨 황 CEO를 조사하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10732",
+      "titleOriginal": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:43:03.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "전 NASA 계약업체 직원이 도난당한 로버 바퀴를 페이스북에서 판매하려 했다고 시인했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20815",
+      "titleOriginal": "Several Russian regions are under Ukrainian drone attack right now. Occupied Crimea and Krasnodar Krai in particular are facing a massive drone assault that is still underway.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:14:27.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 여러 러시아 지역이 우크라이나 드론 공격을 받고 있습니다. 특히 점령된 크림반도와 크라스노다르 크라이는 여전히 진행 중인 대규모 드론 공격에 직면해 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92449",
+      "titleOriginal": "The Evolution of The Human Skull May Have Been Very Different to What You Heard",
+      "url": "https://www.sciencealert.com/the-evolution-of-the-human-skull-may-have-been-very-different-to-what-you-heard",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:07:28.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "인간 두개골의 진화는 우리가 알고 있는 것과 매우 달랐을 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22333",
+      "titleOriginal": "NEW - Trump says super intelligence \"might be too super.\"",
+      "url": "https://t.me/disclosetv/22333",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:04:33.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 트럼프 대통령, 초지능이 \"너무나 초월적일 수 있다\"고 말해",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46383",
+      "titleOriginal": "BREAKING: Hackers tied to China were ‌likely behind several recent intrusions into US government computer ⁠systems, including sensitive CIA and FBI networks, using an advanced AI hacking tool, The ‌New ⁠York Times reported on Friday, citing",
+      "url": "https://t.me/insiderpaper/46383",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:52:25.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 뉴욕타임스는 금요일에 다음과 같은 내용을 인용하여 보도했습니다. 중국과 연계된 해커들이 최근 미국 정부 컴퓨터 시스템, 특히 민감한 CIA 및 FBI 네트워크에 대한 여러 차례의 침입을 시도했으며, 이 과정에서 고급 AI 해킹 도구를 사용한 것으로 추정됩니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22332",
+      "titleOriginal": "JUST IN - Chinese hackers most likely behind recent intrusions into U.S. government computer systems, including the CIA and the FBI.",
+      "url": "https://www.disclose.tv/id/wi09oofw8c/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:45:18.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 최근 CIA와 FBI를 포함한 미국 정부 컴퓨터 시스템에 대한 침입 배후에 중국 해커들이 있을 가능성이 높습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79579",
+      "titleOriginal": "Russia, Belarus Claim NATO Threatens Their Security in Joint Statement",
+      "url": "https://www.kyivpost.com/post/92104",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:39:33.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아와 벨라루스, 공동 성명에서 나토가 자국 안보를 위협한다고 주장",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20814",
+      "titleOriginal": "Trump says that after he leaves the presidency, he may become a builder.",
+      "url": "https://t.me/wartranslated/20814",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:38:27.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "트럼프는 대통령직을 떠난 후 건설업자가 될 수도 있다고 말합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79578",
+      "titleOriginal": "The UK and France have issued a joint condemnation of Russia's allegations of a leaked call between the two leaders, describing Moscow's actions as \"a new low for the Kremlin\", the two countries denied the call had taken place between both ",
+      "url": "https://www.bbc.com/news/articles/ck987p066nllo",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:24:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "영국과 프랑스가 양국 정상 간 통화 내용 유출에 대한 러시아의 주장을 공동으로 비난하며 모스크바의 행위를 \"크렘린궁의 새로운 저열한 행위\"라고 규정했다. 양국은 두 정상 간 통화가 이뤄진 적이 없다고 부인했다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79577",
+      "titleOriginal": "Trump says it's up to Poland whether to shoot down Russian missiles",
+      "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:59:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, 러시아 미사일 격추 여부는 폴란드에 달려 있다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22331",
+      "titleOriginal": "JUST IN - Supreme Court clears way for Fort Hood shooter Nidal Hasan's firing squad execution Saturday.",
+      "url": "https://www.disclose.tv/id/b1h6tgvnsi/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:40:18.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - 대법원이 포트 후드 총격범 니달 하산의 총살형 집행을 오는 토요일로 확정했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79576",
+      "titleOriginal": "China fired satellite weapon at missile in unprecedented space test, sources say",
+      "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:29:37.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "정보통에 따르면 중국이 전례 없는 우주 실험에서 미사일에 위성 무기를 발사했다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10731",
+      "titleOriginal": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:27:51.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "The Verge의 2026년 연말연시 선물 가이드",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22330",
+      "titleOriginal": "JUST IN - Pentagon prepares to expand U.S. military presence in Venezuela.",
+      "url": "https://www.disclose.tv/id/7nkqhirs5m/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:21:01.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 미 국방부가 베네수엘라 내 미군 주둔을 확대할 준비를 하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22329",
+      "titleOriginal": "NEW - X is the only big social app Americans are spending way more time on this year.",
+      "url": "https://x.com/disclosetv",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:15:15.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - X는 올해 미국인들이 훨씬 더 많은 시간을 보내는 유일한 대형 소셜 앱입니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22328",
+      "titleOriginal": "JUST IN - Bitcoin crashes below $49,000 amid crypto sell-off.",
+      "url": "https://t.me/disclosetv/22328",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:02:37.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수 - 암호화폐 매도세 속 비트코인 가격이 49,000달러 아래로 폭락했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22327",
+      "titleOriginal": "JUST IN - NATO simulates massive co-ordinated cyber attack on power, transport and government systems across Europe.",
+      "url": "https://www.disclose.tv/id/55wf3se4dd/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:56:42.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - 나토(NATO)가 유럽 전역의 전력, 교통 및 정부 시스템에 대한 대규모 조직적 사이버 공격을 시뮬레이션했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20813",
+      "titleOriginal": "Putin's side confirms he will not attend the G20 summit, and Lavrov will represent Russia there.",
+      "url": "https://t.me/wartranslated/20813",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:53:28.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "푸틴 대통령 측은 그가 G20 정상회의에 참석하지 않을 것이며, 라브로프 장관이 러시아를 대표할 것이라고 확인했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10730",
+      "titleOriginal": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:48:13.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "트럼프는 젠슨 황에 대해 말을 바꾸고 있는 것일까요? 아니면 그렇지 않을까요?",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20812",
+      "titleOriginal": "Russian media and Z-bloggers report an emergency with serious consequences at the RFNC-VNIIEF nuclear center in Sarov on the evening of December 3. It happened at a production site during planned work. Russian authorities allegedly say ther",
+      "url": "https://t.me/wartranslated/20812",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:40:36.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 언론과 Z-블로거들은 12월 3일 저녁 사로프의 RFNC-VNIIEF 핵시설에서 심각한 결과를 초래한 비상사태가 발생했다고 보도했습니다. 이 사건은 계획된 작업 중 생산 현장에서 발생했습니다. 러시아 당국은 다음과 같이 밝혔다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20811",
+      "titleOriginal": "Ukrainian drones are carrying out a massive attack on the port of Temryuk in Krasnodar region tonight. Numerous explosions were heard over the site.",
+      "url": "https://t.me/wartranslated/20811",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:39:32.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "오늘 밤 우크라이나 드론이 크라스노다르 지역의 템류크 항에 대한 대규모 공격을 감행하고 있습니다. 현장 위로 수많은 폭발음이 들렸습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22326",
+      "titleOriginal": "JUST IN - John Bolton sentenced to 6 months in prison for retaining classified information.",
+      "url": "https://www.disclose.tv/id/pbfw1aygbr/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:37:32.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 존 볼턴, 기밀 정보 유출 혐의로 징역 6개월 선고",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20810",
+      "titleOriginal": "Zelensky says Russia refused proposals to ensure the safety of seaborne exports. Partners suggested that Ukraine and Russia vouch to each other for shipping security. Ukrainian exports could feed dozens of countries as early as this winter ",
+      "url": "https://t.me/wartranslated/20810",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:32:50.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "젤렌스키 대통령은 러시아가 해상 수출의 안전을 보장하자는 제안을 거부했다고 밝혔습니다. 우크라이나와 러시아가 서로에게 해상 운송의 안전을 보장할 것을 파트너들이 제안했습니다. 우크라이나의 수출품은 이르면 올겨울부터 수십 개국에 식량을 공급할 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46382",
+      "titleOriginal": "BREAKING: Former National security adviser John Bolton is sentenced to 6 months in prison for mishandling classified information.",
+      "url": "https://t.me/insiderpaper/46382",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:30:55.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 전 국가안보보좌관 존 볼턴이 기밀 정보 취급 부주의로 징역 6개월을 선고받았습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79575",
+      "titleOriginal": "Operation ‘Whale’: Ukrainian Defense Forces Liberated Another 16 Settlements in Oleksandrivka Sector",
+      "url": "https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:29:30.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "고래' 작전: 우크라이나 방위군, 올렉산드리브카 섹터에서 16개 마을 추가로 해방",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20808",
+      "titleOriginal": "Three-story residential building partly collapsed in Ryazan Oblast after a series of explosions overnight on December 1, 13 km from Dyagilevo airbase, home of Russian strategic aviation. Locals say a military plane may have crashed. Propaga",
+      "url": "https://t.me/wartranslated/20808",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:18:22.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "12월 1일 밤, 러시아 전략 항공의 본거지인 댜길레보 공군기지에서 13km 떨어진 랴잔주에서 연쇄 폭발이 발생한 후 3층짜리 주거용 건물이 부분적으로 붕괴되었습니다. 현지 주민들은 군용기가 추락했을 수 있다고 말합니다. Propaga",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22325",
+      "titleOriginal": "JUST IN - WEF board unanimously elects outgoing ECB chief Lagarde as its next chair. WEF co-chairs Larry Fink and André Hoffmann called Christine Lagarde \"an extraordinary leader.\"",
+      "url": "https://www.disclose.tv/id/zpgmkhcrc9/",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:06:47.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 세계경제포럼(WEF) 이사회가 만장일치로 퇴임을 앞둔 라가르드 유럽중앙은행(ECB) 총재를 차기 의장으로 선출했습니다. WEF 공동 의장인 래리 핑크(Larry Fink)와 안드레 호프만(André Hoffmann)은 크리스틴 라가르드를 \"탁월한 리더\"라고 평가했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10729",
+      "titleOriginal": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://telegra.ph/Apples-latest-entry-level-AirPods-are-on-sale-for-just-99-12-04-2",
+      "lang": "en",
+      "publishedAt": "2026-12-04T17:57:46.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Apple의 최신 보급형 AirPods가 오늘 단돈 $99에 판매됩니다",
+      "translated": true
+    },
     {
       "id": "disclosetv:22324",
       "titleOriginal": "NEW - Smoking marijuana linked to testicular tumors, World Health Organization cancer agency finds, classifying cannabis smoking as \"probably carcinogenic.\"",
@@ -309,17 +716,6 @@
       "source": "ScienceAlert",
       "region": "과학",
       "title": "인간은 역사상 두 번째로 빠른 속도의 대량 멸종을 초래하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20805",
-      "titleOriginal": "Russian media and Z-bloggers report an emergency with serious consequences at the RFNC-VNIIEF nuclear center in Sarov on the evening of December 3. It happened at a production site during planned work. Russian authorities allegedly say ther",
-      "url": "https://t.me/wartranslated/20805",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:51:06.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아 언론과 Z-블로거들은 12월 3일 저녁 사로프의 RFNC-VNIIEF 핵시설에서 심각한 결과를 초래한 비상사태가 발생했다고 보도했습니다. 이 사고는 계획된 작업 중 생산 현장에서 발생했습니다. 러시아 당국은 다음과 같이 밝혔다고 합니다",
       "translated": true
     },
     {
@@ -660,8 +1056,8 @@
       "publishedAt": "2026-12-04T09:54:21.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "BBC News - Five dead in serious incident at Russian nuclear centre - officials",
-      "translated": false
+      "title": "BBC 뉴스 - 러시아 핵 시설에서 발생한 심각한 사고로 5명 사망 - 관계자",
+      "translated": true
     },
     {
       "id": "sciencealert:92443",
@@ -671,8 +1067,8 @@
       "publishedAt": "2026-12-04T09:29:06.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Popular Longevity Supplement May Have an Unexpected Effect on The Brain, Study Finds",
-      "translated": false
+      "title": "연구 결과에 따르면, 인기 있는 장수 보조제가 뇌에 예상치 못한 영향을 미칠 수 있다고 합니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46368",
@@ -682,8 +1078,8 @@
       "publishedAt": "2026-12-04T09:26:33.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Fire at Russian nuclear research centre, 5 employees dead",
-      "translated": false
+      "title": "속보: 러시아 핵 연구 센터에서 화재 발생, 직원 5명 사망",
+      "translated": true
     },
     {
       "id": "liveuamap:12761",
@@ -693,8 +1089,8 @@
       "publishedAt": "2026-12-04T09:23:28.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Saudi Civil Defense: An alert has been issued through the National Early Warning Platform for Emergencies in Sharurah Governorate, warning of a potential danger and urging residents to follow safety instructions. https://yemen.liveuamap.com",
-      "translated": false
+      "title": "사우디아라비아 민방위청: 샤루라 주에 잠재적 위험이 있을 수 있다는 경고와 함께 주민들에게 안전 지침을 따르도록 촉구하는 경보가 국가 긴급 조기 경보 플랫폼을 통해 발령되었습니다. https://yemen.liveuamap.com",
+      "translated": true
     },
     {
       "id": "liveuamap:12760",
@@ -704,8 +1100,8 @@
       "publishedAt": "2026-12-04T09:22:05.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy: Three oil tankers exploded after striking naval mines in the Strait of Hormuz, while two other tankers returned to the Persian Gulf. https://iran.liveuamap.com/en/2026/4-december-08-iran",
-      "translated": false
+      "title": "이란 이슬람혁명수비대(IRGC) 해군: 호르무즈 해협에서 기뢰에 부딪힌 유조선 3척이 폭발했으며, 다른 유조선 2척은 페르시아만으로 돌아갔습니다. https://iran.liveuamap.com/en/2026/4-december-08-iran",
+      "translated": true
     },
     {
       "id": "disclosetv:22320",
@@ -715,8 +1111,8 @@
       "publishedAt": "2026-12-04T09:16:40.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NEW - Half of young Americans view Israel as an enemy of the United States, Reagan Institute poll finds.",
-      "translated": false
+      "title": "신규 - 레이건 연구소의 여론조사에 따르면, 미국 젊은이들의 절반이 이스라엘을 미국의 적국으로 보고 있는 것으로 나타났습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79565",
@@ -726,8 +1122,8 @@
       "publishedAt": "2026-12-04T09:14:30.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Scientists Just Found a 131-Million-Year-Old Clue Hidden Inside The 'Eye of Africa'",
-      "translated": false
+      "title": "과학자들이 '아프리카의 눈' 안에 숨겨진 1억 3,100만 년 전의 단서를 발견했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22319",
@@ -737,8 +1133,8 @@
       "publishedAt": "2026-12-04T09:13:00.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "JUST IN - At least 5 people have been killed after serious incident at a Russian nuclear research facility.",
-      "translated": false
+      "title": "속보 - 러시아 핵 연구 시설에서 발생한 심각한 사고로 인해 최소 5명이 사망했습니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12759",
@@ -748,8 +1144,8 @@
       "publishedAt": "2026-12-04T09:09:48.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Ukraine's Air Assault Forces have liberated 37 settlements and more than 800 square kilometers on the Oleksandrivka front, Air Assault Forces Commander Oleh Apostol reported. Operation \"Whale\" lasted ten months. The Air Assault Forces group",
-      "translated": false
+      "title": "우크라이나 공정강습부대 사령관 올레흐 아포스톨은 공정강습부대가 올렉산드리브카 전선에서 37개 정착지와 800제곱킬로미터가 넘는 지역을 해방했다고 밝혔습니다. '고래' 작전은 10개월 동안 지속되었습니다. 공정강습부대",
+      "translated": true
     },
     {
       "id": "worldnews:79564",
@@ -759,8 +1155,8 @@
       "publishedAt": "2026-12-04T08:59:24.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
-      "translated": false
+      "title": "러시아 핵 연구 센터가 심각한 사고를 보고했지만, 대중에게 위험이 없다고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12758",
@@ -804,17 +1200,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "로사톰의 전러시아 실험물리학 과학연구소(RFNC-VNIIEF): 사로프 핵시설에서 직원들이 사상자가 발생했습니다. 이 사건은 핵물질이 없는 산업 지역에서 발생했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20787",
-      "titleOriginal": "Ukrainian drones are carrying out a massive attack on the port of Temryuk in Krasnodar region tonight. Numerous explosions were heard over the site.",
-      "url": "https://t.me/wartranslated/20787",
-      "lang": "en",
-      "publishedAt": "2026-12-04T08:25:46.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오늘 밤 우크라이나 드론이 크라스노다르 지역의 템류크 항구를 대대적으로 공격하고 있습니다. 현장 위로 수많은 폭발음이 들렸습니다",
       "translated": true
     },
     {
@@ -1266,391 +1651,6 @@
       "source": "The Verge",
       "region": "테크",
       "title": "블랙프라이데이 때 AI 쇼핑 에이전트가 저를 실망시켰어요",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46355",
-      "titleOriginal": "JUST IN - Democratic US senator accuses Nvidia chief of having 'sold out' his country",
-      "url": "https://insiderpaper.com/us-senator-accuses-nvidia-chief-of-having-sold-out-his-country/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:39:52.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 미국 민주당 상원의원, 엔비디아 CEO가 '자국을 팔아넘겼다'고 비난",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20774",
-      "titleOriginal": "Recent satellite imagery indicates that Russia is expanding its military infrastructure near the border with Estonia. In the Leningrad Oblast, new roads and forest clearings are being built, abandoned military facilities are being restored,",
-      "url": "https://t.me/wartranslated/20774",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:38:35.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "최근 위성 사진에 따르면 러시아가 에스토니아와의 국경 근처에서 군사 인프라를 확장하고 있는 것으로 나타났습니다. 레닌그라드주에서는 새로운 도로와 벌목지가 조성되고 있으며, 방치된 군사 시설이 복원되고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10708",
-      "titleOriginal": "LinkedIn still has a ton of AI posts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:33:04.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "LinkedIn에는 여전히 AI 관련 게시물이 많습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10707",
-      "titleOriginal": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
-      "url": "https://telegra.ph/Auras-best-digital-photo-frame-is-cheaper-than-ever-ahead-o-12-03-2",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:33:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "연휴를 앞두고 Aura의 최고의 디지털 포토 프레임이 그 어느 때보다 저렴합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46354",
-      "titleOriginal": "BREAKING - Moscow on Thursday summoned the French and British ambassadors, state media reported, after Russian officials decried what they cast as a transcript of a conversation between UK Prime Minister Andy Burnham and French President Em",
-      "url": "https://insiderpaper.com/moscow-summons-french-british-envoys-state-media/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:20:37.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 러시아 국영 매체는 러시아 정부 관계자들이 영국 앤디 번햄(Andy Burnham) 총리와 프랑스 에마뉘엘 마크롱(Emmanuel Macron) 대통령 간의 대화록이라고 주장하는 내용을 비난한 후, 목요일 모스크바가 프랑스 및 영국 대사를 소환했다고 보도했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79554",
-      "titleOriginal": "Moscow accuses Britain of plans to annex part of Russia",
-      "url": "https://www.telegraph.co.uk/world-news/2026/12/03/moscow-accuses-britain-of-plans-to-annex-part-of-russia/?WT.mc_id=tmgoff_reddit_to-annex-part-of-russia/&amp;accesscontrol=facebookchannel_open",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:09:31.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "모스크바, 영국이 러시아 일부를 병합할 계획을 세웠다고 비난",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10706",
-      "titleOriginal": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-      "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:07:52.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Xbox의 차기 헤일로 게임은 포트나이트와 콜 오브 듀티의 베테랑들이 제작하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46353",
-      "titleOriginal": "Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Nino event is reshaping weather patterns — and its peak is yet to come.",
-      "url": "https://insiderpaper.com/strongest-el-nino-ever-recorded-set-to-peak-dec-jan-united-nations/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:05:18.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "사막이 푸르게 변했습니다. 숲은 재로 변했습니다. 가축이 먼지 속에서 죽어갑니다. 전 세계적으로 전례 없는 엘니뇨 현상이 기상 패턴을 바꾸고 있으며, 그 정점은 아직 오지 않았습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20773",
-      "titleOriginal": "If Poland shoots down drones over Ukrainian territory, it will force Russia to take retaliatory measures, Peskov said.",
-      "url": "https://t.me/wartranslated/20773",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:57:45.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "If Poland shoots down drones over Ukrainian territory, it will force Russia to take retaliatory measures, Peskov said.",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:10705",
-      "titleOriginal": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:48:01.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46352",
-      "titleOriginal": "BREAKING: Trump calls Jensen Huang the “Babe Ruth” of the chip industry, says Nvidia investigation should be “strong, tough, and concise” but end if nothing is found so Huang can focus on growing the company.",
-      "url": "https://t.me/insiderpaper/46352",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:39:50.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING: Trump calls Jensen Huang the “Babe Ruth” of the chip industry, says Nvidia investigation should be “strong, tough, and concise” but end if nothing is found so Huang can focus on growing the company.",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12754",
-      "titleOriginal": "Houthis: The second operation targeted pumping station No. 10 on the East-West pipeline and successfully achieved its objective. https://yemen.liveuamap.com/en/2026/3-december-16-houthis-the-second-operation-targeted-pumping",
-      "url": "https://yemen.liveuamap.com/en/2026/3-december-16-houthis-the-second-operation-targeted-pumping",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:38:41.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "Houthis: The second operation targeted pumping station No. 10 on the East-West pipeline and successfully achieved its objective. https://yemen.liveuamap.com/en/2026/3-december-16-houthis-the-second-operation-targeted-pumping",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:20772",
-      "titleOriginal": "Over the past two days, Russia has attacked Kyiv with around 140 Geran-type jet-powered UAVs. According to official data, the following sustained damage:",
-      "url": "https://t.me/wartranslated/20772",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:36:27.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "Over the past two days, Russia has attacked Kyiv with around 140 Geran-type jet-powered UAVs. According to official data, the following sustained damage:",
-      "translated": false
-    },
-    {
-      "id": "worldnews:79553",
-      "titleOriginal": "Kremlin threatens Poland with \"symmetrical measures\" if it shoots down Russian missiles over Ukraine",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065863/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:34:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Kremlin threatens Poland with \"symmetrical measures\" if it shoots down Russian missiles over Ukraine",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:10704",
-      "titleOriginal": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:27:21.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:20771",
-      "titleOriginal": "Russian fiber-optic drones have already begun reaching the center of Kharkiv. The video shows the entire city center.",
-      "url": "https://t.me/wartranslated/20771",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:25:42.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "Russian fiber-optic drones have already begun reaching the center of Kharkiv. The video shows the entire city center.",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46351",
-      "titleOriginal": "JUST IN: X says it fixed an automated system that wrongly flagged some suggestive posts as adult content and applied sensitive media labels too broadly. The platform is now reviewing affected accounts.",
-      "url": "https://t.me/insiderpaper/46351",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:17:49.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "JUST IN: X says it fixed an automated system that wrongly flagged some suggestive posts as adult content and applied sensitive media labels too broadly. The platform is now reviewing affected accounts.",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:10703",
-      "titleOriginal": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-      "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:17:45.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:10702",
-      "titleOriginal": "EA shows off first trailer for Iron Man, launching in 2027",
-      "url": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:12:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "EA shows off first trailer for Iron Man, launching in 2027",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22314",
-      "titleOriginal": "NOW - Jensen Huang says JD Vance called him offering to have the Trump admin assure Nvidia's board that his return as CEO \"would not pose a national security risk,\" and that the DOJ found \"no evidence\" against him.",
-      "url": "https://t.me/disclosetv/22314",
-      "lang": "en",
-      "publishedAt": "2026-12-03T16:11:03.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "NOW - Jensen Huang says JD Vance called him offering to have the Trump admin assure Nvidia's board that his return as CEO \"would not pose a national security risk,\" and that the DOJ found \"no evidence\" against him.",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46350",
-      "titleOriginal": "NVIDIA CEO HUANG: I DON'T BELIEVE ALICE HUANG IS A CHINESE INTELLIGENCE ASSET",
-      "url": "https://t.me/insiderpaper/46350",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:54:23.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "NVIDIA CEO HUANG: I DON'T BELIEVE ALICE HUANG IS A CHINESE INTELLIGENCE ASSET",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46349",
-      "titleOriginal": "BREAKING - Top Democrat calls Nvidia affair 'huge' national security and corruption scandal",
-      "url": "https://insiderpaper.com/top-democrat-calls-nvidia-affair-huge-national-security-and-corruption-scandal/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:39:14.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING - Top Democrat calls Nvidia affair 'huge' national security and corruption scandal",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46348",
-      "titleOriginal": "JUST IN - NVIDIA CEO Jensen Huang: \"I was unfaithful to my wife\"",
-      "url": "https://t.me/insiderpaper/46348",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:36:03.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 엔비디아 CEO 젠슨 황: \"저는 아내에게 외도를 했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46347",
-      "titleOriginal": "JUST IN - NVIDIA CEO JENSEN HUANG: \"I do not believe Megaspeed diverted chips to China.\"",
-      "url": "https://t.me/insiderpaper/46347",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:34:46.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 엔비디아 CEO 젠슨 황: \"메가스피드가 칩을 중국으로 유출했다고 생각하지 않습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46346",
-      "titleOriginal": "BREAKING - NVIDIA CEO Jensen Huang: \"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her.\"",
-      "url": "https://t.me/insiderpaper/46346",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:34:39.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 엔비디아 CEO 젠슨 황: \"앨리스 황과의 교류 과정에서 저는 그녀가 중국 정보기관의 자산이나 스파이일 거라고 생각하지 않았으며, 그녀에 대한 방첩 브리핑을 받은 적도 없습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15826",
-      "titleOriginal": "“Womb War”: How is Israel systemically boosting its population while wiping out Palestinian population via killing, damaging health facilities, causing miscarriages and a total blockade.",
-      "url": "https://www.youtube.com/watch?v=aIebXc5Jkt8",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:31:03.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "자궁 전쟁”: 이스라엘은 어떻게 체계적으로 자국 인구를 늘리면서 팔레스타인 인구를 살해하고, 의료 시설을 파괴하고, 유산을 유발하고, 전면 봉쇄를 통해 팔레스타인 인구를 말살하고 있는가?",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46345",
-      "titleOriginal": "BREAKING - A senior Republican senator warned Nvidia chief Jensen Huang on Thursday to “choose wisely” between helping or hindering a US probe into the suspected smuggling of advanced American AI chips to China.",
-      "url": "https://insiderpaper.com/us-senator-warns-nvidia-boss-against-joining-cover-up-crew/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:27:19.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 공화당 고위 상원의원이 목요일에 엔비디아의 젠슨 황 CEO에게 미국산 첨단 AI 칩의 중국 밀수 의혹에 대한 미국 정부의 조사를 돕거나 방해하는 것 사이에서 \"현명하게 선택\"하라고 경고했다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22313",
-      "titleOriginal": "NOW - Nvidia CEO Jensen Huang testifies in U.S. Senate: \"It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China... I did not believe Megaspeed was diverting chips t",
-      "url": "https://t.me/disclosetv/22313",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:25:53.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 엔비디아의 젠슨 황 CEO가 미국 상원에서 증언했습니다. \"엔비디아가 칩을 중국으로 유출하거나 유출할 것으로 판단되는 고객에게 제한된 칩을 판매한 적이 없다고 믿습니다... 저는 메가스피드가 칩을 유출하고 있다고 생각하지 않았습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10701",
-      "titleOriginal": "Snap’s $2,195 augmented reality glasses are here, who wants some Specs?",
-      "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:23:53.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "스냅의 2,195달러짜리 증강현실(AR) 안경이 출시되었습니다. 스펙스를 원하시는 분 계신가요?",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92438",
-      "titleOriginal": "Engineer claims Egypt's Great Pyramid may be 40,000 years old",
-      "url": "https://www.unexplained-mysteries.com/news/400232/engineer-claims-egypts-great-pyramid-may-be-40000-years-old",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:21:24.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "이집트의 대피라미드가 4만 년 전의 유물일 수 있다는 엔지니어의 주장",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46344",
-      "titleOriginal": "BREAKING - Top Democrat accuses Huang of lying to American people",
-      "url": "https://insiderpaper.com/top-democrat-accuses-huang-of-lying-to-american-people/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:19:23.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 민주당 고위 관계자, 황 의원이 미국 국민을 상대로 거짓말을 했다고 비난",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10699",
-      "titleOriginal": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:19:01.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "AI 암호화 위험 경고 후 비트코인 가격 급락",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10700",
-      "titleOriginal": "Metroid Prime 4: Beyond is over half off for Switch 2",
-      "url": "https://telegra.ph/Metroid-Prime-4-Beyond-is-over-half-off-for-Switch-2-12-03-2",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:19:01.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "스위치 2용 메트로이드 프라임 4: 비욘드 반값 이상 할인",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20770",
-      "titleOriginal": "38 members of the U.S. Congress have called on President Donald Trump to remove special envoy Steve Witkoff from negotiations aimed at ending the Russian war against Ukraine.",
-      "url": "https://bukvy.org/38-kongresmeniv-ssha-zaklykaly-trampa-usunuty-vitkoffa-vid-peregovoriv-shhodo-ukrayiny/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:18:27.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "미국 의회 의원 38명이 도널드 트럼프 대통령에게 우크라이나에 대한 러시아의 전쟁을 종식시키기 위한 협상에서 스티브 위트코프 특사를 배제할 것을 촉구했다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46343",
-      "titleOriginal": "BREAKING: NVIDIA CEO’S SENATE HEARING BEGINS",
-      "url": "https://t.me/insiderpaper/46343",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:07:35.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: NVIDIA CEO 상원 청문회 시작",
       "translated": true
     }
   ]
