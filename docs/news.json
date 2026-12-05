@@ -1,8 +1,195 @@
 {
-  "updatedAt": "2026-12-05T00:40:54.117Z",
+  "updatedAt": "2026-12-05T08:48:57.147Z",
   "count": 150,
   "translatedCount": 149,
   "items": [
+    {
+      "id": "liveuamap:12769",
+      "titleOriginal": "UKMTO has received a report of an incident 18 nautical miles east of Fujairah, United Arab Emirates. The company's security officer reported that a tanker was struck by an unidentified projectile, causing a fire that has since been extingui",
+      "url": "https://iran.liveuamap.com/en/2026/5-december-08-ukmto-has-received-a-report-of-an-incident",
+      "lang": "en",
+      "publishedAt": "2026-12-05T08:46:30.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "영국해사무역기구(UKMTO)는 아랍에미리트 푸자이라에서 동쪽으로 18해리 떨어진 곳에서 발생한 사건에 대한 신고를 접수했습니다. 해당 선사의 보안 담당자는 유조선이 신원 미상의 발사체에 맞아 화재가 발생했으며, 이후 화재가 진압되었다고 보고했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20820",
+      "titleOriginal": "Three-story residential building partly collapsed in Ryazan Oblast after a series of explosions overnight on December 1, 13 km from Dyagilevo airbase, home of Russian strategic aviation. Locals say a military plane may have crashed. Propaga",
+      "url": "https://t.me/wartranslated/20820",
+      "lang": "en",
+      "publishedAt": "2026-12-05T08:10:21.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "12월 1일 밤, 러시아 전략 항공의 본거지인 댜길레보 공군기지에서 13km 떨어진 랴잔주에서 일련의 폭발이 발생한 후 3층짜리 주거용 건물이 부분적으로 붕괴되었습니다. 현지 주민들은 군용기가 추락했을 수 있다고 말합니다. Propaga",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20819",
+      "titleOriginal": "Ukraine was not invited to the G20 summit in Florida on December 14-15, Voice of America reports, citing Ukraine's embassy in Washington. Russia will be represented there by Lavrov.",
+      "url": "https://t.me/wartranslated/20819",
+      "lang": "en",
+      "publishedAt": "2026-12-05T08:03:04.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 대사관을 인용해 보도한 미국의 소리에 따르면, 우크라이나는 12월 14~15일 플로리다에서 열리는 G20 정상회의에 초청받지 못했습니다. 러시아는 라브로프 장관이 대표로 참석할 예정이다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20818",
+      "titleOriginal": "A US F-16 fighter jet crashed near the Strait of Hormuz, CBS News reports. The Pentagon suspects an Iranian missile may have downed it. An uncrewed Saronic Corsair boat rescued the pilot.",
+      "url": "https://t.me/wartranslated/20818",
+      "lang": "en",
+      "publishedAt": "2026-12-05T08:00:18.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "CBS 뉴스는 미국 F-16 전투기가 호르무즈 해협 근처에서 추락했다고 보도했습니다. 미 국방부는 이란의 미사일이 전투기를 격추했을 가능성을 의심하고 있습니다. 무인 사로닉 코르세어 보트가 조종사를 구조했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20817",
+      "titleOriginal": "Ukraine, the US and Europe say in a joint statement that they are ready for talks with Russia at the special envoy level. After consultations on December 4 they reported agreed positions on ending the war and urged Moscow to set a date for ",
+      "url": "https://t.me/wartranslated/20817",
+      "lang": "en",
+      "publishedAt": "2026-12-05T07:57:50.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나, 미국, 유럽은 공동 성명을 통해 특사급에서 러시아와 대화할 준비가 되어 있다고 밝혔습니다. 12월 4일 협의를 거친 후, 이들은 전쟁 종식을 위한 합의된 입장을 발표하고 모스크바에 협상 날짜를 정할 것을 촉구했습니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15832",
+      "titleOriginal": "Follow our Daily News Brief for Saturday, December 5th",
+      "url": "https://trt.world/cv5p",
+      "lang": "en",
+      "publishedAt": "2026-12-05T07:22:50.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 5일 토요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15831",
+      "titleOriginal": "On World Turkish Coffee Day, events across eight cities, from New York to Bern, showcase Türkiye’s centuries-old coffee tradition, highlighting its UNESCO-listed heritage of conversation, friendship and hospitality",
+      "url": "https://www.trtworld.com/article/769a6cd374ab",
+      "lang": "en",
+      "publishedAt": "2026-12-05T06:19:01.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "세계 터키 커피의 날을 맞아 뉴욕에서 베른에 이르는 8개 도시에서 터키의 수백 년 된 커피 전통을 선보이는 행사가 열리며, 유네스코에 등재된 대화, 우정, 환대의 유산을 조명합니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46387",
+      "titleOriginal": "BITCOIN CRASHES",
+      "url": "https://t.me/insiderpaper/46387",
+      "lang": "en",
+      "publishedAt": "2026-12-05T06:02:53.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "비트코인 폭락",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46386",
+      "titleOriginal": "Trump names UN ambassador Mike Waltz as next White House Press Secretary",
+      "url": "https://t.me/insiderpaper/46386",
+      "lang": "en",
+      "publishedAt": "2026-12-05T05:52:51.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "트럼프, 유엔 대사 마이크 월츠를 차기 백악관 대변인으로 지명",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79584",
+      "titleOriginal": "F-16 downed near Strait of Hormuz, pilot rescued",
+      "url": "https://www.yahoo.com/news/world/articles/f-16-downed-near-strait-231935684.html",
+      "lang": "en",
+      "publishedAt": "2026-12-05T04:49:34.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "호르무즈 해협 인근에서 F-16 추락, 조종사 구조",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79583",
+      "titleOriginal": "Ukrainian Strikes Cut Russian Oil Drilling 8%",
+      "url": "https://www.kyivpost.com/post/92091",
+      "lang": "en",
+      "publishedAt": "2026-12-05T04:24:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나의 공격으로 러시아 석유 시추량 8% 감소",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79581",
+      "titleOriginal": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
+      "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk",
+      "lang": "en",
+      "publishedAt": "2026-12-05T04:04:10.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "코코넛을 따는 사슬에 묶인 원숭이들의 모습이 담긴 영상이 태국산 캔밀크 수입 금지 요구로 이어짐",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92451",
+      "titleOriginal": "The Dirt Beneath Your Feet Is Worth US$325 Trillion, Scientists Say",
+      "url": "https://www.sciencealert.com/the-dirt-beneath-your-feet-is-worth-us325-trillion-scientists-say",
+      "lang": "en",
+      "publishedAt": "2026-12-05T03:33:59.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들에 따르면, 여러분의 발밑에 있는 흙의 가치는 3,250억 달러에 달한다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22338",
+      "titleOriginal": "NEW - YouTube is cutting off subscription royalties for songs made entirely by AI, saying low-effort AI tracks were \"pulling market share and money away from human artists.\"",
+      "url": "https://www.disclose.tv/id/jy4j12m6o2/",
+      "lang": "en",
+      "publishedAt": "2026-12-05T02:31:10.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - YouTube는 전적으로 AI가 만든 곡에 대한 구독료를 삭감하고 있으며, 낮은 노력의 AI 트랙이 \"인간 아티스트로부터 시장 점유율과 수익을 빼앗고 있다\"고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92450",
+      "titleOriginal": "Physicists Have Used Holograms to Tie Glowing Knots in Light",
+      "url": "https://www.sciencealert.com/physicists-have-used-holograms-to-tie-glowing-knots-in-light",
+      "lang": "en",
+      "publishedAt": "2026-12-05T02:23:40.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "물리학자들이 홀로그램을 사용하여 빛으로 빛나는 매듭을 묶었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79580",
+      "titleOriginal": "Ukraine had nothing to do with Russia’s Sarov blast — Zelenskyy",
+      "url": "https://english.nv.ua/nation/ukraine-had-nothing-to-do-with-russia-s-sarov-blast-zelenskyy-50665387.html",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:49:02.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "젤렌스키 대통령, \"우크라이나는 러시아 사로프 폭발과 무관",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22337",
+      "titleOriginal": "NOW - Trump: \"The United States did not start a war with Iran. Iran has been waging war on America since 1979.\"",
+      "url": "https://t.me/disclosetv/22337",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:46:26.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 트럼프 대통령: \"미국은 이란과 전쟁을 시작하지 않았습니다. 이란은 1979년부터 미국에 전쟁을 벌여왔습니다",
+      "translated": true
+    },
     {
       "id": "liveuamap:12768",
       "titleOriginal": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued, two sources told CNN. An unmanned naval vessel was the first to reach the pilot in the water. The cause of the crash remains unclear, but initial indicati",
@@ -257,6 +444,17 @@
       "translated": true
     },
     {
+      "id": "sciencealert:92448",
+      "titleOriginal": "back 🔥 1 🤷 1",
+      "url": "https://t.me/sciencealert/92448",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:17:06.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "다시 🔥 1 🤷 1",
+      "translated": true
+    },
+    {
       "id": "disclosetv:22329",
       "titleOriginal": "NEW - X is the only big social app Americans are spending way more time on this year.",
       "url": "https://x.com/disclosetv",
@@ -375,17 +573,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "고래' 작전: 우크라이나 방위군, 올렉산드리브카 섹터에서 16개 마을 추가로 해방",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20808",
-      "titleOriginal": "Three-story residential building partly collapsed in Ryazan Oblast after a series of explosions overnight on December 1, 13 km from Dyagilevo airbase, home of Russian strategic aviation. Locals say a military plane may have crashed. Propaga",
-      "url": "https://t.me/wartranslated/20808",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:18:22.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "12월 1일 밤, 러시아 전략 항공의 본거지인 댜길레보 공군기지에서 13km 떨어진 랴잔주에서 연쇄 폭발이 발생한 후 3층짜리 주거용 건물이 부분적으로 붕괴되었습니다. 현지 주민들은 군용기가 추락했을 수 있다고 말합니다. Propaga",
       "translated": true
     },
     {
@@ -1464,193 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "속보: 트럼프 전 대통령이 청정대기법 위반 혐의로 바이든 행정부의 법무부로부터 기소된 사람들을 포함해 63명에 대한 사면 및 형량 감면을 단행했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92441",
-      "titleOriginal": "For The First Time, Physicists Have Observed Light Reflecting Backward in Time",
-      "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:41:30.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "물리학자들이 처음으로 빛이 시간 역행으로 반사되는 것을 관찰했습니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22316",
-      "titleOriginal": "JUST IN - OpenAI and Anthropic's recent AI breakthroughs did not crack RSA-2048, the encryption standard securing much of the internet and global banking, but they were serious enough that both companies worked with the U.S. government on a",
-      "url": "https://www.disclose.tv/id/z331qozqg6/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:31:47.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "최신 소식 - OpenAI와 Anthropic의 최근 AI 혁신은 인터넷과 글로벌 뱅킹의 상당 부분을 보호하는 암호화 표준인 RSA-2048을 해독하지는 못했지만, 두 회사 모두 미국 정부와 협력하여",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10712",
-      "titleOriginal": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:24:02.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "OpenAI, 기후 오염으로 인한 인권 침해 혐의로 고발당해",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79558",
-      "titleOriginal": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:19:38.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Nvidia의 칩은 중국 위성의 AI를 훈련시키는 데 도움이 되었습니다. 그런 다음 이란은 이를 사용하여 미국을 공격했습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12755",
-      "titleOriginal": "Video shows Hezbollah protesters throwing firecrackers at Lebanese army personnel in the Ouzai area. https://lebanon.liveuamap.com/en/2026/3-december-20-video-shows-hezbollah-protesters-throwing-firecrackers",
-      "url": "https://lebanon.liveuamap.com/en/2026/3-december-20-video-shows-hezbollah-protesters-throwing-firecrackers",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:17:35.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "헤즈볼라 시위대가 우자이 지역에서 레바논군 병사들에게 폭죽을 던지는 모습이 담긴 동영상입니다. https://lebanon.liveuamap.com/en/2026/3-december-20-video-shows-hezbollah-protesters-throwing-firecrackers",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10711",
-      "titleOriginal": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
-      "url": "https://telegra.ph/Sony-is-selling-preorders-for-refurbished-PS5s--this-is-whe-12-03",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:13:41.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "소니가 리퍼비시 PS5 사전 주문을 받고 있습니다. 현재 상황은 다음과 같습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46359",
-      "titleOriginal": "BREAKING: President Trump is expected to issue over 60 pardons and commutations on Thursday, CBS News reports citing sources",
-      "url": "https://t.me/insiderpaper/46359",
-      "lang": "en",
-      "publishedAt": "2026-12-03T19:15:50.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: CBS 뉴스가 소식통을 인용해 보도한 바에 따르면, 트럼프 대통령이 목요일에 60건 이상의 사면과 형량 감면을 단행할 것으로 예상됩니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92440",
-      "titleOriginal": "Squid Have Evolved an Outlandish Way to Build a Brain Using Hidden 'Neural Fountains'",
-      "url": "https://www.sciencealert.com/squid-have-evolved-an-outlandish-way-to-build-a-brain-using-hidden-neural-fountains",
-      "lang": "en",
-      "publishedAt": "2026-12-03T19:10:54.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "오징어가 숨겨진 '신경 분수'를 이용해 뇌를 만드는 기이한 방식으로 진화했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46358",
-      "titleOriginal": "JUST IN - Secretary Rubio told NATO officials Russia not serious about peace in Ukraine, WSJ reports",
-      "url": "https://t.me/insiderpaper/46358",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:33:43.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 루비오 장관이 나토 관계자들에게 러시아가 우크라이나 평화에 대해 진지하지 않다고 말했다고 WSJ가 보도했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79557",
-      "titleOriginal": "Russia Begins Building Field Roads and Restoring Military Infrastructure Near Estonian Border",
-      "url": "https://militarnyi.com/en/news/russia-begins-building-field-roads-and-restoring-military-infrastructure-near-estonian-border/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:24:14.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아, 에스토니아 국경 인근에 야전 도로 건설 및 군사 인프라 복구 시작",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79556",
-      "titleOriginal": "Denmark to join French nuclear umbrella as confidence in US deterrence falters",
-      "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:19:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "미국의 억지력에 대한 신뢰가 흔들리면서 덴마크가 프랑스의 핵우산에 합류할 예정",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79555",
-      "titleOriginal": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
-      "url": "https://www.nature.com/articles/d41586-026-03917-z",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:19:28.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "지금 우리는 매우 두렵습니다’ — 대량 동물 폐사와 연관된 슈퍼 엘니뇨 현상",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10710",
-      "titleOriginal": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:03:22.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Google, 모뉴먼트 밸리(Monument Valley) 개발 스튜디오와 협력해 새로운 AI 게임 제작 도구 개발",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46356",
-      "titleOriginal": "JUST IN - Elon Musk slams legacy media: “The biggest lie the legacy media tells is choosing what to talk about in the first place!”",
-      "url": "https://t.me/insiderpaper/46356",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:59:49.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수 - 일론 머스크, 기존 언론을 비난: \"기존 언론이 하는 가장 큰 거짓말은 무엇에 대해 이야기할지 애초에 선택하는 것입니다!",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22315",
-      "titleOriginal": "JUST IN - Secretary of State Marco Rubio told NATO diplomats behind closed doors that Russia is not serious about peace in Ukraine, urging Europe to step up support for Kyiv.",
-      "url": "https://www.disclose.tv/id/29r8hxozq7/",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:53:19.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 마르코 루비오 국무장관은 비공개 회의에서 북대서양조약기구(NATO) 외교관들에게 러시아가 우크라이나 평화에 대해 진지하지 않다고 말하며 유럽에 키이우에 대한 지원을 강화할 것을 촉구했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20778",
-      "titleOriginal": "German Defense Minister Pistorius addressed Putin in Russian over the damage to the German Embassy in Kyiv.",
-      "url": "https://t.me/wartranslated/20778",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:49:05.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "독일의 피스토리우스 국방장관은 키이우 주재 독일 대사관이 입은 피해와 관련해 푸틴 대통령에게 러시아어로 메시지를 전했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10709",
-      "titleOriginal": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:44:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "블랙프라이데이 때 AI 쇼핑 에이전트가 저를 실망시켰어요",
       "translated": true
     }
   ]
