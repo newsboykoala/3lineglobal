@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-05T23:51:47.806Z",
+  "updatedAt": "2026-12-06T06:01:44.752Z",
   "count": 150,
-  "translatedCount": 149,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79608",
+      "titleOriginal": "Russia is unlikely to consider a diplomatic end to the Ukraine war until at least next spring but Putin may be forced to the negotiating table as more Russians see ​Ukraine's longer-range strikes hitting targets in Moscow and St Petersburg,",
+      "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/",
+      "lang": "en",
+      "publishedAt": "2026-12-06T05:14:13.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아가 적어도 내년 봄까지는 우크라이나 전쟁을 외교적으로 종결하는 방안을 고려할 가능성은 낮지만, 점점 더 많은 러시아인들이 우크라이나의 장거리 공격이 모스크바와 상트페테르부르크의 목표물을 타격하는 것을 목격하게 되면서 푸틴 대통령이 협상 테이블에 앉아야 할 수도 있다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79607",
+      "titleOriginal": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+      "lang": "en",
+      "publishedAt": "2026-12-06T04:19:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나 전쟁 브리핑: 영국 정보기관 수장, \"전쟁에서 러시아군 60만 명 이상 사망",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79605",
+      "titleOriginal": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+      "lang": "en",
+      "publishedAt": "2026-12-06T02:39:17.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "지하철 폭행 사건으로 사망한 중국인 셰프를 추모하기 위한 뉴요커들의 행진",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92459",
+      "titleOriginal": "We May Have Detected The Gravitational Lensing of Gravitational Waves… But a Debate Is Brewing",
+      "url": "https://www.sciencealert.com/we-may-have-detected-the-gravitational-lensing-of-gravitational-waves-but-a-debate-is-brewing",
+      "lang": "en",
+      "publishedAt": "2026-12-06T02:36:13.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "우리는 중력파의 중력 렌즈 효과를 감지했을지도 모릅니다... 하지만 논쟁이 일고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79604",
+      "titleOriginal": "Russian drones target people gathering round Christmas tree in Zaporizhzhia. ‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "lang": "en",
+      "publishedAt": "2026-12-06T02:04:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아 드론이 자포리자에서 크리스마스트리 주변에 모인 사람들을 공격했습니다. '비열하고 잔인하며 완전히 냉소적인' 공격으로 사진 촬영 중이던 어린이 2명을 포함한 5명이 부상을 입었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79603",
+      "titleOriginal": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+      "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+      "lang": "en",
+      "publishedAt": "2026-12-06T01:34:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "외국 개입에 대한 우려가 커지면서 프랑스가 러시아인 대상 관광 비자 발급 수를 절반으로 줄일 예정",
+      "translated": true
+    },
     {
       "id": "worldnews:79602",
       "titleOriginal": "Finland and Sweden help NATO spy on Russia's northern borders, Russia's new Arctic strategy claims. In response, it orders Arctic regions into \"mobilization readiness\"",
@@ -1585,72 +1651,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "시리아 TV는 이스라엘 전투기와 드론이 시리아 다라 서부의 와디 알루카드와 아비딘 마을 상공을 다시 비행하기 시작했다고 보도했습니다. https://syria.liveuamap.com/en/2026/4-december-13-israeli-warplanes-and-drones-have-r",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10724",
-      "titleOriginal": "The Kindle is finally a great gadget",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "lang": "en",
-      "publishedAt": "2026-12-04T14:03:22.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "킨들은 마침내 훌륭한 기기가 되었습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10723",
-      "titleOriginal": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:58:31.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "자동화된 AI 도구'를 사용하여 DoorDash 시스템이 해킹당했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46376",
-      "titleOriginal": "BREAKING: President Trump says “hopefully that will take place” when asked about the execution of Fort Hood shooter Nidal Hasan by a U.S. Army firing squad on Saturday.",
-      "url": "https://t.me/insiderpaper/46376",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:58:11.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 트럼프 대통령은 토요일에 미 육군 총살대에 의한 포트 후드 총격범 니달 하산의 처형에 대해 묻자 \"그렇게 되기를 바란다\"고 답했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92446",
-      "titleOriginal": "Humans are driving the second-fastest mass extinction in history",
-      "url": "https://www.unexplained-mysteries.com/news/400233/humans-are-driving-the-second-fastest-mass-extinction-in-history",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:55:54.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "인간은 역사상 두 번째로 빠른 속도의 대량 멸종을 초래하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46375",
-      "titleOriginal": "BREAKING NEWS 🚨",
-      "url": "https://t.me/insiderpaper/46375",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:50:15.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING NEWS 🚨",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:20804",
-      "titleOriginal": "German companies became the biggest recipients of money from A7, a Russian crypto network built to bypass sanctions, the Financial Times reports .",
-      "url": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda",
-      "lang": "en",
-      "publishedAt": "2026-12-04T13:39:54.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "파이낸셜 타임즈(Financial Times)의 보도에 따르면, 독일 기업들이 제재를 우회하기 위해 구축된 러시아 암호화폐 네트워크인 A7로부터 가장 많은 자금을 받은 것으로 나타났습니다",
       "translated": true
     }
   ]
