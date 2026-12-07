@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-06T22:39:09.939Z",
+  "updatedAt": "2026-12-07T04:00:45.856Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79631",
+      "titleOriginal": "Ukraine launches even more Starlink drones despite a 100mph limit — as Elon Musk and the State Department continue to play a game of hot potato over responsibility",
+      "url": "https://www.techradar.com/pro/ukraine-launches-even-more-starlink-drones-despite-a-100mph-limit-as-elon-musk-and-the-state-department-continue-to-play-a-game-of-hot-potato-over-responsibility",
+      "lang": "en",
+      "publishedAt": "2026-12-07T03:49:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "일론 머스크와 미국 국무부가 책임 소재를 두고 계속해서 서로에게 떠넘기는 가운데, 우크라이나는 시속 100마일 제한에도 불구하고 더 많은 스타링크 드론을 발사하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92468",
+      "titleOriginal": "NASA Is About to Reveal The First-Ever Images From Its Powerful New Space Telescope – Watch Live",
+      "url": "https://www.sciencealert.com/nasa-is-about-to-reveal-the-first-ever-images-from-its-powerful-new-space-telescope-watch-live",
+      "lang": "en",
+      "publishedAt": "2026-12-07T03:33:17.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "NASA가 강력한 신형 우주 망원경으로 촬영한 최초의 이미지를 공개할 예정입니다. 라이브로 시청하세요",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79630",
+      "titleOriginal": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
+      "url": "https://edition.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
+      "lang": "en",
+      "publishedAt": "2026-12-07T01:44:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미군, 호르무즈 해협 인근에서 아군 오사로 전투기 추락 가능성 제기",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92467",
+      "titleOriginal": "You Can't Cover Up Misophonia With Music – But One Strategy Might Help",
+      "url": "https://www.sciencealert.com/you-cant-cover-up-misophonia-with-music-but-one-strategy-might-help",
+      "lang": "en",
+      "publishedAt": "2026-12-07T01:12:16.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "음악으로 미소포니아를 가릴 수는 없지만, 한 가지 전략이 도움이 될 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10750",
+      "titleOriginal": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "lang": "en",
+      "publishedAt": "2026-12-07T01:09:02.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "트럼프 전 대통령, 틱톡 합의금을 워싱턴 D.C. 아치 및 연회장 프로젝트 자금으로 사용한 것으로 알려짐",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79629",
+      "titleOriginal": "Netanyahu rival Eisenkot says he has formed new Israeli government for parliamentary approval",
+      "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
+      "lang": "en",
+      "publishedAt": "2026-12-06T23:34:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "네타냐후 총리의 경쟁자인 아이젠코트, 새 이스라엘 정부 구성 완료 및 의회 승인 대기 중이라고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79628",
+      "titleOriginal": "US-registered government plane leaves Moscow after brief stop, flight data show",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/",
+      "lang": "en",
+      "publishedAt": "2026-12-06T23:24:35.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국에 등록된 정부 전용기가 잠시 체류한 후 모스크바를 떠났다고 비행 데이터가 보여줍니다",
+      "translated": true
+    },
     {
       "id": "sciencealert:92466",
       "titleOriginal": "Scientists Engineered a Gut Bacterium to Help Fight Fatty Liver Disease",
@@ -1574,83 +1651,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "영국해사무역기구(UKMTO)는 아랍에미리트 푸자이라에서 동쪽으로 18해리 떨어진 곳에서 발생한 사건에 대한 신고를 접수했습니다. 해당 선사의 보안 담당자는 유조선이 신원 미상의 발사체에 맞아 화재가 발생했으며, 이후 화재가 진압되었다고 보고했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20820",
-      "titleOriginal": "Three-story residential building partly collapsed in Ryazan Oblast after a series of explosions overnight on December 1, 13 km from Dyagilevo airbase, home of Russian strategic aviation. Locals say a military plane may have crashed. Propaga",
-      "url": "https://t.me/wartranslated/20820",
-      "lang": "en",
-      "publishedAt": "2026-12-05T08:10:21.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "12월 1일 밤, 러시아 전략 항공의 본거지인 댜길레보 공군기지에서 13km 떨어진 랴잔주에서 일련의 폭발이 발생한 후 3층짜리 주거용 건물이 부분적으로 붕괴되었습니다. 현지 주민들은 군용기가 추락했을 수 있다고 말합니다. Propaga",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20819",
-      "titleOriginal": "Ukraine was not invited to the G20 summit in Florida on December 14-15, Voice of America reports, citing Ukraine's embassy in Washington. Russia will be represented there by Lavrov.",
-      "url": "https://t.me/wartranslated/20819",
-      "lang": "en",
-      "publishedAt": "2026-12-05T08:03:04.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 대사관을 인용해 보도한 미국의 소리에 따르면, 우크라이나는 12월 14~15일 플로리다에서 열리는 G20 정상회의에 초청받지 못했습니다. 러시아는 라브로프 장관이 대표로 참석할 예정이다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20818",
-      "titleOriginal": "A US F-16 fighter jet crashed near the Strait of Hormuz, CBS News reports. The Pentagon suspects an Iranian missile may have downed it. An uncrewed Saronic Corsair boat rescued the pilot.",
-      "url": "https://t.me/wartranslated/20818",
-      "lang": "en",
-      "publishedAt": "2026-12-05T08:00:18.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "CBS 뉴스는 미국 F-16 전투기가 호르무즈 해협 근처에서 추락했다고 보도했습니다. 미 국방부는 이란의 미사일이 전투기를 격추했을 가능성을 의심하고 있습니다. 무인 사로닉 코르세어 보트가 조종사를 구조했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20817",
-      "titleOriginal": "Ukraine, the US and Europe say in a joint statement that they are ready for talks with Russia at the special envoy level. After consultations on December 4 they reported agreed positions on ending the war and urged Moscow to set a date for ",
-      "url": "https://t.me/wartranslated/20817",
-      "lang": "en",
-      "publishedAt": "2026-12-05T07:57:50.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나, 미국, 유럽은 공동 성명을 통해 특사급에서 러시아와 대화할 준비가 되어 있다고 밝혔습니다. 12월 4일 협의를 거친 후, 이들은 전쟁 종식을 위한 합의된 입장을 발표하고 모스크바에 협상 날짜를 정할 것을 촉구했습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15832",
-      "titleOriginal": "Follow our Daily News Brief for Saturday, December 5th",
-      "url": "https://trt.world/cv5p",
-      "lang": "en",
-      "publishedAt": "2026-12-05T07:22:50.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "12월 5일 토요일 데일리 뉴스 브리프를 확인하세요",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15831",
-      "titleOriginal": "On World Turkish Coffee Day, events across eight cities, from New York to Bern, showcase Türkiye’s centuries-old coffee tradition, highlighting its UNESCO-listed heritage of conversation, friendship and hospitality",
-      "url": "https://www.trtworld.com/article/769a6cd374ab",
-      "lang": "en",
-      "publishedAt": "2026-12-05T06:19:01.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "세계 터키 커피의 날을 맞아 뉴욕에서 베른에 이르는 8개 도시에서 터키의 수백 년 된 커피 전통을 선보이는 행사가 열리며, 유네스코에 등재된 대화, 우정, 환대의 유산을 조명합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46387",
-      "titleOriginal": "BITCOIN CRASHES",
-      "url": "https://t.me/insiderpaper/46387",
-      "lang": "en",
-      "publishedAt": "2026-12-05T06:02:53.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "비트코인 폭락",
       "translated": true
     }
   ]
