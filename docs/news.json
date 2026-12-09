@@ -1,8 +1,558 @@
 {
-  "updatedAt": "2026-12-08T16:15:54.933Z",
+  "updatedAt": "2026-12-09T02:00:11.109Z",
   "count": 150,
-  "translatedCount": 95,
+  "translatedCount": 118,
   "items": [
+    {
+      "id": "disclosetv:22364",
+      "titleOriginal": "NOW - Nancy Pelosi gives farewell speech to Congress: \"May God continue to bless America. Thank you so much.\"",
+      "url": "https://t.me/disclosetv/22364",
+      "lang": "en",
+      "publishedAt": "2026-12-09T01:37:46.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 낸시 펠로시 의장이 의회에서 작별 연설을 하고 있습니다. \"하나님께서 계속해서 미국을 축복해 주시기를 바랍니다. 정말 감사합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79672",
+      "titleOriginal": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "lang": "en",
+      "publishedAt": "2026-12-09T00:14:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "마이크로소프트, AI 안전과 관련해 세계가 위기에 처해 있다고 경고",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79671",
+      "titleOriginal": "Putin’s Bid to Control Ukraine Is a ‘Painful Obsession,’ Zelensky Tells Finnish Parliament",
+      "url": "https://www.kyivpost.com/post/92418",
+      "lang": "en",
+      "publishedAt": "2026-12-08T23:04:10.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "젤렌스키 대통령, 핀란드 의회에 \"푸틴의 우크라이나 통제 시도는 '고통스러운 집착'\"이라고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10808",
+      "titleOriginal": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "lang": "en",
+      "publishedAt": "2026-12-08T22:39:32.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "스카이댄스의 공동 CEO는 이 플랫폼이 유튜브만큼이나 커질 수 있다고 생각합니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46449",
+      "titleOriginal": "BREAKING: Cloudflare tells Insider Paper it is “operating normally” amid rumors circulating on X of an alleged security breach",
+      "url": "https://t.me/insiderpaper/46449",
+      "lang": "en",
+      "publishedAt": "2026-12-08T22:18:12.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: Cloudflare가 Insider Paper에 X에서 돌고 있는 보안 침해 의혹 관련 소문 속에서도 \"정상적으로 운영되고 있다\"고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79670",
+      "titleOriginal": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+      "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+      "lang": "en",
+      "publishedAt": "2026-12-08T22:04:40.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "젤렌스키 대통령의 방문에 맞춰 버넘 영국 외무장관, 우크라이나에 장거리 미사일 추가 지원 약속",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20922",
+      "titleOriginal": "Zelensky: \"We really do use leaders of other countries as part of our air defense system. It’s true. That’s why I’m inviting you to Ukraine. Sorry.\"",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:57:07.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "젤렌스키: \"우리는 실제로 다른 나라의 지도자들을 우리 방공 시스템의 일부로 활용하고 있습니다. 사실입니다. 그래서 여러분을 우크라이나로 초대하는 겁니다. 죄송합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20921",
+      "titleOriginal": "Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia.",
+      "url": "https://t.me/wartranslated/20921",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:50:44.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "파이어 포인트(Fire Point)는 러시아의 '사바슬레이카(Savasleyka)' 공군기지에 있는 항공기 5대에 대한 공격을 확인했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10807",
+      "titleOriginal": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:33:30.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Anthropic, 암호화를 해독할 수 있는 사이버 보안 연구에서 Claude 배제",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20920",
+      "titleOriginal": "Meanwhile, ads for Putin's \"Direct Line\" are running in Times Square in New York. The videos show Putin from behind, along with the text \"Ask Him Change The World\" and the date of the \"Direct Line\" - December 10, 2026. According to media re",
+      "url": "https://t.me/wartranslated/20920",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:30:31.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "한편, 뉴욕 타임스 스퀘어에서는 푸틴의 '직통 전화' 광고가 상영되고 있습니다. 이 동영상에는 푸틴 대통령의 뒷모습과 함께 \"그에게 세상을 바꾸라고 요청하세요\"라는 문구와 '직통 회선' 날짜인 2026년 12월 10일이 표시되어 있습니다. 언론 보도에 따르면",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10806",
+      "titleOriginal": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:28:41.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "애플의 로봇 HomeView가 내년에 출시될 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20919",
+      "titleOriginal": "It is reported that drones of the Defense Forces of Ukraine attacked a \"Rosneft\" oil depot in Russia's Krasnodar Krai, and the fire continues to spread.",
+      "url": "https://t.me/wartranslated/20919",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:22:50.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 국방군의 드론이 러시아 크라스노다르 크라이에 위치한 '로스네프트' 유류 저장소를 공격했으며, 화재가 계속 확산되고 있는 것으로 전해졌습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46448",
+      "titleOriginal": "BREAKING: Bill Gates spotted meeting Bernie Sanders in the Senate subway",
+      "url": "https://t.me/insiderpaper/46448",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:08:06.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 빌 게이츠, 상원 지하철에서 버니 샌더스를 만나는 모습 포착",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46447",
+      "titleOriginal": "BREAKING: President Trump officially declares the 2009 Fort Hood mass shooting an act of terrorism and raises the official death toll to 14, including the unborn child of one of the victims.",
+      "url": "https://t.me/insiderpaper/46447",
+      "lang": "en",
+      "publishedAt": "2026-12-08T21:03:00.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 트럼프 대통령이 2009년 포트 후드 총기 난사 사건을 공식적으로 테러 행위로 선언하고, 공식 사망자 수를 피해자 중 한 명의 태아를 포함해 14명으로 늘렸습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46446",
+      "titleOriginal": "JUST IN - Elon Musk says AI superintelligence and robotics could enable everyone to live a better life than today’s billionaires, adding that this is the goal of Grok and Optimus.",
+      "url": "https://t.me/insiderpaper/46446",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:39:24.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "방금 입수 - 일론 머스크는 AI 초지능과 로봇 공학을 통해 모든 사람이 오늘날의 억만장자들보다 더 나은 삶을 살 수 있게 될 것이며, 이것이 바로 그록(Grok)과 옵티머스(Optimus)의 목표라고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10805",
+      "titleOriginal": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:39:21.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "2028년에는 신규 PS5 게임이 디스크로 출시될 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10802",
+      "titleOriginal": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:34:32.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "배터리, MagSafe, 킥스탠드를 갖춘 Mophie의 Juice Pack Extreme은 만능 iPhone 케이스입니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12794",
+      "titleOriginal": "The Afghan Ministry of Defense: We conducted raids in the Pakistani province of Balochistan in response to Pakistani raids in Nimroz province. https://afghanistan.liveuamap.com/en/2026/8-december-20-the-afghan-ministry-of-defense-we-conduct",
+      "url": "https://afghanistan.liveuamap.com/en/2026/8-december-20-the-afghan-ministry-of-defense-we-conducted",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:33:02.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "아프가니스탄 국방부: 우리는 님로즈주에서 발생한 파키스탄의 습격에 대응하여 파키스탄 발루치스탄주에서 습격을 감행했습니다. https://afghanistan.liveuamap.com/en/2026/8-december-20-the-afghan-ministry-of-defense-we-co",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12793",
+      "titleOriginal": "Federal Register: The U.S. Department of Commerce has issued a final rule easing export controls on Syria. https://syria.liveuamap.com/en/2026/8-december-20-federal-register-the-us-department-of-commerce",
+      "url": "https://syria.liveuamap.com/en/2026/8-december-20-federal-register-the-us-department-of-commerce",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:32:10.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "연방관보: 미국 상무부가 시리아에 대한 수출 통제를 완화하는 최종 규정을 발표했습니다. https://syria.liveuamap.com/en/2026/8-december-20-federal-register-the-us-department-of-commerce",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12792",
+      "titleOriginal": "Qatar calls on Iran to immediately cease all hostile actions targeting neighboring countries, their resources, and their interests. https://iran.liveuamap.com/en/2026/8-december-20-qatar-calls-on-iran-to-immediately-cease-all",
+      "url": "https://iran.liveuamap.com/en/2026/8-december-20-qatar-calls-on-iran-to-immediately-cease-all",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:27:09.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "카타르는 이란에 이웃 국가, 이웃 국가의 자원 및 이익을 겨냥한 모든 적대 행위를 즉각 중단할 것을 촉구합니다. https://iran.liveuamap.com/en/2026/8-december-20-qatar-calls-on-iran-to-immediately-cease-all",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22362",
+      "titleOriginal": "NEW - Apple launches its new \"managed financing,\" software tool on iPhones in South Africa, allowing participating lenders to enable remote \"Restricted Mode\" if a repayment is missed, which then reduces the phones functionality and restrict",
+      "url": "https://www.disclose.tv/id/7x2tdz67vl/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:24:32.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - Apple이 남아프리카공화국에서 iPhone에 대한 새로운 '관리형 금융' 소프트웨어 도구를 출시했습니다. 이를 통해 참여 대출 기관은 상환이 연체될 경우 원격으로 '제한 모드'를 활성화할 수 있으며, 이로 인해 휴대폰의 기능이 저하되고",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79669",
+      "titleOriginal": "Lawmakers in Russia passed a bill raising the maximum military service age for women from 45 to 50 starting in January",
+      "url": "https://www.themoscowtimes.com/2026/12/08/state-duma-passes-bill-raising-maximum-military-service-age-for-women-a812478",
+      "lang": "en",
+      "publishedAt": "2026-12-08T20:09:35.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아 의회는 1월부터 여성의 최대 군 복무 연령을 45세에서 50세로 상향하는 법안을 통과시켰습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46445",
+      "titleOriginal": "JUST IN - Anthropic’s Claude AI has helped a PhD student discover a potential new dwarf planet beyond Neptune, hidden in publicly available telescope data. The object is estimated to be 700 km wide.",
+      "url": "https://t.me/insiderpaper/46445",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:55:50.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 - Anthropic의 Claude AI가 박사 과정 학생이 공개적으로 이용 가능한 망원경 데이터에 숨겨진 해왕성 너머의 새로운 왜소행성 후보를 발견하는 데 도움을 주었습니다. 이 천체의 폭은 약 700km로 추정됩니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10801",
+      "titleOriginal": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:45:08.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "미 법무부, 메가스피드를 엔비디아 칩 밀수 혐의와 연관 지어",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12791",
+      "titleOriginal": "Iranian Foreign Minister Abbas Araghchi arrived in Baghdad on Tuesday evening for talks with senior Iraqi officials on bilateral relations and regional security. A planned visit to the Kurdistan Region on Wednesday will mark the second stop",
+      "url": "https://iraq.liveuamap.com/en/2026/8-december-18-iranian-foreign-minister-abbas-araghchi-arrived",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:39:17.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이란의 아바스 아라그치 외무장관이 양국 관계 및 지역 안보 문제를 논의하기 위해 이라크 고위 관계자들과의 회담을 위해 화요일 저녁 바그다드에 도착했다. 수요일에 예정된 쿠르드 지역 방문은 두 번째 방문지가 될 것이다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10800",
+      "titleOriginal": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:28:30.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Vampire Survivors가 Netflix TV 게임 라인업에 합류합니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46444",
+      "titleOriginal": "BREAKING 🚨 Steven Cheung announces he is stepping down as White House communications director.",
+      "url": "https://t.me/insiderpaper/46444",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:27:44.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 🚨 스티븐 청이 백악관 커뮤니케이션 국장직에서 물러난다고 발표했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20917",
+      "titleOriginal": "Following talks between U.S. presidential special envoys and Ushakov, Kushner reported that a large-scale prisoner exchange between Ukraine and Russia could take place before Christmas.",
+      "url": "https://t.me/wartranslated/20917",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:51:21.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "미국 대통령 특별사절단과 우샤코프 보좌관 간의 회담에 이어 쿠슈너 고문은 우크라이나와 러시아 간의 대규모 포로 교환이 성탄절 이전에 이뤄질 수 있다고 밝혔다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10799",
+      "titleOriginal": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:49:50.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "데이터 센터 업계 단체가 기업을 위한 새로운 표준을 설정했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46443",
+      "titleOriginal": "NEW: Microsoft AI CEO Mustafa Suleyman predicts AI will outperform humans at many, if not most, digital knowledge-work tasks as early as 2027 and “certainly” by 2028.",
+      "url": "https://t.me/insiderpaper/46443",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:38:13.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "신규: 마이크로소프트 AI CEO 무스타파 술레이만은 AI가 빠르면 2027년, \"확실히\" 2028년까지 많은(대부분은 아니더라도) 디지털 지식 업무에서 인간을 능가할 것이라고 예측합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20916",
+      "titleOriginal": "It seems the Russians have lost yet another aircraft.",
+      "url": "https://t.me/wartranslated/20916",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:33:37.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아가 또 다른 항공기를 잃은 것 같습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20915",
+      "titleOriginal": "The press service of the Swedish Armed Forces reported that Sweden has deployed a Patriot air defense system abroad. It has been stationed in Rzeszów, Poland, to protect a NATO logistics hub used to deliver military and civilian aid to Ukra",
+      "url": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-patriot-air-defence-system-deployed-to-poland-3486476",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:27:00.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "스웨덴 국방부 공보실은 스웨덴이 패트리어트 방공 시스템을 해외에 배치했다고 밝혔습니다. 이 시스템은 우크라이나에 군사 및 민간 지원을 제공하는 데 사용되는 NATO 물류 허브를 보호하기 위해 폴란드 제슈프에 배치되었습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10798",
+      "titleOriginal": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:24:24.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "마이크로소프트는 '인류가 AI에 대한 통제력을 상실했다'며 이에 대해 조치를 취할 때가 왔다고 말합니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10797",
+      "titleOriginal": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:19:31.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Xbox, 삼성 스마트 TV에 GTA VI 출시, 콘솔 불필요",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46442",
+      "titleOriginal": "BREAKING: Anthropic updates its usage policy, banning users from using Claude to develop new methods to break widely used encryption, including quantum-resistant cryptography, or solve the underlying mathematical problems that keep it secur",
+      "url": "https://t.me/insiderpaper/46442",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:12:35.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: Anthropic이 사용 정책을 업데이트하여 사용자가 Claude를 사용하여 양자 내성 암호화를 포함한 널리 사용되는 암호화를 해독하는 새로운 방법을 개발하거나 이를 안전하게 유지하는 기본 수학적 문제를 해결하는 것을 금지했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92485",
+      "titleOriginal": "Scientists Discover Why Your Heart Can't Heal Itself, And a Way Around It",
+      "url": "https://www.sciencealert.com/scientists-discover-why-your-heart-cant-heal-itself-and-a-way-around-it",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:06:32.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 심장이 스스로 치유될 수 없는 이유와 그 해결책을 발견했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10796",
+      "titleOriginal": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:05:30.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Canva의 새로운 AI 에이전트는 전체 플랫폼에서 디자인할 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10795",
+      "titleOriginal": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+      "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:38:12.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "카이 세낫, 트위치와 프라임 비디오를 아우르는 아마존 계약 체결",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79668",
+      "titleOriginal": "Finland announces €341m military aid package for Ukraine",
+      "url": "https://yle.fi/a/74-20261278?utm_source=social-media-share&amp;utm_medium=social&amp;utm_campaign=ylefiapp",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:34:38.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "핀란드, 우크라이나에 3억 4,100만 유로 규모의 군사 지원 패키지 발표",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20912",
+      "titleOriginal": "Trump has repeatedly stated that the presence of American business already serves as an automatic security guarantee. However, this clearly does not work, as Russian forces have once again attacked a facility belonging to the U.S. company M",
+      "url": "https://t.me/wartranslated/20912",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:31:36.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "트럼프 대통령은 미국 기업의 진출 자체가 이미 자동적인 안보 보장 역할을 한다고 거듭 밝혔습니다. 그러나 러시아군이 미국 기업 M의 시설을 또다시 공격했기 때문에 이러한 주장은 명백히 성립하지 않습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79667",
+      "titleOriginal": "South Korea plans to lower age of criminal responsibility to 13",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-plans-lower-age-criminal-responsibility-to-13-2026-12-08",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:24:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "한국, 형사 책임 연령을 13세로 낮출 계획",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46441",
+      "titleOriginal": "US indicts three on smuggling Nvidia chips to China",
+      "url": "https://insiderpaper.com/us-indicts-three-on-smuggling-nvidia-chips-to-china/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:22:52.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "미국, 엔비디아 칩을 중국으로 밀수입한 3명 기소",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22361",
+      "titleOriginal": "JUST IN - Estonia's defense minister says around 100 UK troops are digging trenches on Estonia's border with Russia to retard any future Russian attack in the event of war.",
+      "url": "https://t.me/disclosetv/22361",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:10:08.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 전해진 소식 - 에스토니아 국방부 장관이 전쟁이 발발할 경우 향후 러시아의 공격을 지연시키기 위해 약 100명의 영국군이 러시아와 접한 에스토니아 국경에 참호를 파고 있다고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10794",
+      "titleOriginal": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:03:52.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Google의 Nano Banana 3 AI 이미지 생성기는 사용자의 맞춤 스타일과 일치시킬 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20911",
+      "titleOriginal": "A Russian propagandist reported that power went out across almost the entire occupied Donetsk region.",
+      "url": "https://t.me/wartranslated/20911",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:59:43.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 선전 담당자는 점령된 도네츠크 지역 거의 전역에서 정전이 발생했다고 전했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46440",
+      "titleOriginal": "JUST IN - Microsoft warns AI agents are communicating in a language humans can’t understand",
+      "url": "https://insiderpaper.com/microsoft-warns-ai-agents-are-communicating-in-a-language-humans-cant-understand/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:46:59.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "방금 입수 - Microsoft, AI 에이전트가 인간이 이해할 수 없는 언어로 소통하고 있다고 경고",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10793",
+      "titleOriginal": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "url": "https://telegra.ph/The-Apple-Watch-Series-12-has-returned-to-its-lowest-price-t-12-08",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:44:34.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "애플 워치 시리즈 12가 지금까지 최저가로 돌아왔습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22360",
+      "titleOriginal": "NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
+      "url": "https://www.disclose.tv/id/ozptglyr5s/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:37:18.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 미국 전략 비축유가 기록이 시작된 이래 최저 수준에 도달했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79666",
+      "titleOriginal": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+      "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html?unlocked_article_code=1.WVE.bNC_.JGvUQXwoSgKA&amp;smid=nytcore-ios-share",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:34:35.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국, 캐나다 군을 주요 미군 주도 훈련에서 배제할 계획",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46439",
+      "titleOriginal": "BREAKING: Microsoft warns AI could rapidly evolve beyond human control, calling for a ban on the development of advanced AI models without meaningful human oversight.",
+      "url": "https://insiderpaper.com/microsoft-sounds-alarm-on-ai-risks-urges-self-improvement-limits/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:19:08.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 마이크로소프트가 AI가 인간의 통제를 벗어나 빠르게 진화할 수 있다고 경고하며, 의미 있는 인간의 감독 없이 고급 AI 모델을 개발하는 것을 금지할 것을 촉구했습니다",
+      "translated": true
+    },
     {
       "id": "theverge_news:10792",
       "titleOriginal": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
@@ -664,17 +1214,6 @@
       "translated": true
     },
     {
-      "id": "worldnews:79652",
-      "titleOriginal": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-      "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html?smid=nytcore-ios-share",
-      "lang": "en",
-      "publishedAt": "2026-12-08T02:29:18.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-      "translated": false
-    },
-    {
       "id": "worldnews:79651",
       "titleOriginal": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang",
@@ -682,8 +1221,8 @@
       "publishedAt": "2026-12-08T01:34:09.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
-      "translated": false
+      "title": "중국, 미국에 중국인 셰프 재키 량 살해범 '엄중' 처벌 촉구",
+      "translated": true
     },
     {
       "id": "sciencealert:92477",
@@ -693,8 +1232,8 @@
       "publishedAt": "2026-12-08T01:21:24.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "WHO Confirms: Smoking Cannabis Probably Causes Cancer",
-      "translated": false
+      "title": "WHO 확인: 대마초 흡연은 암을 유발할 가능성이 높음",
+      "translated": true
     },
     {
       "id": "theverge_news:10782",
@@ -704,8 +1243,8 @@
       "publishedAt": "2026-12-08T00:43:51.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "translated": false
+      "title": "레고는 이 작동하는 시계 기어박스와 같은 3D 프린팅 부품을 출하하기 시작했습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79650",
@@ -715,8 +1254,8 @@
       "publishedAt": "2026-12-07T23:59:09.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "UK to deliver \"significant\" package of Storm Shadow missiles to Ukraine",
-      "translated": false
+      "title": "영국, 우크라이나에 '대규모' 스톰 섀도우 미사일 패키지 제공 예정",
+      "translated": true
     },
     {
       "id": "theverge_news:10781",
@@ -726,8 +1265,8 @@
       "publishedAt": "2026-12-07T23:58:22.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "translated": false
+      "title": "확인: 에이서와 베스트바이의 1,300달러짜리 게이밍 핸드헬드 가격은 너무 저렴해서 믿기 어려웠습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:10774",
@@ -737,8 +1276,8 @@
       "publishedAt": "2026-12-07T23:48:44.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "translated": false
+      "title": "NASA의 새로운 로만 우주 망원경(Roman Space Telescope)에서 촬영한 첫 번째 사진입니다",
+      "translated": true
     },
     {
       "id": "worldnews:79649",
@@ -748,8 +1287,8 @@
       "publishedAt": "2026-12-07T23:39:20.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Russia is not willing to engage with Europe in negotiations to end the war in Ukraine despite Europe’s readiness, says NATO Secretary General Rutte, as the conflict nears its five-year mark",
-      "translated": false
+      "title": "러시아가 우크라이나 전쟁 종식을 위한 유럽과의 협상에 응할 의사가 없다고 나토 사무총장 뤼터가 밝혔습니다. 이는 우크라이나 전쟁이 발발한 지 5년이 다가오는 시점에 나온 발언입니다",
+      "translated": true
     },
     {
       "id": "worldnews:79648",
@@ -759,8 +1298,8 @@
       "publishedAt": "2026-12-07T23:19:25.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "U.S. Blocks Japan From Building More Than 30 PAC-3 MSE Interceptors a Year, Warning for Ukraine's Patriot Localization Plans",
-      "translated": false
+      "title": "미국, 일본의 연간 PAC-3 MSE 요격 미사일 30기 이상 생산 금지, 우크라이나의 패트리어트 현지화 계획에 경고",
+      "translated": true
     },
     {
       "id": "disclosetv:22348",
@@ -1113,545 +1652,6 @@
       "region": "테크",
       "title": "Xbox now lets you sign-in with a Google or Apple account",
       "translated": false
-    },
-    {
-      "id": "disclosetv:22346",
-      "titleOriginal": "NOW - Vatican Christmas tree is lit up in a dazzling blue and white.",
-      "url": "https://t.me/disclosetv/22346",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:36:16.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "NOW - Vatican Christmas tree is lit up in a dazzling blue and white.",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46421",
-      "titleOriginal": "NEW - Search underway for Cuba leaflet drop pilot in Florida Everglades",
-      "url": "https://insiderpaper.com/search-underway-for-cuba-leaflet-drop-pilot-in-florida-everglades/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:33:59.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "NEW - Search underway for Cuba leaflet drop pilot in Florida Everglades",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46420",
-      "titleOriginal": "BREAKING: Zelensky says 'worried' right-wing Le Pen might win France's election",
-      "url": "https://t.me/insiderpaper/46420",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:17:19.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING: Zelensky says 'worried' right-wing Le Pen might win France's election",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22345",
-      "titleOriginal": "JUST IN - Nvidia's board is being sued for rehiring Jensen Huang as CEO after his affair with a reported Chinese intelligence asset.",
-      "url": "https://www.disclose.tv/id/0bk68gau7r/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:17:18.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "JUST IN - Nvidia's board is being sued for rehiring Jensen Huang as CEO after his affair with a reported Chinese intelligence asset.",
-      "translated": false
-    },
-    {
-      "id": "worldnews:79643",
-      "titleOriginal": "Zelensky Says Russia Is at Its Weakest on the Battlefield in Years",
-      "url": "https://www.kyivpost.com/post/92299",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:14:02.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Zelensky Says Russia Is at Its Weakest on the Battlefield in Years",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46419",
-      "titleOriginal": "BREAKING: AI COULD BREAK NATO'S ENCRYPTION SOONER THAN FEARED, ALLIANCE CHIEF WARNS - FT",
-      "url": "https://t.me/insiderpaper/46419",
-      "lang": "en",
-      "publishedAt": "2026-12-07T17:06:01.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING: AI COULD BREAK NATO'S ENCRYPTION SOONER THAN FEARED, ALLIANCE CHIEF WARNS - FT",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46416",
-      "titleOriginal": "85 years ago, on December 7, 1941, Japan launched a surprise attack on Pearl Harbor, Hawaii, killing 2,403 Americans and wounding 1,178.",
-      "url": "https://t.me/insiderpaper/46416",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:42:17.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "85 years ago, on December 7, 1941, Japan launched a surprise attack on Pearl Harbor, Hawaii, killing 2,403 Americans and wounding 1,178.",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22344",
-      "titleOriginal": "JUST IN - NATO chief warns AI could break the military alliance’s encryption sooner than feared — FT",
-      "url": "https://t.me/disclosetv/22344",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:39:50.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "JUST IN - NATO chief warns AI could break the military alliance’s encryption sooner than feared — FT",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46415",
-      "titleOriginal": "BREAKING - NATO taking AI encryption risk 'very seriously': Rutte",
-      "url": "https://insiderpaper.com/nato-taking-ai-encryption-risk-very-seriously-rutte/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:32:28.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING - NATO taking AI encryption risk 'very seriously': Rutte",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22343",
-      "titleOriginal": "NEW - Andy Burnham and Zelensky play doubles table tennis at Downing Street alongside people with UK-made prosthetics, which are also helping wounded Ukrainian soldiers.",
-      "url": "https://t.me/disclosetv/22343",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:30:24.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "NEW - Andy Burnham and Zelensky play doubles table tennis at Downing Street alongside people with UK-made prosthetics, which are also helping wounded Ukrainian soldiers.",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46414",
-      "titleOriginal": "JUST IN - NATO chief vows to ‘work tirelessly’ for strong alliance whoever wins French election",
-      "url": "https://insiderpaper.com/nato-chief-vows-to-work-tirelessly-for-strong-alliance-whoever-wins-french-election/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:11:54.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "JUST IN - NATO chief vows to ‘work tirelessly’ for strong alliance whoever wins French election",
-      "translated": false
-    },
-    {
-      "id": "worldnews:79642",
-      "titleOriginal": "Pakistan using mosque-like structures in PoK to shelter terrorists targeting India: Report",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-using-mosque-like-structures-in-pok-to-shelter-terrorists-targeting-india-report/articleshow/136527000.cms",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:04:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Pakistan using mosque-like structures in PoK to shelter terrorists targeting India: Report",
-      "translated": false
-    },
-    {
-      "id": "worldnews:79641",
-      "titleOriginal": "Eisenkot opposition has proposed a bill to repeal the law that defines Israel as a Jewish state.",
-      "url": "https://www.jns.org/news/israel-news/nation-state-law-latest-target-of-eisenkot-led-opposition",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:59:34.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Eisenkot opposition has proposed a bill to repeal the law that defines Israel as a Jewish state.",
-      "translated": false
-    },
-    {
-      "id": "worldnews:79640",
-      "titleOriginal": "France's Le Pen sees alliance with Italy, Spain to reform Europe",
-      "url": "https://www.lemonde.fr/en/france/article/2026/12/06/france-s-le-pen-meets-meloni-in-rome-with-eye-on-new-european-alliances_6796231_7.html",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:59:33.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "France's Le Pen sees alliance with Italy, Spain to reform Europe",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:10759",
-      "titleOriginal": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-      "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:47:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "3조 5천억 달러 규모의 스페이스X-테슬라 메가합병은 시작도 하기 전에 무산되었습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46413",
-      "titleOriginal": "Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not given the permission for nuclear negotiations.",
-      "url": "https://insiderpaper.com/iran-nuclear-chief-says-supreme-leader-has-not-allowed-nuclear-talks/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:35:49.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "이란의 모하마드 에슬라미 원자력청장은 11일(현지시간) 아야톨라 모자타바 하메네이 최고지도자가 핵 협상에 대한 허가를 내리지 않았다고 밝혔다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10758",
-      "titleOriginal": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-      "url": "https://telegra.ph/Apple-and-Sonys-latest-noise-canceling-earbuds-have-never-b-12-07",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:22:42.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "애플과 소니의 최신 노이즈 캔슬링 이어폰이 그 어느 때보다 저렴합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46412",
-      "titleOriginal": "JUST IN - Nasdaq drops as Tesla, Nvidia dive",
-      "url": "https://t.me/insiderpaper/46412",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:21:14.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 테슬라, 엔비디아 급락에 나스닥 하락",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46411",
-      "titleOriginal": "NEW - UK counter-terror police probing ‘suspicious’ package at army barracks",
-      "url": "https://insiderpaper.com/uk-counter-terror-police-probing-suspicious-package-at-army-barracks/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:09:38.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "신규 - 영국 대테러 경찰, 군 막사에서 '의심스러운' 소포 조사",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15841",
-      "titleOriginal": "French media tycoon Vincent Bollore was slapped by an unidentified white-haired man as he entered court on December 7 to stand trial on corruption and breach of trust charges.",
-      "url": "https://t.me/trtworld/15841",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:57:05.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "프랑스의 미디어 거물인 뱅상 볼로레(Vincent Bollore)가 12월 7일 부패 및 신뢰 위반 혐의로 재판을 받기 위해 법원에 들어서던 중 정체불명의 백발의 남성에게 따귀를 맞았습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20889",
-      "titleOriginal": "CIA Director John Ratcliffe: \"The average lifespan of a Russian recruit after arriving at the front line is 20 to 30 minutes.\"",
-      "url": "https://t.me/wartranslated/20889",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:46:42.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "존 래틀리프 CIA 국장: \"러시아 신병이 전선에 도착한 후 평균 생존 시간은 20~30분입니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46410",
-      "titleOriginal": "BREAKING - Tesla shares sink more than 12% as it ends SpaceX merger talks",
-      "url": "https://insiderpaper.com/tesla-shares-sink-more-than-12-as-it-ends-spacex-merger-talks/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:45:33.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 테슬라, SpaceX와의 합병 협상 종료로 주가 12% 이상 하락",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79639",
-      "titleOriginal": "German intelligence preparing to help Ukraine target sites in Russia",
-      "url": "https://tvpworld.com/96916232/germanys-bnd-plans-to-share-russian-target-coordinates-with-ukraine",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:29:22.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "독일 정보기관, 우크라이나의 러시아 내 표적 공격 지원 준비",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79638",
-      "titleOriginal": "Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years",
-      "url": "https://people.com/stonehenge-to-allow-couples-to-marry-at-iconic-landmark-first-time-5000-years-12351209",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:24:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "스톤헨지, 5,000년 만에 처음으로 상징적인 명소에서 커플의 결혼식을 허용하다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46409",
-      "titleOriginal": "lrm;NEW: Trump doubles down on plans to build Lincoln Memorial promenade",
-      "url": "https://insiderpaper.com/trump-doubles-down-on-plans-to-build-lincoln-memorial-promenade/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:20:15.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 트럼프 대통령, 링컨 기념관 산책로 건설 계획을 더욱 강력히 추진",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92474",
-      "titleOriginal": "Tardigrades Could Survive More Than 1,000 Years on Mars, Experiments Show",
-      "url": "https://www.sciencealert.com/tardigrades-could-survive-more-than-1000-years-on-mars-experiments-show",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:04:16.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "실험 결과, tardigrade는 화성에서 1,000년 이상 생존할 수 있는 것으로 나타났습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92473",
-      "titleOriginal": "Parkinson's Link With Gut Bacteria Suggests Unexpected, Simple Treatment",
-      "url": "https://www.sciencealert.com/parkinsons-link-with-gut-bacteria-suggests-unexpected-simple-treatment",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:04:11.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "파킨슨병과 장내 세균의 연관성이 시사하는 예상치 못한 간단한 치료법",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20888",
-      "titleOriginal": "Zelenskyy stated that Russia is currently at its weakest on the battlefield in years, whilst Ukraine is seizing the initiative.",
-      "url": "https://t.me/wartranslated/20888",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:56:58.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "젤렌스키 대통령은 현재 러시아가 수년 만에 전장에서 가장 약한 모습을 보이고 있으며, 우크라이나가 주도권을 잡고 있다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46408",
-      "titleOriginal": "NEW: Highly mutated COVID-19 variant nicknamed ‘Perijove’ has been detected in at least 24 countries, with health authorities monitoring its spread ahead of the holiday season.",
-      "url": "https://t.me/insiderpaper/46408",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:55:07.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "신규: '페리조브'라는 별칭이 붙은 고도로 변이된 코로나19 변이가 최소 24개국에서 검출되었으며, 보건 당국은 연말연시를 앞두고 이 변이의 확산을 모니터링하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20887",
-      "titleOriginal": "Prime Minister Burnham stated that the United Kingdom is preparing a new batch of Storm Shadow missiles for Ukraine for strikes deep inside Russia, with deliveries of the cruise missiles scheduled to begin in January 2027.",
-      "url": "https://t.me/wartranslated/20887",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:52:46.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "버넘 총리는 영국이 러시아 내륙 깊숙한 곳을 타격하기 위해 우크라이나에 제공할 스톰 섀도우 미사일 신규 물량을 준비하고 있으며, 순항미사일의 인도 시기는 2027년 1월로 예정되어 있다고 밝혔다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10757",
-      "titleOriginal": "The New York Times is buying Letterboxd for $330 million",
-      "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:42:10.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "뉴욕타임스가 3억 3천만 달러에 Letterboxd를 인수합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10756",
-      "titleOriginal": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-      "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:37:28.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Wing과 DoorDash, 2027년까지 드론 배달 서비스를 7개 신규 도시로 확대",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79637",
-      "titleOriginal": "Zelenskyy: US 'can stop' war by putting pressure on Russia",
-      "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:19:20.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "젤렌스키: 미국이 러시아에 압력을 가하면 전쟁을 '멈출 수 있다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46407",
-      "titleOriginal": "JUST IN - SpaceX and Tesla were unable to reach an agreement on a merger and have terminated talks, SEC filing said Monday, calling off what could have been one of the largest corporate tie-ups ever.",
-      "url": "https://insiderpaper.com/spacex-tesla-terminated-discussions-on-merger-sec-filing/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:12:44.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 스페이스X와 테슬라는 합병에 대한 합의에 이르지 못하고 협상을 중단했다고 SEC가 월요일에 공시했습니다. 이는 사상 최대 규모의 기업 합병 중 하나가 될 수 있었던 협상이 취소된 것입니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10755",
-      "titleOriginal": "2026 was the make-or-break year for foldable phones",
-      "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:02:23.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "2026년은 폴더블폰의 성패가 갈리는 해였습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46406",
-      "titleOriginal": "BREAKING: ACCENTURE FIRES AMERICAS CEO OVER UNDISCLOSED EMPLOYEE RELATIONSHIP",
-      "url": "https://t.me/insiderpaper/46406",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:52:52.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: Accenture, 미공개 직원 관계 문제로 미주 지역 CEO 해고",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92472",
-      "titleOriginal": "Scientists Identify 2 Key Lifestyle Traits Linked to Exceptional Memory in Old Age",
-      "url": "https://www.sciencealert.com/scientists-identify-2-key-lifestyle-traits-linked-to-exceptional-memory-in-old-age",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:43:24.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "과학자들이 노년기의 탁월한 기억력과 관련된 2가지 주요 생활 습관 특성을 밝혀냈습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10754",
-      "titleOriginal": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:32:41.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "AI 편집증의 시대에 오신 것을 환영합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46405",
-      "titleOriginal": "lrm;NEW: US AI companies Anduril Industries and Palantir Technologies entered the world’s top 100 arms makers in 2025 as sales by major weapons producers hit a record US$766 billion, the Stockholm International Peace Research Institute (SIP",
-      "url": "https://insiderpaper.com/us-ai-companies-become-top-arms-makers-amid-record-sales-sipri/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:30:16.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 미국의 AI 기업인 안두릴 인더스트리즈(Anduril Industries)와 팔란티어 테크놀로지스(Palantir Technologies)가 2025년 세계 100대 무기 제조업체에 진입했으며, 주요 무기 제조업체의 매출은 사상 최고치인 7,660억 달러에 달했다고 스톡홀",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10753",
-      "titleOriginal": "Tesla and SpaceX give up on their mega merger",
-      "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:18:11.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "테슬라와 스페이스X, 메가 합병 포기",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15840",
-      "titleOriginal": "The US military struck an Angola-flagged commercial tanker with precision munitions in the Gulf of Oman after it allegedly attempted to breach the blockade of Iranian ports. US Central Command said the vessel repeatedly tried to evade US fo",
-      "url": "https://t.me/trtworld/15840",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:09:43.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "미국군은 이란 항구 봉쇄를 위반하려 했다는 혐의를 받은 앙골라 국적의 상업용 유조선을 오만만에서 정밀 무기로 공격했다. 미국 중앙사령부는 이 선박이 미군을 여러 차례 회피하려 했다고 밝혔다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10752",
-      "titleOriginal": "The biggest game of the year is made up of the tiniest details",
-      "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:03:41.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "올해 가장 큰 경기는 가장 작은 디테일로 이루어져 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20886",
-      "titleOriginal": "It is reported that drones launched a massive attack on Belgorod overnight. Fires broke out in the city following air defense operations.",
-      "url": "https://t.me/wartranslated/20886",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:03:07.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "드론이 밤새 벨고로드에 대대적인 공격을 가한 것으로 전해졌습니다. 방공 작전이 펼쳐진 후 도시 곳곳에서 화재가 발생했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46404",
-      "titleOriginal": "BREAKING - SpaceX and Tesla 'terminated discussions' on merger: SEC filing",
-      "url": "https://t.me/insiderpaper/46404",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:00:17.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 스페이스X와 테슬라, 합병 논의 '중단': SEC 신고서",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20885",
-      "titleOriginal": "Budanov commented on the upcoming prisoner exchange and the next round of negotiations.",
-      "url": "https://t.me/wartranslated/20885",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:56:44.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "부다노프 국장은 다가오는 포로 교환과 다음 회차 협상에 대해 언급했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79636",
-      "titleOriginal": "Trump adviser says Ukraine has not been invited to G20 summit because it is not a member",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066365/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:54:09.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프 대통령의 고문이 우크라이나가 G20 정상회의 회원국이 아니기 때문에 초청받지 못했다고 밝혔다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46403",
-      "titleOriginal": "lrm;NEW: Vietnam publishes $920 million ‘Trump Tower’ plans for Hanoi",
-      "url": "https://insiderpaper.com/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:46:24.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 베트남, 하노이에 9억 2천만 달러 규모의 '트럼프 타워' 계획 발표",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79635",
-      "titleOriginal": "'I know that we will win' — Commander-in-Chief Drapatyi wants to reclaim all of Ukraine",
-      "url": "https://kyivindependent.com/i-know-that-we-will-win-commander-in-chief-drapatyi-wants-to-reclaim-all-of-ukraine/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:39:37.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우리가 승리할 것임을 안다' — 드라파티 총사령관, 우크라이나 전역을 되찾고자 함",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46402",
-      "titleOriginal": "lrm;Malaysia confirmed Monday that the search for missing flight MH370 has resumed, offering new hope for solving an aviation mystery after more than a decade.",
-      "url": "https://insiderpaper.com/malaysia-says-search-for-missing-flight-mh370-has-resumed/",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:13:24.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;말레이시아는 월요일, 실종된 MH370편 수색이 재개되었음을 확인하며 10년이 넘는 기간 동안 미궁에 빠졌던 항공 사고의 미스터리를 해결할 새로운 희망을 제시했습니다",
-      "translated": true
     }
   ]
 }
