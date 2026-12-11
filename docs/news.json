@@ -1,8 +1,426 @@
 {
-  "updatedAt": "2026-12-10T21:15:23.730Z",
+  "updatedAt": "2026-12-11T11:02:08.485Z",
   "count": 150,
-  "translatedCount": 118,
+  "translatedCount": 138,
   "items": [
+    {
+      "id": "liveuamap:12808",
+      "titleOriginal": "Iran's Revolutionary Guard Navy: Two oil tankers have exploded in the eastern part of the Strait of Hormuz and north of Ghavam Island. https://iran.liveuamap.com/en/2026/11-december-10-irans-revolutionary-guard-navy-two-oil-tankers",
+      "url": "https://iran.liveuamap.com/en/2026/11-december-10-irans-revolutionary-guard-navy-two-oil-tankers",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:29:30.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이란 혁명수비대 해군: 호르무즈 해협 동부와 가밤섬 북쪽에서 유조선 2척이 폭발했습니다. https://iran.liveuamap.com/en/2026/11-december-10-irans-revolutionary-guard-navy-two-oil-tankers",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22394",
+      "titleOriginal": "JUST IN - U.S. officials have pressed Cuba's leadership to accept exile in Turkey or face the risk of invasion.",
+      "url": "https://www.disclose.tv/id/hu0g5fpzv8/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:18:46.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 미국 정부 관계자들이 쿠바 지도부에 터키로 망명할 것을 압박하고 있으며, 이를 거부할 경우 침공 위험에 직면할 것이라고 경고했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20974",
+      "titleOriginal": "A passenger car exploded in central Kyiv and it is not linked to an attack on the city, Mayor Klitschko says. Police say the blast on Velyka Zhytomyrska Street set two cars on fire. Preliminary information from both says people died.",
+      "url": "https://t.me/wartranslated/20974",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:16:37.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "클리치코 시장은 키이우 중심가에서 승용차가 폭발했지만 이는 도시를 겨냥한 공격과는 관련이 없다고 밝혔습니다. 경찰은 벨리카 지토미르스카 거리에서 발생한 폭발로 차량 2대가 불탔다고 밝혔습니다. 두 기관의 예비 정보에 따르면 사망자가 발생한 것으로 알려졌습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92505",
+      "titleOriginal": "A Student Noticed Something Strange About This Snake Stored in a Jar Since 1965",
+      "url": "https://www.sciencealert.com/a-student-noticed-something-strange-about-this-snake-stored-in-a-jar-since-1965",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:12:49.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "한 학생이 1965년부터 유리병에 보관된 이 뱀에서 이상한 점을 발견했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92504",
+      "titleOriginal": "Cuttlefish Have Surprisingly Complex Personalities, And They Wear Them on Their Skin",
+      "url": "https://www.sciencealert.com/cuttlefish-have-surprisingly-complex-personalities-and-they-wear-them-on-their-skin",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:12:44.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "갑오징어는 놀라울 정도로 복잡한 성격을 가지고 있으며, 그 성격을 피부에 드러냅니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79729",
+      "titleOriginal": "Punch the monkey dies, Japan's Ichikawa zoo says",
+      "url": "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:04:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "일본 이치카와 동물원, '원숭이 때리기' 원숭이 폐사",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46499",
+      "titleOriginal": "BREAKING: Punch, a plush-clutching Japanese baby monkey that became a global online sensation after it was abandoned by its mother, has died, his zoo said on Friday.",
+      "url": "https://insiderpaper.com/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:01:27.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 엄마 원숭이에게 버림받은 후 전 세계적인 온라인 화제가 된 일본의 아기 원숭이 '펀치'가 사망했다고 동물원이 금요일에 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46498",
+      "titleOriginal": "BREAKING: Sam Altman and Bill Gates’ passport details exposed after security flaws in immigration systems across six countries compromised the sensitive travel and passport data of millions of people",
+      "url": "https://t.me/insiderpaper/46498",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:00:30.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 샘 알트먼(Sam Altman)과 빌 게이츠(Bill Gates)의 여권 정보가 유출되었습니다. 6개국의 이민 시스템 보안 취약점으로 인해 수백만 명의 민감한 여행 및 여권 정보가 유출되었습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20968",
+      "titleOriginal": "Naftogaz Group says Russia hit the Kherson thermal power plant with seven guided aerial bombs, one of the heaviest attacks on it ever. A fire and heavy destruction followed. Staff were unharmed thanks to safety measures, but the threat of r",
+      "url": "https://t.me/wartranslated/20968",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:39:09.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "나프토가즈 그룹은 러시아가 헤르손 화력발전소를 유도 폭탄 7발로 공격했으며, 이는 이 발전소에 가해진 공격 중 가장 강력한 것 중 하나라고 밝혔습니다. 이후 화재가 발생하고 심각한 파괴가 뒤따랐습니다. 안전 조치 덕분에 직원들은 다치지 않았지만, (내용이 잘리지 않음)",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20966",
+      "titleOriginal": "Drones attacked the Akron chemical plant in Veliky Novgorod, which makes dual-use products that can go into explosives. Water supply disappeared in some districts of the city after the attack.",
+      "url": "https://t.me/wartranslated/20966",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:33:20.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "드론이 폭발물에 사용될 수 있는 이중 용도 제품을 생산하는 벨리키노브고로드의 아크론 화학 공장을 공격했습니다. 공격 이후 도시의 일부 지역에서 상수도 공급이 중단되었습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92503",
+      "titleOriginal": "Scientists Identify 3 Key Risk Factors For Lower Back Pain, The World's Leading Cause of Disability",
+      "url": "https://www.sciencealert.com/scientists-identify-3-key-risk-factors-for-lower-back-pain-the-worlds-leading-cause-of-disability",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:21:06.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 전 세계적으로 장애의 주요 원인인 요통의 3가지 주요 위험 인자를 밝혀냈습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10869",
+      "titleOriginal": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:09:00.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "비난이 쏟아지자, Chamberlain은 사용자의 데이터가 자사의 소유가 아니라고 결정합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79728",
+      "titleOriginal": "Ukraine and Moldova to Be Treated Like EU Members Under New Military Transport Rules",
+      "url": "https://united24media.com/world/ukraine-and-moldova-to-be-treated-like-eu-members-under-new-military-transport-rules-25135",
+      "lang": "en",
+      "publishedAt": "2026-12-11T08:24:04.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나와 몰도바, 새로운 군수 수송 규정에 따라 EU 회원국과 동등한 대우를 받게 될 예정",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46497",
+      "titleOriginal": "BREAKING: Japan deploys long-range missiles near Russia",
+      "url": "https://t.me/insiderpaper/46497",
+      "lang": "en",
+      "publishedAt": "2026-12-11T07:44:38.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 일본, 러시아 인근에 장거리 미사일 배치",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79727",
+      "titleOriginal": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+      "url": "https://apnews.com/article/france-ukraine-aid-le-pen-melenchon-election-908db7b150f025922639ecb33d5e38a2",
+      "lang": "en",
+      "publishedAt": "2026-12-11T07:39:23.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나의 젤렌스키 대통령, 프랑스 대선에 대해 '우려'를 표명",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46496",
+      "titleOriginal": "Insider Paper has gather a list of world leaders who have left office, been ousted, resigned or completed their terms this year:",
+      "url": "https://t.me/insiderpaper/46496",
+      "lang": "en",
+      "publishedAt": "2026-12-11T07:34:24.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "인사이더 페이퍼(Insider Paper)는 올해 퇴임하거나, 축출되거나, 사임하거나, 임기를 마친 세계 지도자들의 명단을 모았습니다",
+      "translated": true
+    },
+    {
+      "id": "bloomberg:3226",
+      "titleOriginal": "LIVE NOW: Wall Street’s move to overnight trading of US stocks is off to a fast start in Asia. Bloomberg journalists answer your questions on what this means for liquidity, volatility and Asian exchanges, in a Live Q&A. https://bloom.bg/4tO",
+      "url": "https://bloom.bg/4tO9fWw",
+      "lang": "en",
+      "publishedAt": "2026-12-11T07:15:19.000Z",
+      "source": "Bloomberg",
+      "region": "경제",
+      "title": "지금 라이브: 월스트리트의 미국 주식 야간 거래 전환이 아시아에서 빠르게 시작되고 있습니다. 블룸버그 기자들이 라이브 Q&A에서 이러한 변화가 유동성, 변동성 및 아시아 증권거래소에 어떤 의미를 갖는지에 대한 여러분의 질문에 답해드립니다. https://bloom.bg/4tO",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15856",
+      "titleOriginal": "Will Israel under new premier Gadi Eisenkot change its course on Palestine? Or will he continue Netanyahu’s brutal assault on Gaza and the occupied territories?",
+      "url": "https://trt.world/cvvd",
+      "lang": "en",
+      "publishedAt": "2026-12-11T06:35:44.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "새로운 총리 가디 아이젠코트(Gadi Eisenkot) 아래에서 이스라엘은 팔레스타인에 대한 정책을 바꿀 것인가? 아니면 네타냐후 총리가 가자지구와 점령지에 가한 잔혹한 공격을 계속할까요?",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15855",
+      "titleOriginal": "Follow our Daily News Brief for Friday, December 11th",
+      "url": "https://trt.world/cvvp",
+      "lang": "en",
+      "publishedAt": "2026-12-11T05:47:58.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 11일 금요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79726",
+      "titleOriginal": "China's Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
+      "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns",
+      "lang": "en",
+      "publishedAt": "2026-12-11T05:04:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국 태평양 사령관, 중국의 대만 점령 가능성에 대한 자신감이 커지고 있다고 경고",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92502",
+      "titleOriginal": "Scientists Accidentally Created 'Unpoppable' Bubbles That Even Survive Being Pierced by a Needle",
+      "url": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle",
+      "lang": "en",
+      "publishedAt": "2026-12-11T04:55:50.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 우연히 '터지지 않는' 거품을 만들었는데, 이 거품은 심지어 바늘로 찔려도 살아남습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79724",
+      "titleOriginal": "EU to ban cage farming for hens, culling of chicks.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/10/eu-to-ban-cage-farming-for-hens-culling-of-chicks_6800026_4.html",
+      "lang": "en",
+      "publishedAt": "2026-12-11T03:54:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "EU, 암탉 사육용 케이지 사용 및 병아리 도태 금지 예정",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79723",
+      "titleOriginal": "A Toronto woman was jailed in the Philippines. Pearson Airport took weeks to send the footage that proved her innocence",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/pearson-airport-took-3-weeks-to-send-footage-that-freed-woman-imprisoned-in-philippines-committee-hears/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T03:34:14.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "토론토 출신의 한 여성이 필리핀에서 수감되었습니다. 피어슨 공항은 그녀의 무죄를 입증하는 영상을 보내는 데 몇 주가 걸렸습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10868",
+      "titleOriginal": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "lang": "en",
+      "publishedAt": "2026-12-11T02:59:50.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Big Walk 개발자가 '팔레스타인 해방'을 외치며 The Game Awards에서 Xbox 보이콧을 촉구했습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10867",
+      "titleOriginal": "Fallout season 3 streams in the summer",
+      "url": "https://www.theverge.com/entertainment/1054431/fallouts-season-3-trailer-amazon-prime-video",
+      "lang": "en",
+      "publishedAt": "2026-12-11T01:59:40.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "폴아웃 시즌 3는 여름에 스트리밍됩니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10866",
+      "titleOriginal": "The next BioShock is a new shooter called Memento Mori",
+      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "lang": "en",
+      "publishedAt": "2026-12-11T01:30:04.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "다음 바이오쇼크는 Memento Mori라는 새로운 슈팅 게임입니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10865",
+      "titleOriginal": "The Game Awards 2026: All the biggest news and trailers",
+      "url": "https://telegra.ph/The-Game-Awards-2026-All-the-biggest-news-and-trailers-12-11",
+      "lang": "en",
+      "publishedAt": "2026-12-11T00:30:03.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "2026년 게임 어워드: 모든 주요 소식과 트레일러",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79722",
+      "titleOriginal": "European Parliament proposes 100,000-strong EU rapid reaction force, including Ukrainian troops, to act when Nato decision-making is blocked",
+      "url": "https://newsukraine.rbc.ua/news/eu-unveils-backup-defense-plan-with-ukraine-1796904775.html",
+      "lang": "en",
+      "publishedAt": "2026-12-10T23:24:32.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "유럽의회, 나토 의사결정이 차단될 때 대응하기 위해 우크라이나군을 포함한 10만 명 규모의 EU 신속 대응군을 제안",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22393",
+      "titleOriginal": "NEW - Senior Google engineer quits and warns Google is developing AI for autonomous weapons.",
+      "url": "https://www.disclose.tv/id/7wcj4c0eek/",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:19:50.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 구글의 수석 엔지니어가 사직하며 구글이 자율 무기용 AI를 개발하고 있다고 경고했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79721",
+      "titleOriginal": "Kremlin ties found behind Europe's anti-rearmament protests, report shows",
+      "url": "https://kyivindependent.com/exclusive-russia-linked-networks-tied-to-europes-anti-war-protests-report-shows/",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:19:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "유럽의 재무장 반대 시위 배후에 크렘린과의 연계가 있음이 보고서에 드러남",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79720",
+      "titleOriginal": "Eisenkot set to unseat Netanyahu as Israeli prime minister",
+      "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:04:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "아이젠코트, 이스라엘 총리 네타냐후 축출 준비",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10864",
+      "titleOriginal": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:03:24.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "오디세이 4K 블루레이는 그런 식으로 보여야 합니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10863",
+      "titleOriginal": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:03:23.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "HomeView의 첫 번째 대규모 업데이트를 통해 ChatGPT 및 Claude와 같은 AI 어시스턴트와 채팅할 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10862",
+      "titleOriginal": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "url": "https://telegra.ph/The-PlayStation-5-is-back-in-stock-likely-for-a-very-limite-12-10",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:58:33.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "플레이스테이션 5가 다시 입고되었으며, 아마도 매우 한정된 기간 동안만 구매할 수 있을 것입니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:20965",
+      "titleOriginal": "Fuel shortages at Russian gas stations continue, and everyday life for Russians is getting more interesting.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:58:09.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 주유소의 연료 부족 사태가 계속되고 있으며, 러시아인들의 일상은 점점 더 흥미로워지고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79719",
+      "titleOriginal": "Zelenskyy: Putin wants to keep fighting for as long as he has power to kill",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067184/",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:54:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "젤렌스키: 푸틴은 죽일 힘이 있는 한 계속 싸우고 싶어 한다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10861",
+      "titleOriginal": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:29:37.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "젠슨 황, 칩 밀수를 방지하기 위해 Nvidia가 AI 클라우드 시스템의 '소유권을 유지'할 것이라고 밝힘",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46495",
+      "titleOriginal": "BREAKING: Don McLean, the singer best known for his 1971 hit \"American Pie,\" is dead at 81",
+      "url": "https://t.me/insiderpaper/46495",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:23:12.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 1971년 히트곡 '아메리칸 파이'로 가장 잘 알려진 가수 돈 매클린이 81세의 나이로 사망했습니다",
+      "translated": true
+    },
     {
       "id": "worldnews:79718",
       "titleOriginal": "Netanyahu ousted as Eisenkot becomes Israel’s new prime minister",
@@ -660,8 +1078,8 @@
       "publishedAt": "2026-12-10T14:33:24.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;NEW: China annual vehicle exports top 10 million for first time: industry group",
-      "translated": false
+      "title": "lrm;신규: 중국 연간 자동차 수출액이 사상 최초로 1,000만 대를 넘어섰다고 밝힌 업계 단체",
+      "translated": true
     },
     {
       "id": "wartranslated:20950",
@@ -671,8 +1089,8 @@
       "publishedAt": "2026-12-10T14:33:13.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Russians have published a video showing them deliberately directing their drones into the apartments of civilians in Kherson.",
-      "translated": false
+      "title": "러시아군은 헤르손의 민간인 아파트에 의도적으로 드론을 투하하는 모습을 담은 동영상을 공개했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:20948",
@@ -682,8 +1100,8 @@
       "publishedAt": "2026-12-10T14:29:40.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "An attack on the Bolkhov Semiconductor Device Plant in Russia's Oryol region has been confirmed. Its products are used, in particular, to manufacture \"Iskander-M\" missile systems and \"Orion\" reconnaissance and strike drones. Preliminary rep",
-      "translated": false
+      "title": "러시아 오룔 지역의 볼호프 반도체 소자 공장에 대한 공격이 확인되었습니다. 이 공장의 제품은 특히 '이스칸데르-M' 미사일 시스템과 '오리온' 정찰 및 공격 드론을 제조하는 데 사용됩니다. 예비 보고에 따르면,",
+      "translated": true
     },
     {
       "id": "theverge_news:10845",
@@ -693,8 +1111,8 @@
       "publishedAt": "2026-12-10T14:05:01.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "translated": false
+      "title": "저는 구글의 트렌디한 신상 AI 안경을 일주일 동안 착용해 보았습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46477",
@@ -704,8 +1122,8 @@
       "publishedAt": "2026-12-10T13:57:45.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;NEW: House passes bill to ban US imports of Chinese autos",
-      "translated": false
+      "title": "lrm;새로운 소식: 미국 하원이 중국산 자동차 수입을 금지하는 법안을 통과시켰습니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92499",
@@ -715,8 +1133,8 @@
       "publishedAt": "2026-12-10T13:54:09.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Dogs Have 5 Personality Types Regardless of Breed, Study Finds. Which Is Yours?",
-      "translated": false
+      "title": "연구에 따르면, 개는 품종에 관계없이 5가지 성격 유형을 가지고 있습니다. 여러분의 개는 어떤 유형인가요?",
+      "translated": true
     },
     {
       "id": "theverge_news:10844",
@@ -726,8 +1144,8 @@
       "publishedAt": "2026-12-10T13:49:03.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
-      "translated": false
+      "title": "샤오미 18은 18 Pro의 카메라 중 최고를 자랑합니다",
+      "translated": true
     },
     {
       "id": "worldnews:79711",
@@ -737,8 +1155,8 @@
       "publishedAt": "2026-12-10T13:29:09.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Zelenskyy says Ukraine sometimes went 2-3 months without US anti-ballistic missiles",
-      "translated": false
+      "title": "젤렌스키 대통령, \"우크라이나는 때때로 2~3개월 동안 미국산 대탄도미사일을 받지 못했다\"고 밝혀",
+      "translated": true
     },
     {
       "id": "disclosetv:22388",
@@ -748,8 +1166,8 @@
       "publishedAt": "2026-12-10T13:20:24.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "JUST IN - Italian sports car brand, Maserati, signs partnership with Chinese automaker JAC and Chinese tech firms HIMA and Yinwang, saying the partnership will cut planned investments by 50% and production costs by 20%.",
-      "translated": false
+      "title": "최신 소식 - 이탈리아 스포츠카 브랜드 마세라티가 중국 자동차 제조업체 JAC와 중국 기술 기업 HIMA 및 Yinwang과 파트너십을 체결했습니다. 이번 파트너십으로 계획된 투자액이 50%, 생산 비용이 20% 절감될 것이라고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46476",
@@ -759,8 +1177,8 @@
       "publishedAt": "2026-12-10T12:57:09.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;NEW: UK bans visas for Eritreans over migrant return refusal",
-      "translated": false
+      "title": "lrm;신규: 영국, 이주민 송환 거부로 에리트레아인에 대한 비자 발급 금지",
+      "translated": true
     },
     {
       "id": "trtworld:15852",
@@ -770,8 +1188,8 @@
       "publishedAt": "2026-12-10T12:54:17.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "A Russian strike on a shopping centre in Ukraine’s northern city of Chernihiv killed one person and injured 35 others, including seven children, on December 9, the Chernihiv City Council said.",
-      "translated": false
+      "title": "체르니히우 시의회는 12월 9일 우크라이나 북부 도시 체르니히우의 쇼핑센터에 대한 러시아의 공습으로 1명이 사망하고 어린이 7명을 포함한 35명이 부상을 입었다고 밝혔다",
+      "translated": true
     },
     {
       "id": "sciencealert:92498",
@@ -781,8 +1199,8 @@
       "publishedAt": "2026-12-10T12:44:58.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "End of an era as NASA's Mars Odyssey runs out of fuel after 25 years",
-      "translated": false
+      "title": "NASA의 화성 오디세이가 25년 만에 연료가 다 떨어지면서 한 시대를 마감하다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46475",
@@ -792,8 +1210,8 @@
       "publishedAt": "2026-12-10T12:32:06.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "DATA OF 1.7 MILLION PASSENGERS STOLEN IN SINGAPORE CHANGI AIRPORT CYBERATTACK",
-      "translated": false
+      "title": "싱가포르 창이공항 사이버 공격으로 170만 명의 승객 데이터 유출",
+      "translated": true
     },
     {
       "id": "worldnews:79710",
@@ -803,8 +1221,8 @@
       "publishedAt": "2026-12-10T12:14:25.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Russian nuclear plant blast killed scientists behind experimental military project",
-      "translated": false
+      "title": "러시아 원자력 발전소 폭발로 실험적 군사 프로젝트를 담당하던 과학자 사망",
+      "translated": true
     },
     {
       "id": "theverge_news:10843",
@@ -814,8 +1232,8 @@
       "publishedAt": "2026-12-10T12:04:11.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "How do you capture a data center?",
-      "translated": false
+      "title": "데이터 센터를 어떻게 포착하나요?",
+      "translated": true
     },
     {
       "id": "worldnews:79709",
@@ -825,8 +1243,8 @@
       "publishedAt": "2026-12-10T11:39:13.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Two scientists killed in Russian nuclear plant explosion ‘were working on experimental weapons’",
-      "translated": false
+      "title": "러시아 원자력 발전소 폭발로 사망한 두 명의 과학자는 '실험용 무기를 개발하고 있었다",
+      "translated": true
     },
     {
       "id": "wartranslated:20947",
@@ -836,8 +1254,8 @@
       "publishedAt": "2026-12-10T11:38:48.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "A fire has reportedly broken out on the grounds of the former Vladimir Ilyich Electromechanical Plant in Moscow. It is currently unknown what is burning at the former plant site.",
-      "translated": false
+      "title": "모스크바에 위치한 옛 블라디미르 일리치 전기기계 공장 부지에서 화재가 발생한 것으로 알려졌습니다. 현재 구 공장 부지에서 무엇이 불타고 있는지 알려지지 않았습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:20946",
@@ -847,8 +1265,8 @@
       "publishedAt": "2026-12-10T11:29:39.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "The moment a Russian jet-powered drone struck a shopping center with people inside in central Chernihiv.",
-      "translated": false
+      "title": "러시아 제트 엔진 드론이 체르니히우 중심가에 있는 쇼핑센터를 공격한 순간입니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12801",
@@ -858,8 +1276,8 @@
       "publishedAt": "2026-12-10T11:29:19.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "General Staff of the Armed Forces of Ukraine: Overnight on December 10, the Ukrainian Defense Forces struck the Atlant Aero plant in Taganrog, Russia's Rostov region. The facility produces Molniya attack and reconnaissance drones, which the",
-      "translated": false
+      "title": "우크라이나군 총참모부: 12월 10일 밤, 우크라이나군은 러시아 로스토프주 타간로크에 위치한 아틀란트 에어로(Atlant Aero) 공장을 공격했습니다. 이 시설은 러시아군이 우크라이나를 공격하는 데 사용하는 몰니야 공격 및 정찰 드론을 생산합니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12800",
@@ -869,8 +1287,8 @@
       "publishedAt": "2026-12-10T11:08:32.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Hezbollah has called on its supporters to participate in a mass mobilization in Beirut, coinciding with the cabinet meeting scheduled for 3 PM. https://lebanon.liveuamap.com/en/2026/10-december-10-hezbollah-has-called-on-its-supporters-to",
-      "translated": false
+      "title": "헤즈볼라는 오후 3시로 예정된 내각 회의와 맞물려 베이루트에서 대규모 동원 시위에 참여할 것을 지지자들에게 촉구했습니다. https://lebanon.liveuamap.com/en/2026/10-december-10-hezbollah-has-called-on-its-supporters-",
+      "translated": true
     },
     {
       "id": "disclosetv:22387",
@@ -1233,424 +1651,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "지금 - 미국 하원의장 존슨이 키파를 쓰고 랍비 솀토프와 상원의원 슈머와 함께 미국 국회의사당 메노라의 여섯 번째 촛불을 밝힙니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22382",
-      "titleOriginal": "NOW - Schumer, Jeffries and Speaker Johnson to host U.S. Capitol menorah lighting.",
-      "url": "https://t.me/disclosetv/22382",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:55:26.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 슈머, 제프리스, 존슨 하원의장이 미국 국회의사당에서 하누카 촛불 점등식을 주최합니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79695",
-      "titleOriginal": "Marriage, parenthood by 32 falls sharply in South Korea: 76.9% of 32-year-old men are unmarried",
-      "url": "https://www.koreajoongangdaily.com/korea/marriage-parenthood-by-32-falls-sharply-in-korea/13011809",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:49:09.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "한국에서 32세까지 결혼 및 출산율이 급격히 하락: 32세 남성의 76.9%가 미혼",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12798",
-      "titleOriginal": "Palestinian Ministry of Health: Palestinian shot dead by Israeli settlers in south Bethlehem, West Bank https://israelpalestine.liveuamap.com/en/2026/9-december-20-palestinian-ministry-of-health-palestinian",
-      "url": "https://israelpalestine.liveuamap.com/en/2026/9-december-20-palestinian-ministry-of-health-palestinian",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:39:51.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "팔레스타인 보건부: 이스라엘 정착민이 서안지구 베들레헴 남부에서 팔레스타인인을 총격 살해 https://israelpalestine.liveuamap.com/en/2026/9-december-20-palestinian-ministry-of-health-palestinian",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10835",
-      "titleOriginal": "The Verge’s 2026 gift guide for dads",
-      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:34:06.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "The Verge의 2026년 아빠를 위한 선물 가이드",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12797",
-      "titleOriginal": "Syrian TV reports that Israeli forces are targeting the outskirts of Beit Jan, west of Damascus, with artillery fire. https://syria.liveuamap.com/en/2026/9-december-20-syrian-tv-reports-that-israeli-forces-are-targeting",
-      "url": "https://syria.liveuamap.com/en/2026/9-december-20-syrian-tv-reports-that-israeli-forces-are-targeting",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:32:28.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "시리아 국영 TV는 이스라엘군이 다마스쿠스 서쪽의 베이트잔 외곽을 포격하고 있다고 보도했습니다. https://syria.liveuamap.com/en/2026/9-december-20-syrian-tv-reports-that-israeli-forces-are-targeting",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79694",
-      "titleOriginal": "US asked Ukraine not to strike Moscow during FBI director Kash Patel's unannounced visit to Moscow",
-      "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:29:20.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "미국, FBI 국장 카시 파텔의 모스크바 깜짝 방문 중 우크라이나에 모스크바 공격 자제 요청",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10834",
-      "titleOriginal": "Here are the shipping deadlines to send your holiday gifts on time",
-      "url": "https://telegra.ph/Here-are-the-shipping-deadlines-to-send-your-holiday-gifts-o-12-09-3",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:04:43.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "연말연시 선물을 제때 보내기 위한 배송 마감일은 다음과 같습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10833",
-      "titleOriginal": "YouTube now shows different thumbnails to different people",
-      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:49:31.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "이제 YouTube는 사용자마다 다른 미리 보기 이미지를 표시합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10832",
-      "titleOriginal": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-      "url": "https://telegra.ph/Ankers-140W-charger-can-power-four-gadgets-at-once-and-it-12-09-2",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:35:04.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Anker의 140W 충전기는 한 번에 4개의 기기를 충전할 수 있으며, 가격이 $60로 인하되었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20940",
-      "titleOriginal": "Secretary of State Rubio stated that Ukraine would not exist as a sovereign state if it weren't for the support of the United States.",
-      "url": "https://t.me/wartranslated/20940",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:17:50.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "루비오 국무장관은 미국의 지원이 없었다면 우크라이나는 주권 국가로서 존재하지 못했을 것이라고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22380",
-      "titleOriginal": "JUST IN - Fed unanimously raises interest rates by 25 basis points to 4%-4.25%: \"Inflation remains elevated.\"",
-      "url": "https://www.disclose.tv/id/ov1bh2p3ik/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:13:37.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 연준이 만장일치로 기준금리를 25bp 인상하여 4%~4.25%로 상향 조정: \"인플레이션이 여전히 높은 수준을 유지하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46465",
-      "titleOriginal": "BREAKING: Fed raises interest rate by 25 basis points citing 'elevated' inflation",
-      "url": "https://t.me/insiderpaper/46465",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:05:44.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 연준, '높은' 인플레이션을 이유로 기준금리를 25bp 인상",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20939",
-      "titleOriginal": "Passengers on the \"Kyiv–Lviv\" train are building a snowman right at the station at night while waiting for the air raid all-clear.",
-      "url": "https://t.me/wartranslated/20939",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:57:46.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "키이우-리비우' 열차의 승객들이 공습 경보 해제를 기다리며 밤에 역에서 바로 눈사람을 만들고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79693",
-      "titleOriginal": "FBI Director Kash Patel Makes Unannounced Moscow Visit, Reportedly Meets Russia’s FSB Chief",
-      "url": "https://united24media.com/world/fbi-director-kash-patel-makes-unannounced-moscow-visit-reportedly-meets-russias-fsb-chief-25101",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:54:15.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "카시 파텔 FBI 국장, 예고 없이 모스크바 방문…러시아 FSB 국장과 회동한 것으로 알려져",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10831",
-      "titleOriginal": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "url": "https://telegra.ph/SteelSeries-lightweight-gaming-headset-is-on-sale-for-under-12-09-2",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:34:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "SteelSeries의 가벼운 게이밍 헤드셋이 처음으로 $70 미만에 판매됩니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79692",
-      "titleOriginal": "Canada is a clear winner in EU’s latest efforts to diversify its critical mineral supply chain - Clean Energy Canada",
-      "url": "https://cleanenergycanada.org/canada-is-a-clear-winner-in-eus-new-critical-mineral-list/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:29:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "캐나다, EU의 핵심 광물 공급망 다각화 노력에서 명백한 수혜국으로 부상 - Clean Energy Canada",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10829",
-      "titleOriginal": "Kodak brings back microfilm as a backup against digital data loss",
-      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:24:32.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "코닥, 디지털 데이터 손실에 대비한 백업 수단으로 마이크로필름 부활",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10830",
-      "titleOriginal": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:24:32.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "매튜 프린스의 보안 경고로 인해 X가 클라우드플레어와 암호화폐 간의 대결 구도로 전환되었습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10827",
-      "titleOriginal": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:19:40.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Rivian, Claude, OpenAI Voice, 경로 시간 기반 스타벅스 주문 서비스를 전기차에 도입",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10828",
-      "titleOriginal": "Polymarket says gambling on anything is a First Amendment right",
-      "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:19:40.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Polymarket은 모든 것에 베팅하는 것이 수정헌법 제1조에 따른 권리라고 말합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10825",
-      "titleOriginal": "I dread the word ‘optimize’",
-      "url": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:04:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "저는 '최적화'라는 단어가 두렵습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10826",
-      "titleOriginal": "The Verge’s guide to affordable holiday gifts under $25",
-      "url": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:04:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "25달러 미만의 저렴한 연말연시 선물 가이드(The Verge)",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12796",
-      "titleOriginal": "Eight people were killed and 77 wounded in missile strikes on a military industrial facility in Taganrog, Russia's Rostov region. The regional governor has declared a state of emergency in the city. https://liveuamap.com/en/2026/9-december-",
-      "url": "https://liveuamap.com/en/2026/9-december-17-eight-people-were-killed-and-77-wounded-in",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:03:06.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "러시아 로스토프주 타간로크의 군수 산업 시설에 대한 미사일 공격으로 8명이 사망하고 77명이 부상당했습니다. 주지사가 해당 도시에 비상사태를 선포했습니다. https://liveuamap.com/en/2026/9-december-",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22379",
-      "titleOriginal": "JUST IN - FBI Director Kash Patel travels to Moscow to meet with Russian Federal Security Service director Alexander Bortnikov. The purpose of the unannounced trip is unknown.",
-      "url": "https://www.disclose.tv/id/sasunlx5zf/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:51:10.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "속보 - 카시 파텔 FBI 국장이 러시아 연방보안국(FSB)의 알렉산드르 보르트니코프 국장을 만나기 위해 모스크바로 향합니다. 예고 없이 이뤄진 이번 방문의 목적은 알려지지 않았습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10824",
-      "titleOriginal": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
-      "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:49:32.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "이제 Xbox에서 Windows 앱을 사용하여 맞춤형 동적 배경을 만들 수 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79691",
-      "titleOriginal": "Ukraine’s General Staff “Thanks” Gerasimov for Lying to Putin About Battlefield Victories",
-      "url": "https://united24media.com/war-in-ukraine/ukraines-general-staff-thanks-gerasimov-for-lying-to-putin-about-battlefield-victories-25098",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:49:25.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우크라이나 총참모부, 전장에서의 승리에 대해 푸틴에게 거짓말한 게라시모프에게 \"감사",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22378",
-      "titleOriginal": "JUST IN - Trump: \"'99% APPROVAL RATING IN THE REPUBLICAN PARTY!'\"",
-      "url": "https://truthsocial.com/@realDonaldTrump/posts/117757578140233634",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:47:43.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "방금 입수 - 트럼프: \"'공화당 내 지지율 99%!",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22377",
-      "titleOriginal": "NOW - Rubio, on passports: \"This year, the State Department issued 25.3 million passports... By the end of this calendar year or early next year, that process we can do almost entirely online.\"",
-      "url": "https://t.me/disclosetv/22377",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:39:45.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "현재 - 루비오 의원, 여권 발급에 대해: \"올해 국무부는 2,530만 개의 여권을 발급했습니다... 올해 말이나 내년 초까지, 이 절차를 거의 전적으로 온라인으로 처리할 수 있을 것입니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10823",
-      "titleOriginal": "The transition to post-quantum cryptography is urgent but confusing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:35:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "양자 후(post-quantum) 암호화로의 전환은 시급하지만 혼란스럽습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79690",
-      "titleOriginal": "Teacher, Nurses, Librarian Among 72 Killed in Russian Komyshuvakha Shelter Strike, BBC Finds",
-      "url": "https://united24media.com/war-in-ukraine/teacher-nurses-librarian-among-72-killed-in-russian-komyshuvakha-shelter-strike-bbc-finds-25083",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:34:31.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "BBC, 러시아의 코미슈바카 대피소 공격으로 사망한 72명 중 교사, 간호사, 사서 포함 확인",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22376",
-      "titleOriginal": "NOW - Rubio: \"Merry Christmas, Happy Hanukkah, Happy New Year.\"",
-      "url": "https://t.me/disclosetv/22376",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:34:08.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 루비오: \"메리 크리스마스, 하누카 축하합니다, 새해 복 많이 받으세요",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22375",
-      "titleOriginal": "NOW - Mitch McConnell, with labored speech, speaks on the Senate floor from a wheelchair.",
-      "url": "https://t.me/disclosetv/22375",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:25:24.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "현재 - 미치 매코널 상원 원내대표가 휠체어에 앉아 힘겹게 말을 이어가며 상원 본회의장에서 연설하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15849",
-      "titleOriginal": "Hager Mansouri, a newly qualified Muslim lawyer in France, was asked to remove her head covering before taking her professional oath during the swearing in ceremony for new members of the Lyon Bar Association. Mansouri appeared wearing a tu",
-      "url": "https://t.me/trtworld/15849",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:20:24.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "프랑스의 신임 무슬림 변호사인 하거 만수리(Hager Mansouri)는 리옹 변호사협회 신입 회원 선서식에서 전문 변호사 선서를 하기 전에 머리 가리개를 벗으라는 요청을 받았습니다. 만수리 변호사는 터번을 쓰고 나타났습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20938",
-      "titleOriginal": "During a meeting with Gerasimov, Putin stated that \"strikes on Ukraine's military-industrial complex and logistics must continue.\"",
-      "url": "https://t.me/wartranslated/20938",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:03:16.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "게라시모프와의 회담에서 푸틴 대통령은 \"우크라이나의 군수 산업과 물류에 대한 공격을 계속해야 한다\"고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22374",
-      "titleOriginal": "JUST IN - UK National Cyber Security Centre urges \"immediate action\" as hackers are actively exploiting a critical Microsoft .NET flaw letting attackers take over web servers running ASP .NET remotely without logging in.",
-      "url": "https://www.disclose.tv/id/yrgpm9h1nv/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:01:35.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 영국 국가 사이버 보안 센터(National Cyber Security Centre)가 해커들이 ASP .NET을 실행하는 웹 서버를 로그인하지 않고 원격으로 장악할 수 있도록 하는 Microsoft .NET의 치명적인 취약점을 적극적으로 악용하고 있다며 \"즉각적인",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10822",
-      "titleOriginal": "The 6G hype cycle has just begun",
-      "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:00:05.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "6G 과대광고 주기가 이제 막 시작되었습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46464",
-      "titleOriginal": "BREAKING - Diana’s ‘revenge dress’ sells for $5.8 million at New York auction",
-      "url": "https://insiderpaper.com/dianas-revenge-dress-sells-for-5-8-million-at-new-york-auction/",
-      "lang": "en",
-      "publishedAt": "2026-12-09T16:57:24.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 다이애나의 '복수 드레스'가 뉴욕 경매에서 580만 달러에 낙찰되었습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92493",
-      "titleOriginal": "The Roots of Modern Dog Breeds Go Back to The Middle Ages, Study Finds",
-      "url": "https://www.sciencealert.com/the-roots-of-modern-dog-breeds-go-back-to-the-middle-ages-study-finds",
-      "lang": "en",
-      "publishedAt": "2026-12-09T16:55:19.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "연구에 따르면 현대 개 품종의 기원은 중세로 거슬러 올라갑니다",
       "translated": true
     }
   ]
