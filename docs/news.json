@@ -1,8 +1,206 @@
 {
-  "updatedAt": "2026-12-12T19:57:56.235Z",
+  "updatedAt": "2026-12-13T08:26:48.200Z",
   "count": 150,
-  "translatedCount": 139,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "wartranslated:21042",
+      "titleOriginal": "A Russian filmed a destroyed building and two Grad MLRS crews after an accurate HIMARS strike.",
+      "url": "https://t.me/wartranslated/21042",
+      "lang": "en",
+      "publishedAt": "2026-12-13T08:24:23.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "한 러시아인이 HIMARS의 정확한 타격 후 파괴된 건물과 Grad 다연장 로켓포(MLRS) 운용팀 2명을 촬영했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21041",
+      "titleOriginal": "Asked whether Zelensky will join the G20 summit by Zoom, Trump replied that Zelensky is not a G20 member, while Russia is. Trump also says Putin will join the summit online via Zoom.",
+      "url": "https://t.me/wartranslated/21041",
+      "lang": "en",
+      "publishedAt": "2026-12-13T08:21:28.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "젤렌스키 대통령이 줌(Zoom)을 통해 G20 정상회의에 참석할 것인지 묻는 질문에 트럼프 대통령은 젤렌스키 대통령은 G20 회원국이 아니지만 러시아는 회원국이라고 답했습니다. 트럼프 대통령은 또한 푸틴 대통령이 줌(Zoom)을 통해 온라인으로 정상회담에 참석할 것이라고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21040",
+      "titleOriginal": "Trump says his message to Zelensky on the call was that he finally has to make a deal. He claims Zelensky is killing many people and that Putin wants a deal more than Zelensky does, since Russia is a very big country and Ukraine is not.",
+      "url": "https://t.me/wartranslated/21040",
+      "lang": "en",
+      "publishedAt": "2026-12-13T08:21:03.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "트럼프 대통령은 통화에서 젤렌스키 대통령에게 전한 메시지는 결국 그가 협상을 타결해야 한다는 것이었다고 말했습니다. 그는 젤렌스키가 많은 사람을 죽이고 있으며, 러시아는 매우 큰 나라지만 우크라이나는 그렇지 않기 때문에 푸틴이 젤렌스키보다 더 협상을 원한다고 주장합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21039",
+      "titleOriginal": "A Russian filmed a Ukrainian heavy drone hitting occupation logistics in occupied Mariupol.",
+      "url": "https://t.me/wartranslated/21039",
+      "lang": "en",
+      "publishedAt": "2026-12-13T08:20:37.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "한 러시아인이 점령된 마리우폴에서 우크라이나의 대형 드론이 점령군의 보급 체계를 공격하는 장면을 촬영했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79767",
+      "titleOriginal": "Canada and India Reach Sweeping Trade Deal",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "lang": "en",
+      "publishedAt": "2026-12-13T08:19:16.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "캐나다와 인도, 광범위한 무역 협정 체결",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79766",
+      "titleOriginal": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+      "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+      "lang": "en",
+      "publishedAt": "2026-12-13T07:54:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "캐나다와 인도, 거의 모든 관세를 인하하거나 철폐하는 무역 협정 발표",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15860",
+      "titleOriginal": "Follow our Daily News Brief for Sunday, December 13th",
+      "url": "https://trt.world/cvvj",
+      "lang": "en",
+      "publishedAt": "2026-12-13T07:19:25.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 13일 일요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79765",
+      "titleOriginal": "Netanyahu supporters block Tel Aviv highway, clash with police at mass anti-Eisenkot protest",
+      "url": "https://www.ynetnews.com/article/rkuuqlseqg#autoplay",
+      "lang": "en",
+      "publishedAt": "2026-12-13T04:19:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "네타냐후 지지자들이 텔아비브 고속도로를 봉쇄하고 아이젠코트 반대 대규모 시위에서 경찰과 충돌하다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92523",
+      "titleOriginal": "Gorillas Caught on Camera Forming a 'Living Ladder' in What May Be a World First",
+      "url": "https://www.sciencealert.com/gorillas-caught-on-camera-forming-a-living-ladder-in-what-may-be-a-world-first",
+      "lang": "en",
+      "publishedAt": "2026-12-13T02:03:12.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "고릴라들이 '살아있는 사다리'를 만드는 모습이 카메라에 포착되었는데, 이는 세계 최초일 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79763",
+      "titleOriginal": "Putin Considers Moving Russia’s Capital to Omsk",
+      "url": "https://ukrainetoday.org/breaking-news-putin-is-considering-moving-russias-capital-to-omsk-what-he-said/",
+      "lang": "en",
+      "publishedAt": "2026-12-13T01:29:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "푸틴 대통령, 러시아 수도를 옴스크로 이전하는 방안 고려",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79762",
+      "titleOriginal": "'As soon as they have peace, I'll go' — Trump responds to Zelensky invitation to visit Ukraine",
+      "url": "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/",
+      "lang": "en",
+      "publishedAt": "2026-12-12T22:39:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "평화가 찾아오는 즉시 가겠습니다' — 트럼프 대통령, 젤렌스키 대통령의 우크라이나 방문 초대에 응답",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22410",
+      "titleOriginal": "NEW - Yemen's Houthis say they have carried out ‌5 operations against Saudi targets.",
+      "url": "https://www.disclose.tv/id/h96tjgbtyd/",
+      "lang": "en",
+      "publishedAt": "2026-12-12T21:47:17.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "새로운 소식 - 예멘의 후티 반군은 사우디아라비아의 목표물을 상대로 5건의 작전을 수행했다고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22409",
+      "titleOriginal": "NOW - Zelensky responds to Marco Rubio's comments describing him as ungrateful.",
+      "url": "https://t.me/disclosetv/22409",
+      "lang": "en",
+      "publishedAt": "2026-12-12T21:41:25.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 젤렌스키 대통령이 마르코 루비오 상원의원의 발언에 대해 그를 '배은망덕한 사람'이라고 비판하며 대응했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92522",
+      "titleOriginal": "A High-Iron Ancient 'Super Grain' Could Help Fight Anemia Without Hurting Gut Health",
+      "url": "https://www.sciencealert.com/a-high-iron-ancient-super-grain-could-help-fight-anemia-without-hurting-gut-health",
+      "lang": "en",
+      "publishedAt": "2026-12-12T21:31:49.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "철분이 풍부한 고대 '슈퍼 곡물'이 장 건강을 해치지 않으면서 빈혈을 예방하는 데 도움이 될 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22408",
+      "titleOriginal": "NOW - Zelensky says he feels \"badly\" that he is not attending G20.",
+      "url": "https://t.me/disclosetv/22408",
+      "lang": "en",
+      "publishedAt": "2026-12-12T21:17:52.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 젤렌스키 대통령은 G20에 참석하지 못하는 것이 \"안타깝다\"고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79761",
+      "titleOriginal": "Poland bans nighttime alcohol sales in shops and all forms of alcohol advertising",
+      "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+      "lang": "en",
+      "publishedAt": "2026-12-12T20:09:31.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "폴란드, 상점에서 야간 주류 판매 및 모든 형태의 주류 광고 금지",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22407",
+      "titleOriginal": "NOW - WMCA Executive Director calls for \"every council and board with an official who has spread anti-Muslim hate,\" to be censored and for an anti-Muslim hate resolution to be passed with a statewide system to \"track and respond to bias inc",
+      "url": "https://t.me/disclosetv/22407",
+      "lang": "en",
+      "publishedAt": "2026-12-12T20:07:53.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - WMCA 사무총장이 \"반무슬림 혐오를 조장한 공무원이 있는 모든 의회와 이사회\"에 대해 검열을 실시하고, \"편향된 선동을 추적하고 대응\"하기 위한 주 전역 시스템을 갖춘 반무슬림 혐오 결의안을 통과시킬 것을 촉구했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92521",
+      "titleOriginal": "This Ancient Herbal Remedy Can Help People Cut Back on Binge Drinking, Trial Finds",
+      "url": "https://www.sciencealert.com/this-ancient-herbal-supplement-could-help-put-a-stop-to-binge-drinking",
+      "lang": "en",
+      "publishedAt": "2026-12-12T20:01:27.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "임상 시험 결과, 이 고대 약초 요법이 과음 줄이는 데 도움이 될 수 있음이 밝혀졌습니다",
+      "translated": true
+    },
     {
       "id": "wartranslated:21038",
       "titleOriginal": "Trump accused Zelensky of obstructing peace efforts in a tense 50-minute call on Friday and urged him to go to Moscow for direct talks with Putin, the Financial Times reports . He repeatedly doubted Kyiv's commitment to ending the war and m",
@@ -671,8 +869,8 @@
       "publishedAt": "2026-12-12T07:25:39.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Follow our Daily News Brief for Saturday, December 12th",
-      "translated": false
+      "title": "12월 12일 토요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
     },
     {
       "id": "worldnews:79745",
@@ -682,8 +880,8 @@
       "publishedAt": "2026-12-12T07:09:18.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Ukraine Sends Russia a Ballooning Butcher’s Bill",
-      "translated": false
+      "title": "우크라이나가 러시아에 천문학적인 피해 배상 청구서 발송",
+      "translated": true
     },
     {
       "id": "insiderpaper:46504",
@@ -693,8 +891,8 @@
       "publishedAt": "2026-12-12T04:51:31.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Massive explosion rocks explosives factory in Belgrade, Serbia — multiple structures damaged and destroyed",
-      "translated": false
+      "title": "속보: 세르비아 베오그라드에 위치한 폭발물 공장에서 대규모 폭발이 발생했습니다. 여러 건물이 파손되고 파괴되었습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79743",
@@ -1331,8 +1529,8 @@
       "publishedAt": "2026-12-11T12:50:40.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Record-breaking great white shark surfaces off US Atlantic coast",
-      "translated": false
+      "title": "미국 대서양 연안에서 기록적인 크기의 백상아리가 모습을 드러내다",
+      "translated": true
     },
     {
       "id": "worldnews:79732",
@@ -1342,8 +1540,8 @@
       "publishedAt": "2026-12-11T12:44:19.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Putin Says Capturing All of Donetsk Is 'Inevitable' but Gives No End Date for the Ukraine War",
-      "translated": false
+      "title": "푸틴 대통령, 도네츠크 전역 점령은 '불가피'하지만 우크라이나 전쟁 종식 시점은 밝히지 않아",
+      "translated": true
     },
     {
       "id": "insiderpaper:46502",
@@ -1353,8 +1551,8 @@
       "publishedAt": "2026-12-11T12:29:07.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Bill Gates foresees cyberattacks on a weekly basis in the next year",
-      "translated": false
+      "title": "속보: 빌 게이츠, 내년에는 매주 사이버 공격이 발생할 것으로 예측",
+      "translated": true
     },
     {
       "id": "worldnews:79731",
@@ -1364,8 +1562,8 @@
       "publishedAt": "2026-12-11T12:09:12.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
-      "translated": false
+      "title": "일본, 모스크바와의 긴장 고조 속 러시아 인근에 장거리 미사일 배치",
+      "translated": true
     },
     {
       "id": "insiderpaper:46501",
@@ -1375,8 +1573,8 @@
       "publishedAt": "2026-12-11T11:59:31.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;NEW 🤖 Readable to humans, illegible to machines — a new font launched by an Australian university aims to make it difficult for AI crawlers to scrape published text in order to protect original work",
-      "translated": false
+      "title": "lrm;신규 🤖 인간은 읽을 수 있지만 기계는 읽을 수 없는 새로운 글꼴이 호주 대학에서 출시되었습니다. 이 글꼴은 AI 크롤러가 게시된 텍스트를 스크랩하는 것을 어렵게 만들어 원저작물을 보호하는 것을 목표로 합니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92506",
@@ -1386,8 +1584,8 @@
       "publishedAt": "2026-12-11T11:43:26.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia",
-      "translated": false
+      "title": "과학자들이 치매 위험을 거의 두 배로 높이는 수면 및 활동 패턴을 확인했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46500",
@@ -1397,8 +1595,8 @@
       "publishedAt": "2026-12-11T11:24:32.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;BREAKING: Iran declares public holiday on Saturday to save energy",
-      "translated": false
+      "title": "lrm;속보: 이란, 에너지 절약을 위해 토요일을 공휴일로 지정",
+      "translated": true
     },
     {
       "id": "worldnews:79730",
@@ -1408,8 +1606,8 @@
       "publishedAt": "2026-12-11T11:24:21.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
-      "translated": false
+      "title": "푸틴 대통령, '합의'를 고려하기 전에 도네츠크 일부를 점령하겠다고 공언",
+      "translated": true
     },
     {
       "id": "liveuamap:12808",
@@ -1453,204 +1651,6 @@
       "source": "ScienceAlert",
       "region": "과학",
       "title": "한 학생이 1965년부터 유리병에 보관된 이 뱀에서 이상한 점을 발견했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92504",
-      "titleOriginal": "Cuttlefish Have Surprisingly Complex Personalities, And They Wear Them on Their Skin",
-      "url": "https://www.sciencealert.com/cuttlefish-have-surprisingly-complex-personalities-and-they-wear-them-on-their-skin",
-      "lang": "en",
-      "publishedAt": "2026-12-11T10:12:44.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "갑오징어는 놀라울 정도로 복잡한 성격을 가지고 있으며, 그 성격을 피부에 드러냅니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79729",
-      "titleOriginal": "Punch the monkey dies, Japan's Ichikawa zoo says",
-      "url": "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
-      "lang": "en",
-      "publishedAt": "2026-12-11T10:04:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "일본 이치카와 동물원, '원숭이 때리기' 원숭이 폐사",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46499",
-      "titleOriginal": "BREAKING: Punch, a plush-clutching Japanese baby monkey that became a global online sensation after it was abandoned by its mother, has died, his zoo said on Friday.",
-      "url": "https://insiderpaper.com/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/",
-      "lang": "en",
-      "publishedAt": "2026-12-11T10:01:27.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 엄마 원숭이에게 버림받은 후 전 세계적인 온라인 화제가 된 일본의 아기 원숭이 '펀치'가 사망했다고 동물원이 금요일에 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46498",
-      "titleOriginal": "BREAKING: Sam Altman and Bill Gates’ passport details exposed after security flaws in immigration systems across six countries compromised the sensitive travel and passport data of millions of people",
-      "url": "https://t.me/insiderpaper/46498",
-      "lang": "en",
-      "publishedAt": "2026-12-11T10:00:30.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 샘 알트먼(Sam Altman)과 빌 게이츠(Bill Gates)의 여권 정보가 유출되었습니다. 6개국의 이민 시스템 보안 취약점으로 인해 수백만 명의 민감한 여행 및 여권 정보가 유출되었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20968",
-      "titleOriginal": "Naftogaz Group says Russia hit the Kherson thermal power plant with seven guided aerial bombs, one of the heaviest attacks on it ever. A fire and heavy destruction followed. Staff were unharmed thanks to safety measures, but the threat of r",
-      "url": "https://t.me/wartranslated/20968",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:39:09.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "나프토가즈 그룹은 러시아가 헤르손 화력발전소를 유도 폭탄 7발로 공격했으며, 이는 이 발전소에 가해진 공격 중 가장 강력한 것 중 하나라고 밝혔습니다. 이후 화재가 발생하고 심각한 파괴가 뒤따랐습니다. 안전 조치 덕분에 직원들은 다치지 않았지만, (내용이 잘리지 않음)",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:20966",
-      "titleOriginal": "Drones attacked the Akron chemical plant in Veliky Novgorod, which makes dual-use products that can go into explosives. Water supply disappeared in some districts of the city after the attack.",
-      "url": "https://t.me/wartranslated/20966",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:33:20.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "드론이 폭발물에 사용될 수 있는 이중 용도 제품을 생산하는 벨리키노브고로드의 아크론 화학 공장을 공격했습니다. 공격 이후 도시의 일부 지역에서 상수도 공급이 중단되었습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92503",
-      "titleOriginal": "Scientists Identify 3 Key Risk Factors For Lower Back Pain, The World's Leading Cause of Disability",
-      "url": "https://www.sciencealert.com/scientists-identify-3-key-risk-factors-for-lower-back-pain-the-worlds-leading-cause-of-disability",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:21:06.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "과학자들이 전 세계적으로 장애의 주요 원인인 요통의 3가지 주요 위험 인자를 밝혀냈습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10869",
-      "titleOriginal": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:09:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "비난이 쏟아지자, Chamberlain은 사용자의 데이터가 자사의 소유가 아니라고 결정합니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79728",
-      "titleOriginal": "Ukraine and Moldova to Be Treated Like EU Members Under New Military Transport Rules",
-      "url": "https://united24media.com/world/ukraine-and-moldova-to-be-treated-like-eu-members-under-new-military-transport-rules-25135",
-      "lang": "en",
-      "publishedAt": "2026-12-11T08:24:04.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우크라이나와 몰도바, 새로운 군수 수송 규정에 따라 EU 회원국과 동등한 대우를 받게 될 예정",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46497",
-      "titleOriginal": "BREAKING: Japan deploys long-range missiles near Russia",
-      "url": "https://t.me/insiderpaper/46497",
-      "lang": "en",
-      "publishedAt": "2026-12-11T07:44:38.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 일본, 러시아 인근에 장거리 미사일 배치",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79727",
-      "titleOriginal": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
-      "url": "https://apnews.com/article/france-ukraine-aid-le-pen-melenchon-election-908db7b150f025922639ecb33d5e38a2",
-      "lang": "en",
-      "publishedAt": "2026-12-11T07:39:23.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우크라이나의 젤렌스키 대통령, 프랑스 대선에 대해 '우려'를 표명",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46496",
-      "titleOriginal": "Insider Paper has gather a list of world leaders who have left office, been ousted, resigned or completed their terms this year:",
-      "url": "https://t.me/insiderpaper/46496",
-      "lang": "en",
-      "publishedAt": "2026-12-11T07:34:24.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "인사이더 페이퍼(Insider Paper)는 올해 퇴임하거나, 축출되거나, 사임하거나, 임기를 마친 세계 지도자들의 명단을 모았습니다",
-      "translated": true
-    },
-    {
-      "id": "bloomberg:3226",
-      "titleOriginal": "LIVE NOW: Wall Street’s move to overnight trading of US stocks is off to a fast start in Asia. Bloomberg journalists answer your questions on what this means for liquidity, volatility and Asian exchanges, in a Live Q&A. https://bloom.bg/4tO",
-      "url": "https://bloom.bg/4tO9fWw",
-      "lang": "en",
-      "publishedAt": "2026-12-11T07:15:19.000Z",
-      "source": "Bloomberg",
-      "region": "경제",
-      "title": "지금 라이브: 월스트리트의 미국 주식 야간 거래 전환이 아시아에서 빠르게 시작되고 있습니다. 블룸버그 기자들이 라이브 Q&A에서 이러한 변화가 유동성, 변동성 및 아시아 증권거래소에 어떤 의미를 갖는지에 대한 여러분의 질문에 답해드립니다. https://bloom.bg/4tO",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15856",
-      "titleOriginal": "Will Israel under new premier Gadi Eisenkot change its course on Palestine? Or will he continue Netanyahu’s brutal assault on Gaza and the occupied territories?",
-      "url": "https://trt.world/cvvd",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:35:44.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "새로운 총리 가디 아이젠코트(Gadi Eisenkot) 아래에서 이스라엘은 팔레스타인에 대한 정책을 바꿀 것인가? 아니면 네타냐후 총리가 가자지구와 점령지에 가한 잔혹한 공격을 계속할까요?",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15855",
-      "titleOriginal": "Follow our Daily News Brief for Friday, December 11th",
-      "url": "https://trt.world/cvvp",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:47:58.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "12월 11일 금요일 데일리 뉴스 브리프를 확인하세요",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79726",
-      "titleOriginal": "China's Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
-      "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:04:09.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "미국 태평양 사령관, 중국의 대만 점령 가능성에 대한 자신감이 커지고 있다고 경고",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92502",
-      "titleOriginal": "Scientists Accidentally Created 'Unpoppable' Bubbles That Even Survive Being Pierced by a Needle",
-      "url": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle",
-      "lang": "en",
-      "publishedAt": "2026-12-11T04:55:50.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "과학자들이 우연히 '터지지 않는' 거품을 만들었는데, 이 거품은 심지어 바늘로 찔려도 살아남습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79724",
-      "titleOriginal": "EU to ban cage farming for hens, culling of chicks.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/10/eu-to-ban-cage-farming-for-hens-culling-of-chicks_6800026_4.html",
-      "lang": "en",
-      "publishedAt": "2026-12-11T03:54:24.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "EU, 암탉 사육용 케이지 사용 및 병아리 도태 금지 예정",
       "translated": true
     }
   ]
