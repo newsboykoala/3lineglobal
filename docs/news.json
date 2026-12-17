@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-16T23:20:36.983Z",
+  "updatedAt": "2026-12-17T03:25:36.883Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79854",
+      "titleOriginal": "‘Trump Is Taking Putin’s Side’: Zelensky Hits Back as Europe Rallies Behind Ukraine",
+      "url": "https://www.kyivpost.com/post/93180",
+      "lang": "en",
+      "publishedAt": "2026-12-17T03:09:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프는 푸틴의 편을 들고 있다': 유럽이 우크라이나를 지지하는 가운데 젤렌스키 대통령이 반격에 나섰다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79853",
+      "titleOriginal": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
+      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/?utm_source=reddit&amp;utm_medium=social&amp;utm_campaign=theintercept&amp;utm_content=worldnews",
+      "lang": "en",
+      "publishedAt": "2026-12-17T02:19:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미군, 이란 전쟁 중 민간인을 인적 방패로 사용했을 가능성",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22433",
+      "titleOriginal": "NEW - Trump says Amazon and Microsoft will be allowed to join the White House Accord on \"Super Intelligence.\"",
+      "url": "https://www.disclose.tv/id/1yvjt9ef2n/",
+      "lang": "en",
+      "publishedAt": "2026-12-17T01:13:55.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "새 소식 - 트럼프 전 대통령이 아마존과 마이크로소프트가 '초지능'에 관한 백악관 협정에 참여할 수 있을 것이라고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22430",
+      "titleOriginal": "ICYMI - Scientists create the smallest \"Christmas tree\" in the world, a nanographene molecule, named \"Christmascene,\" 1/50,000th the width of a human hair, consisting of 39 atoms and standing at 1 nanometer tall.",
+      "url": "https://www.disclose.tv/id/1pssy57iw7/",
+      "lang": "en",
+      "publishedAt": "2026-12-17T01:03:40.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "놓치신 분들을 위해 - 과학자들이 세계에서 가장 작은 '크리스마스 트리'인 나노그래핀 분자를 만들었습니다. '크리스마스센(Christmascene)'이라는 이름이 붙은 이 분자는 사람 머리카락 굵기의 1/50,000에 불과하며, 39개의 원자로 구성되어 있고 높이는 1나노미터입니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46578",
+      "titleOriginal": "BREAKING: President Trump announces that Amazon and Microsoft will be allowed to join the White House Accord on Super Intelligence, alongside OpenAI, Google, Meta, Anthropic, Nvidia and SpaceXSI.",
+      "url": "https://t.me/insiderpaper/46578",
+      "lang": "en",
+      "publishedAt": "2026-12-16T23:56:00.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 트럼프 대통령이 아마존과 마이크로소프트가 OpenAI, 구글, 메타, 앤트로픽, 엔비디아, SpaceXSI와 함께 초지능에 관한 백악관 협정에 참여할 수 있다고 발표했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46577",
+      "titleOriginal": "NEW: Canada’s Alberta government confirms a cybersecurity breach involving its IT systems, with personal information of residents accessed. The full extent of the breach remains under investigation.",
+      "url": "https://t.me/insiderpaper/46577",
+      "lang": "en",
+      "publishedAt": "2026-12-16T23:24:04.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "신규: 캐나다 앨버타주 정부가 IT 시스템과 관련된 사이버 보안 침해 사건이 발생했으며, 이로 인해 주민들의 개인정보가 유출되었다고 확인했습니다. 침해의 전반적인 규모는 아직 조사 중입니다",
+      "translated": true
+    },
     {
       "id": "disclosetv:22429",
       "titleOriginal": "JUST IN - Zelenskyy says Trump \"is taking Russia’s side.\"",
@@ -1585,72 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "메르츠 대표는 러시아에 2027년 초까지 우크라이나에 대한 전쟁을 끝낼 것을 촉구하고 있습니다. G20 정상회담에서 독일 총리는 러시아의 라브로프 외무장관에게 유럽은 협상에 나설 준비가 되어 있지만, 전쟁 종식이 전제되어야 한다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21127",
-      "titleOriginal": "The Russian neo-Nazi group \"Rusich\" reports that it is suffering nothing but losses and therefore cannot \"please its followers with content.\"",
-      "url": "https://t.me/wartranslated/21127",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:44:50.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아 신나치주의자 단체 '루시치'는 손실만 입고 있기 때문에 \"지지자들에게 콘텐츠를 제공할 수 없다\"고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46550",
-      "titleOriginal": "JUST IN - Elon Musk shares photos featuring President Trump, Chinese President Xi Jinping, Melania Trump and some of the world's most powerful tech executives.",
-      "url": "https://t.me/insiderpaper/46550",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:43:26.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수 - 일론 머스크가 트럼프 대통령, 시진핑 중국 국가주석, 멜라니아 트럼프 여사와 세계에서 가장 영향력 있는 기술 기업 경영진 몇 명의 사진을 공유했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46549",
-      "titleOriginal": "BREAKING: The FDA has approved the first blood test of its kind in the U.S. designed to detect multiple types of cancer",
-      "url": "https://t.me/insiderpaper/46549",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:43:07.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 미국 식품의약국(FDA)이 여러 유형의 암을 검출하도록 고안된 최초의 혈액 검사를 미국에서 승인했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79827",
-      "titleOriginal": "Russia Has Committed a Crime Against Humanity by Indoctrinating Ukrainian Children, UN Finds",
-      "url": "https://united24media.com/world/russia-has-committed-a-crime-against-humanity-by-indoctrinating-ukrainian-children-un-finds-25252",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:39:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "유엔, 러시아가 우크라이나 어린이들에게 사상을 주입함으로써 반인도 범죄를 저질렀다고 판단",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10940",
-      "titleOriginal": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-      "url": "https://telegra.ph/Nintendos-Switch-2-Pro-Controller-is-receiving-a-rare-disco-12-15",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:39:12.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "닌텐도 스위치 2 Pro 컨트롤러가 현재 보기 드문 할인 혜택을 제공하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46548",
-      "titleOriginal": "BREAKING - OpenAI, Anthropic and Meta jointly disrupt Russian military recruiting scam https://",
-      "url": "https://insiderpaper.com/openai-anthropic-and-meta-jointly-disrupt-russian-military-recruiting-scam/",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:27:04.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - OpenAI, Anthropic, Meta가 러시아 군사 모집 사기 공모를 공동으로 저지함 https://",
       "translated": true
     }
   ]
