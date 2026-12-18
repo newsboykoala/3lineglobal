@@ -1,8 +1,217 @@
 {
-  "updatedAt": "2026-12-18T17:48:17.565Z",
+  "updatedAt": "2026-12-18T21:38:53.388Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79890",
+      "titleOriginal": "Cuban Parliament Warns of \"Significant Loss of Life\" if U.S. Initiates Military Intervention on the Island",
+      "url": "https://www.cubaheadlines.com/articles/348474",
+      "lang": "en",
+      "publishedAt": "2026-12-18T21:34:32.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "쿠바 의회, 미국이 쿠바에 군사 개입을 시작할 경우 \"많은 인명 피해\"가 있을 것이라고 경고",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22455",
+      "titleOriginal": "JUST IN - Luigi Mangione sentenced to 35 years in prison in the assassination of UnitedHealthCare CEO Brian Thompson.",
+      "url": "https://t.me/disclosetv/22455",
+      "lang": "en",
+      "publishedAt": "2026-12-18T21:31:33.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 루이지 만지오네, 유나이티드헬스케어 CEO 브라이언 톰프슨 암살 혐의로 징역 35년 선고",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22454",
+      "titleOriginal": "NOW - Trump says he will meet with Kim Jong Un \"sometime next year.\"",
+      "url": "https://t.me/disclosetv/22454",
+      "lang": "en",
+      "publishedAt": "2026-12-18T21:26:21.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 트럼프 대통령은 \"내년 중\" 김정은 위원장과 만날 것이라고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92573",
+      "titleOriginal": "In a Massive First, Scientists Just Found a Key Ingredient For The Chemistry of Life on Saturn's Moon Titan",
+      "url": "https://www.sciencealert.com/in-a-massive-first-scientists-just-found-a-key-ingredient-for-the-chemistry-of-life-on-saturns-moon-titan",
+      "lang": "en",
+      "publishedAt": "2026-12-18T21:03:04.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "획기적인 첫 발견, 과학자들이 토성의 위성 타이탄에서 생명체의 화학적 구성 요소 중 핵심 성분을 발견했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79889",
+      "titleOriginal": "Russia has started preparing for a possible attack on NATO countries, says Estonia defense minister",
+      "url": "https://immortalveracity.com/stories/russia-preparing-possible-attack-on-nato-estonia",
+      "lang": "en",
+      "publishedAt": "2026-12-18T20:54:15.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "에스토니아 국방부 장관, 러시아가 나토 회원국에 대한 공격 가능성에 대비하기 시작했다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22453",
+      "titleOriginal": "NEW - Israeli Prime Minister Gadi Eisenkot will seek another decade of U.S. military aid when he meets President Trump in Florida on Tuesday, per Israeli media.",
+      "url": "https://www.disclose.tv/id/g0zxvzdk99/",
+      "lang": "en",
+      "publishedAt": "2026-12-18T20:31:33.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "새로운 소식 - 이스라엘 언론에 따르면, 가디 아이젠코트 이스라엘 총리는 화요일 플로리다에서 트럼프 대통령과 회담할 때 10년간의 미국 군사 원조를 다시 요청할 예정입니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21213",
+      "titleOriginal": "Russia's Ilsky oil refinery in the Krasnodar region has been hit again, according to Crimean Wind's monitoring group. It is one of the region's largest private refineries, located about 30 km from Krasnodar.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-18T20:20:53.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "크리미안 윈드(Crimean Wind) 모니터링 그룹에 따르면, 크라스노다르 지역에 위치한 러시아의 일스키(Ilsky) 정유소가 또다시 공격을 받았습니다. 이 정유소는 크라스노다르에서 약 30km 떨어진 곳에 위치한 이 지역 최대 규모의 민간 정유소 중 하나입니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21212",
+      "titleOriginal": "Ukraine has just attacked the Ilsky oil refinery.",
+      "url": "https://t.me/wartranslated/21212",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:56:18.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나가 방금 일스키 정유소를 공격했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21211",
+      "titleOriginal": "Ilsky/Afipsky is under attack right now, according to Exile+.",
+      "url": "https://t.me/wartranslated/21211",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:36:23.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "Exile+에 따르면, 현재 일스키/아피프스키가 공격을 받고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21210",
+      "titleOriginal": "The missile and drone attack on Crimea continues. Missiles and drones are also striking the Krasnodar region and Rostov-on-Don.",
+      "url": "https://t.me/wartranslated/21210",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:23:30.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "크림반도에 대한 미사일 및 드론 공격이 계속되고 있습니다. 미사일과 드론은 크라스노다르 지역과 로스토프나도누도 공격하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79888",
+      "titleOriginal": "Russia has begun cutting weapons procurement for the war against Ukraine as mounting budget pressures force the Kremlin to rein in military spending for the first time since the full-scale invasion began with Moscow planning cuts to healthc",
+      "url": "https://www.kyivpost.com/post/93379",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:19:23.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아가 우크라이나 침공을 위한 무기 조달을 줄이기 시작했다. 예산 압박이 가중되면서 크렘린이 전면 침공이 시작된 이후 처음으로 군사 지출을 억제하고 있으며, 모스크바는 보건 예산 삭감을 계획하고 있다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11008",
+      "titleOriginal": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:05:52.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "뱀파이어 서바이버즈의 새로운 '시간 때우기' 파티 스핀오프가 일요일까지 무료입니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79887",
+      "titleOriginal": "Russia Spending $7.5 Billion A Year On Propaganda And Disinformation, New Report Says",
+      "url": "https://www.rferl.org/a/russia-spending-propaganda-disinformation-nato-eu/33922102.html",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:04:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "새로운 보고서에 따르면 러시아는 매년 75억 달러를 선전과 허위 정보에 지출하고 있다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21208",
+      "titleOriginal": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now.",
+      "url": "https://t.me/wartranslated/21208",
+      "lang": "en",
+      "publishedAt": "2026-12-18T18:58:05.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 점령 중인 크림반도와 러시아 남부에 대한 또 다른 대규모 미사일 및 드론 공격이 진행 중입니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92571",
+      "titleOriginal": "Powerful Antibiotic Found in a Clump of Dirt Could Be Kryptonite For Tuberculosis",
+      "url": "https://www.sciencealert.com/powerful-antibiotic-found-in-a-clump-of-dirt-packs-a-deadly-punch-against-tuberculosis",
+      "lang": "en",
+      "publishedAt": "2026-12-18T18:42:14.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "흙 덩어리에서 발견된 강력한 항생제가 결핵에 대한 크립토나이트가 될 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22452",
+      "titleOriginal": "NOW - U.S. War Secretary Hegseth says Europe \"opened their borders, opened their welfare states, ultimately defunded their militaries to pay for their welfare states, did not demand assimilation and allegiance and now they're upside down.\"",
+      "url": "https://t.me/disclosetv/22452",
+      "lang": "en",
+      "publishedAt": "2026-12-18T18:29:43.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 헤그세스 미국 국방장관은 유럽이 \"국경을 개방하고 복지 국가를 개방했으며, 궁극적으로 복지 국가에 자금을 지원하기 위해 군사력에 대한 투자를 중단했고, 동화와 충성을 요구하지 않았으며 이제는 상황이 완전히 뒤집혔다\"라고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22451",
+      "titleOriginal": "NOW - U.S. War Secretary Hegseth says, \"Bibles, babies, borders, and bullets\" are the core pillars to defending America.",
+      "url": "https://t.me/disclosetv/22451",
+      "lang": "en",
+      "publishedAt": "2026-12-18T18:23:08.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 헤그세스 미국 국방장관은 \"성경, 아기, 국경, 총알\"이 미국을 지키는 핵심 요소라고 말합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21207",
+      "titleOriginal": "Valerii Zaluzhnyi has decided to quit as Ukraine's ambassador to the UK, according to Ukrainska Pravda's government sources. His media adviser Oksana Torop confirmed he has already written a resignation letter. Zelensky still has to make th",
+      "url": "https://t.me/wartranslated/21207",
+      "lang": "en",
+      "publishedAt": "2026-12-18T17:55:38.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 프라우다의 정부 소식통에 따르면, 발레리 잘루즈니가 영국 주재 우크라이나 대사직에서 사임하기로 결정했다고 합니다. 그의 미디어 고문인 옥사나 토롭(Oksana Torop)은 그가 이미 사직서를 작성했다고 확인했습니다. 젤렌스키 대통령은 아직 결정을 내려야 합니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22450",
+      "titleOriginal": "JUST IN - Power blackout on the Crimean Peninsula — TASS",
+      "url": "https://t.me/disclosetv/22450",
+      "lang": "en",
+      "publishedAt": "2026-12-18T17:47:58.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 크림반도 정전 사태 — TASS",
+      "translated": true
+    },
     {
       "id": "wartranslated:21206",
       "titleOriginal": "Animation of the air situation during the overnight attack on the Crimean Bridge. At least five drones hit, one of them a jet drone. Russian monitoring resources report more hits, without independent confirmation. The attack lasted about fi",
@@ -12,17 +221,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "크림대교 야간 공격 당시의 공중 상황을 보여주는 애니메이션. 최소 5대의 드론이 공격했으며, 그중 한 대는 제트 드론이었습니다. 러시아 감시 기관은 독립적인 확인 없이 더 많은 공격이 있었다고 보고하고 있습니다. 공격은 약 5분 동안 지속되었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21205",
-      "titleOriginal": "Valerii Zaluzhnyi has decided to quit as Ukraine's ambassador to the UK, according to Ukrainska Pravda's government sources. His media adviser Oksana Torop confirmed he has already written a resignation letter. Zelensky still has to make th",
-      "url": "https://t.me/wartranslated/21205",
-      "lang": "en",
-      "publishedAt": "2026-12-18T17:36:44.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 프라우다의 정부 소식통에 따르면, 발레리 잘루즈니가 영국 주재 우크라이나 대사직에서 사임하기로 결정했다고 합니다. 그의 언론 자문인 옥사나 토롭(Oksana Torop)은 그가 이미 사직서를 작성했다고 확인했습니다. 젤렌스키 대통령은 아직 결정을 내려야 합니다",
       "translated": true
     },
     {
@@ -122,17 +320,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "속보 - 두 명의 10대 소녀를 살해한 혐의로 징역 130년에 선고받은 남성의 유죄 판결이 인디애나 항소법원에 의해 뒤집혔습니다. 그의 변호사들은 경찰이 자백을 받아낼 당시 이 남성이 \"정신병\"을 앓고 있었다고 주장했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21199",
-      "titleOriginal": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now.",
-      "url": "https://t.me/wartranslated/21199",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:06:20.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "현재 점령 중인 크림반도와 러시아 남부에 또 다른 대규모 미사일 및 드론 공격이 진행되고 있습니다",
       "translated": true
     },
     {
@@ -1464,193 +1651,6 @@
       "source": "The Verge",
       "region": "테크",
       "title": "Google은 로그인하지 않은 사용자의 검색 결과를 제한하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46586",
-      "titleOriginal": "lrm;NEW: Australia warns against panic buying after supermarket hack",
-      "url": "https://insiderpaper.com/australia-warns-against-panic-buying-after-supermarket-hack/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:26:00.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 호주, 슈퍼마켓 해킹 사건 이후 사재기 경고",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15879",
-      "titleOriginal": "The EU has agreed on new sanctions against Russian athletes, while EuroLeague plans to resume games in Israel in January 2027, despite its genocidal war on Gaza.",
-      "url": "https://t.me/trtworld/15879",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:16:34.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "EU는 러시아 선수들에 대한 새로운 제재에 합의한 반면, 유로리그는 가자지구에 대한 러시아의 대량학살 전쟁에도 불구하고 2027년 1월 이스라엘에서 경기를 재개할 계획입니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12846",
-      "titleOriginal": "The Council of the European Union has agreed on the 22nd package of individual and economic sanctions targeting Russia's financial and cryptocurrency sectors, energy sector, military industry, and participation in sports, adding 163 new ent",
-      "url": "https://liveuamap.com/en/2026/17-december-10-the-council-of-the-european-union-has-agreed",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:15:23.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "유럽연합(EU) 이사회가 러시아의 금융 및 가상화폐 부문, 에너지 부문, 군수 산업, 스포츠 참여를 겨냥한 22차 개별 및 경제 제재안에 합의하고 163개의 새로운 제재 대상을 추가했습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12845",
-      "titleOriginal": "Iranian military: A U.S. MQM-170 drone was shot down south of Qeshm Island and west of the Strait of Hormuz, sinking to the bottom of the Persian Gulf. https://iran.liveuamap.com/en/2026/17-december-10-iranian-military-a-us-mqm170-drone-was",
-      "url": "https://iran.liveuamap.com/en/2026/17-december-10-iranian-military-a-us-mqm170-drone-was-shot",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:11:35.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "이란 군부: 미국 MQM-170 드론이 케슘섬 남쪽과 호르무즈 해협 서쪽에서 격추되어 페르시아만 바다 밑으로 가라앉았습니다. https://iran.liveuamap.com/en/2026/17-december-10-iranian-military-a-us-mqm170-drone-was",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12844",
-      "titleOriginal": "General Staff of the Armed Forces of Ukraine: Overnight on December 17, the Ukrainian Defense Forces struck the Ryazan oil refinery in Russia's Ryazan region. Damage and fires were confirmed at two primary oil refining units, AVT-1 and AVT-",
-      "url": "https://liveuamap.com/en/2026/17-december-10-general-staff-of-the-armed-forces-of-ukraine",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:07:25.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "우크라이나군 총참모부: 12월 17일 밤, 우크라이나 국방군은 러시아 랴잔주에 있는 랴잔 정유소를 공격했습니다. 주요 정유 설비 2곳인 AVT-1과 AVT-에서 피해와 화재가 발생한 것으로 확인되었습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46585",
-      "titleOriginal": "lrm;NEW: Eisenkot to hold first meeting with Trump on Tuesday in US",
-      "url": "https://insiderpaper.com/eisenkot-to-hold-first-meeting-with-trump-on-tuesday-in-us/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T10:54:40.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;새 소식: 아이젠코트 이스라엘 국방장관, 화요일 미국에서 트럼프 대통령과 첫 회담 예정",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79863",
-      "titleOriginal": "Russia Sentences 74-Year-Old Ukrainian Woman to 13 Years in Prison for Donating $250 to Ukraine’s Military",
-      "url": "https://united24media.com/war-in-ukraine/russia-sentences-74-year-old-ukrainian-woman-to-13-years-in-prison-for-donating-250-to-ukraines-military-25310",
-      "lang": "en",
-      "publishedAt": "2026-12-17T10:39:12.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아, 우크라이나 군에 250달러 기부한 74세 우크라이나 여성에게 징역 13년 선고",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46584",
-      "titleOriginal": "lrm;Zelensky meets EU chiefs after saying Trump is ‘taking Russia’s side",
-      "url": "https://insiderpaper.com/zelensky-meets-eu-chiefs-after-saying-trump-is-taking-russias-side/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T10:22:47.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;젤렌스키 대통령, 트럼프 대통령이 '러시아 편을 들고 있다'고 발언한 후 EU 수장들과 회담",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79862",
-      "titleOriginal": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
-      "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
-      "lang": "en",
-      "publishedAt": "2026-12-17T09:54:18.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "필리핀 상원, 탄핵 심리 후 사라 두테르테에게 출처 불명의 재산 보유 혐의로 유죄 판결",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79861",
-      "titleOriginal": "Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War",
-      "url": "https://www.huffingtonpost.co.uk/entry/zelenskyy-attacks-trump-ukraine-war_uk_6b2383f3e4b0f4f0202dbca0",
-      "lang": "en",
-      "publishedAt": "2026-12-17T09:54:17.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "젤렌스키, 우크라이나 전쟁과 관련해 트럼프에 대해 직설적인 공격을 가하다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22435",
-      "titleOriginal": "JUST IN - Germany's domestic intelligence agency (Verfassungsschutz) files 682 pages of new evidence in a bid to class the AfD as \"confirmed right-wing extremist\", up from its current status as a \"suspected case.\"",
-      "url": "https://www.disclose.tv/id/rbr99le3ci/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T09:24:57.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 독일의 국내 정보기관(Verfassungsschutz)이 AfD를 현재의 '의심되는 사례'에서 '확인된 우익 극단주의자'로 분류하기 위한 시도로 682페이지 분량의 새로운 증거를 제출했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92559",
-      "titleOriginal": "One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.",
-      "url": "https://www.sciencealert.com/one-diabetes-drug-seems-to-also-protect-against-heart-attack-and-stroke-heres-why",
-      "lang": "en",
-      "publishedAt": "2026-12-17T09:24:42.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "한 가지 당뇨병 약물이 심장마비와 뇌졸중 예방에도 효과가 있는 것으로 보입니다. 그 이유는 다음과 같습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46583",
-      "titleOriginal": "JUST IN - A UK war-game simulates a rogue AI model taking over computing resources and knocking hospital and banking systems offline, Bloomberg reports.",
-      "url": "https://t.me/insiderpaper/46583",
-      "lang": "en",
-      "publishedAt": "2026-12-17T08:51:50.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "최신 소식 - 블룸버그의 보도에 따르면, 영국에서 진행된 워게임에서 악의적인 AI 모델이 컴퓨팅 자원을 장악하고 병원 및 은행 시스템을 오프라인 상태로 만드는 상황을 시뮬레이션했다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12843",
-      "titleOriginal": "Iraqi security source: A number of Kataib Hezbollah members have departed Akashat and Al-Qaim for their new headquarters. https://iraq.liveuamap.com/en/2026/17-december-07-iraqi-security-source-a-number-of-kataib-hezbollah",
-      "url": "https://iraq.liveuamap.com/en/2026/17-december-07-iraqi-security-source-a-number-of-kataib-hezbollah",
-      "lang": "en",
-      "publishedAt": "2026-12-17T08:06:24.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "이라크 안보 소식통: 카타이브 헤즈볼라 대원 다수가 아카샤트와 알카임을 떠나 새로운 본부로 이동했습니다. https://iraq.liveuamap.com/en/2026/17-december-07-iraqi-security-source-a-number-of-kataib-hezbollah",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12842",
-      "titleOriginal": "Following yesterday's accidental deadly strike on a UN site in southern Syria, the head of the Israeli military's Northern Command, Maj. Gen. Rafi Milo, has ordered a halt to all artillery and mortar shelling until a preliminary investigati",
-      "url": "https://syria.liveuamap.com/en/2026/17-december-06-following-yesterdays-accidental-deadly-strike",
-      "lang": "en",
-      "publishedAt": "2026-12-17T07:15:39.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "어제 시리아 남부의 유엔 시설에 대한 우발적인 치명적 공격이 발생한 후, 이스라엘 군의 북부 사령관인 라피 밀로(Rafi Milo) 소장이 예비 조사가 완료될 때까지 모든 포격과 박격포 사격을 중단하라고 명령했습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15878",
-      "titleOriginal": "Follow our Daily News Brief for Thursday, December 17th",
-      "url": "https://trt.world/cvcw",
-      "lang": "en",
-      "publishedAt": "2026-12-17T07:08:12.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "12월 17일 목요일 데일리 뉴스 브리프를 확인하세요",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92558",
-      "titleOriginal": "A Century-Old Theory of How Light Reflects Off Metal Just Failed a Crucial Test",
-      "url": "https://www.sciencealert.com/a-century-old-theory-of-how-light-reflects-off-metal-just-failed-a-crucial-test",
-      "lang": "en",
-      "publishedAt": "2026-12-17T07:04:17.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "빛이 금속에서 반사되는 방식에 대한 100년 된 이론이 중요한 검증에서 실패했습니다",
       "translated": true
     }
   ]
