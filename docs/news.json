@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-18T00:23:56.941Z",
+  "updatedAt": "2026-12-18T05:45:25.855Z",
   "count": 150,
-  "translatedCount": 138,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "trtworld:15882",
+      "titleOriginal": "The EU has fined TikTok a record $2 billion over features it says make it difficult for users, particularly children, to stop scrolling.",
+      "url": "https://t.me/trtworld/15882",
+      "lang": "en",
+      "publishedAt": "2026-12-18T04:14:14.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "EU는 특히 어린이 사용자가 스크롤을 멈추기 어렵게 만드는 기능과 관련하여 TikTok에 사상 최대 규모인 20억 달러의 벌금을 부과했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79876",
+      "titleOriginal": "Explosions heard near Crimean Bridge as Ukraine reportedly targets key crossing again",
+      "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+      "lang": "en",
+      "publishedAt": "2026-12-18T03:19:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나가 다시 주요 교차로를 공격했다고 전해지면서 크림반도 다리 근처에서 폭발음이 들림",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92565",
+      "titleOriginal": "Massive First: Physicists Achieve Record-Breaking Superconductivity at Temperatures Close to Freezing",
+      "url": "https://www.sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing",
+      "lang": "en",
+      "publishedAt": "2026-12-18T03:03:57.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "대규모 최초: 물리학자들이 빙점에 가까운 온도에서 기록적인 초전도성을 달성하다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:10997",
+      "titleOriginal": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "lang": "en",
+      "publishedAt": "2026-12-18T02:06:01.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Meta의 대규모 AI 데이터 센터가 의회의 새로운 허가법을 시험대에 올리고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79875",
+      "titleOriginal": "‘Things changed’: Canada’s ‘core’ ally is NATO, not the U.S., Carney says",
+      "url": "https://globalnews.ca/news/12197323/carney-says-nato-greatest-ally/",
+      "lang": "en",
+      "publishedAt": "2026-12-18T01:49:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "상황이 바뀌었습니다’: 카니 총재는 캐나다의 ‘핵심’ 동맹국은 미국이 아니라 NATO라고 말합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79874",
+      "titleOriginal": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+      "url": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
+      "lang": "en",
+      "publishedAt": "2026-12-18T01:04:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "소식통에 따르면, 쿠바에서 미군이 작전을 펼칠 가능성에 대비한 고위급 군사 계획이 진행 중이라고 합니다",
+      "translated": true
+    },
     {
       "id": "theverge_news:10996",
       "titleOriginal": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -11,8 +77,8 @@
       "publishedAt": "2026-12-17T23:56:01.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "translated": false
+      "title": "뉴욕시, 아마존의 제3자 배달을 제한하는 배달 보호법 통과",
+      "translated": true
     },
     {
       "id": "theverge_news:10995",
@@ -22,8 +88,8 @@
       "publishedAt": "2026-12-17T23:05:56.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "translated": false
+      "title": "Dreame, 재정적 어려움 징후 속 CES 2027 참가 취소",
+      "translated": true
     },
     {
       "id": "theverge_news:10994",
@@ -33,8 +99,8 @@
       "publishedAt": "2026-12-17T23:05:53.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "translated": false
+      "title": "넷플릭스가 2030년과 2034년 월드컵을 스트리밍합니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21177",
@@ -44,8 +110,8 @@
       "publishedAt": "2026-12-17T23:05:42.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Also today, Russia’s so-called Defense Ministry published another set of maps showing territories allegedly \"liberated\" by the Russian occupation army. According to an analysis by DeepState, the Russians fabricated the capture of roughly 4,",
-      "translated": false
+      "title": "또한 오늘 러시아의 이른바 국방부는 러시아 점령군이 '해방'했다고 주장하는 지역을 보여주는 또 다른 지도 세트를 공개했습니다. 딥스테이트(DeepState)의 분석에 따르면, 러시아군은 약 4,",
+      "translated": true
     },
     {
       "id": "wartranslated:21176",
@@ -55,8 +121,8 @@
       "publishedAt": "2026-12-17T22:59:26.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Another out-of-touch Russian woman who simply cannot understand why her \"gas station country\" has no gas.",
-      "translated": false
+      "title": "왜 '주유소 국가'인 러시아에 가스가 없는지 도저히 이해할 수 없는, 또 한 명의 현실 감각이 없는 러시아 여성",
+      "translated": true
     },
     {
       "id": "theverge_news:10993",
@@ -66,8 +132,8 @@
       "publishedAt": "2026-12-17T22:00:32.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "translated": false
+      "title": "Googlebook에 Linux 앱을 실행할 수 있는 새로운 앱 랩이 도입됩니다",
+      "translated": true
     },
     {
       "id": "theverge_news:10992",
@@ -77,8 +143,8 @@
       "publishedAt": "2026-12-17T22:00:31.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "translated": false
+      "title": "의회가 젠슨 황보다 더 화가 난 사람을 찾았습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21175",
@@ -88,8 +154,8 @@
       "publishedAt": "2026-12-17T21:42:16.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "The \"Lipetsk-2\" military airfield, which hosts Su-34, Su-35, Su-30, and MiG-31 aircraft, was reportedly attacked this evening. The airfield is used for pilot training and launching strikes against Ukraine. The base was previously targeted b",
-      "translated": false
+      "title": "Su-34, Su-35, Su-30 및 MiG-31 항공기가 주둔하고 있는 '리페츠크-2' 군용 비행장이 오늘 저녁 공격을 받은 것으로 알려졌습니다. 이 비행장은 조종사 훈련과 우크라이나에 대한 공습을 위해 사용됩니다. 이 기지는 이전에 공격 대상이었습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46598",
@@ -99,8 +165,8 @@
       "publishedAt": "2026-12-17T21:38:20.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Cuba leaders have asked US for help to leave country, US official says",
-      "translated": false
+      "title": "속보: 미국 정부 관계자에 따르면, 쿠바 지도자들이 미국에 망명을 요청했다고 합니다",
+      "translated": true
     },
     {
       "id": "worldnews:79873",
@@ -110,8 +176,8 @@
       "publishedAt": "2026-12-17T21:29:20.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Singapore's PM says Canada is the best partner in an unstable world",
-      "translated": false
+      "title": "싱가포르 총리, \"캐나다는 불안정한 세계에서 최고의 파트너\"라고 밝혀",
+      "translated": true
     },
     {
       "id": "theverge_news:10991",
@@ -121,8 +187,8 @@
       "publishedAt": "2026-12-17T21:04:42.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "translated": false
+      "title": "많은 Switch 2 컨트롤러를 테스트해 봤는데, 이 제품이 최고입니다",
+      "translated": true
     },
     {
       "id": "worldnews:79872",
@@ -132,8 +198,8 @@
       "publishedAt": "2026-12-17T20:59:24.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "BBC Removes 110 Names From List of 179 Journalists Killed in Gaza After Probe Finds Ties to Militant Groups",
-      "translated": false
+      "title": "BBC, 조사 결과 무장 단체와의 연관성이 드러난 가자지구 사망 기자 179명 중 110명의 이름을 명단에서 삭제",
+      "translated": true
     },
     {
       "id": "wartranslated:21174",
@@ -1585,72 +1651,6 @@
       "source": "TRT World",
       "region": "종합",
       "title": "이스라엘이 의료 이송을 제한하면서 해외에서 생명을 구할 수 있는 수술을 받지 못한 팔레스타인 샴붙이 쌍둥이가 12월 16일 가자지구에서 사망했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92554",
-      "titleOriginal": "NASA Has Looked at Earth From Millions of Miles Away to See What an Alien Astronomer Might See",
-      "url": "https://www.sciencealert.com/nasa-has-looked-at-earth-from-millions-of-miles-away-to-see-what-an-alien-astronomer-might-see",
-      "lang": "en",
-      "publishedAt": "2026-12-16T17:14:55.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "NASA가 외계 천문학자가 볼 수 있는 모습을 보기 위해 수백만 마일 떨어진 곳에서 지구를 관찰했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46567",
-      "titleOriginal": "New Zealand tells citizens to stock up on cash, food and water as AI-powered cyberattacks surge",
-      "url": "https://insiderpaper.com/new-zealand-stock-up-cash-food-and-water-cyberattacks/",
-      "lang": "en",
-      "publishedAt": "2026-12-16T17:07:11.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "뉴질랜드, AI 기반 사이버 공격 급증에 따라 시민들에게 현금, 식량, 물 비축령 내려",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22426",
-      "titleOriginal": "NEW - The U.S. Supreme Court agreed Wednesday to decide whether states can restrict gun magazines holding more than 10 rounds.",
-      "url": "https://www.disclose.tv/id/m90y865yr7/",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:43:14.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "새로운 소식 - 미국 대법원은 수요일, 주 정부가 10발 이상을 장전할 수 있는 총기 탄창을 제한할 수 있는지 여부를 결정하기로 했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46566",
-      "titleOriginal": "BREAKING: New York Attorney General Letitia James has opened an investigation into Nvidia",
-      "url": "https://t.me/insiderpaper/46566",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:43:11.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 뉴욕주 법무장관 레티샤 제임스가 엔비디아에 대한 조사 개시",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46565",
-      "titleOriginal": "BREAKING - Eisenkot voices 'deep regret' over Israeli strike in Syria that killed UN personnel",
-      "url": "https://insiderpaper.com/eisenkot-voices-deep-regret-over-israeli-strike-in-syria-that-killed-un-personnel/",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:42:52.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 아이젠코트 장관, 시리아에서 이스라엘의 공습으로 UN 인력이 사망한 데 대해 '깊은 유감' 표명",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10966",
-      "titleOriginal": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:35:31.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "OpenAI는 AI 에이전트가 더 단순해져야 한다고 생각합니다",
       "translated": true
     }
   ]
