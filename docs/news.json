@@ -1,8 +1,162 @@
 {
-  "updatedAt": "2026-12-19T17:31:23.200Z",
+  "updatedAt": "2026-12-19T20:28:40.179Z",
   "count": 150,
-  "translatedCount": 118,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79909",
+      "titleOriginal": "Russia Is Flying Mystery Cargo Into Kaliningrad—and Its Giant An-124 Is Returning Empty",
+      "url": "https://united24media.com/war-in-ukraine/russia-is-flying-mystery-cargo-into-kaliningrad-and-its-giant-an-124-is-returning-empty-25388",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:19:14.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아가 칼리닌그라드로 미스터리한 화물을 수송하고 있습니다. 그리고 거대한 안토노프 An-124 수송기가 빈 채로 돌아오고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21240",
+      "titleOriginal": "Russia's central regions are under missile and drone attack right now.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:08:21.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 러시아 중부 지역이 미사일과 드론 공격을 받고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92581",
+      "titleOriginal": "The Mysterious Wow! Signal May Have Been a Rare Quantum Phenomenon in Space",
+      "url": "https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:05:01.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "신비로운 '와우!' 신호는 우주에서 일어난 희귀한 양자 현상일 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79908",
+      "titleOriginal": "Trump administration advances nearly $7B in arms sales to Israel",
+      "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+      "lang": "en",
+      "publishedAt": "2026-12-19T19:44:06.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 행정부, 이스라엘에 약 70억 달러 규모의 무기 판매 추진",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46604",
+      "titleOriginal": "BREAKING: Cuban President vows 'hell on Earth' if attacked",
+      "url": "https://t.me/insiderpaper/46604",
+      "lang": "en",
+      "publishedAt": "2026-12-19T19:14:33.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 쿠바 대통령, 공격받을 경우 '지상에 지옥을 불러오겠다'고 선언",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21238",
+      "titleOriginal": "Fresh satellite image of the Kerch Bridge after the December 18 attack. It appears Russia wants to build a bypass road to replace one of the railway tracks.",
+      "url": "https://t.me/wartranslated/21238",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:55:52.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "12월 18일 공격 이후의 케르치 다리 최신 위성 사진. 러시아가 철도 선로 중 하나를 대체하기 위해 우회 도로를 건설하려는 것으로 보입니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22457",
+      "titleOriginal": "NEW - U.S. says Russia behind blasts at a Serbian explosives factory that killed at least 14 and injured over 1,700 people — NYT",
+      "url": "https://www.disclose.tv/id/da6mucqp0e/",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:47:17.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 미국, 세르비아 폭발물 공장 폭발 사고 배후에 러시아가 있다고 밝힘. 이 사고로 최소 14명이 사망하고 1,700명 이상이 부상당함 — 뉴욕타임스",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21236",
+      "titleOriginal": "Ukrainian drones are attacking several Russian regions right now, with some also spotted near the Crimean Bridge.",
+      "url": "https://t.me/wartranslated/21236",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:34:24.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 우크라이나 드론이 여러 러시아 지역을 공격하고 있으며, 일부는 크림반도 다리 근처에서도 발견되었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79907",
+      "titleOriginal": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The United States intelligence community has assessed that Russia’s military spy service, known as the G.R.U., was responsible for massive blasts at an explosives f",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:34:12.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국, 세르비아 공장 폭발 사고의 원인을 러시아 스파이 탓으로 돌린 것으로 알려짐 - 미국 정보기관은 러시아 군사 정보기관인 GRU가 세르비아의 폭발물 공장에서 발생한 대규모 폭발 사고의 원인이라고 평가했다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21234",
+      "titleOriginal": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European intelligence partners on a growing risk of a small-scale Russian",
+      "url": "https://x.com/FIGHT_4_RIGHT_S/status/2133493999369359807?a=qM17eQy8lH36mDpBzmQ&amp;s=20",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:25:37.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "가디언은 냉전 이후 처음으로 러시아와의 전면전이 유럽의 주요 정치적 화두가 되었다고 보도했습니다. 지난여름 늦은 시기에, CIA는 유럽의 정보 기관 파트너들에게 소규모 러시아 공격의 위험이 커지고 있다고 브리핑했습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12850",
+      "titleOriginal": "U.S. intelligence officials have reportedly blamed Russian spies for deadly explosions at an explosives factory in Serbia. https://liveuamap.com/en/2026/19-december-20-us-intelligence-officials-have-reportedly",
+      "url": "https://liveuamap.com/en/2026/19-december-20-us-intelligence-officials-have-reportedly",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:10:56.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미국 정보 당국 관계자들이 세르비아의 폭발물 공장에서 발생한 치명적인 폭발 사고의 원인을 러시아 스파이에게 돌린 것으로 알려졌습니다. https://liveuamap.com/en/2026/19-december-20-us-intelligence-officials-have-reportedl",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79905",
+      "titleOriginal": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.com/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:04:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "우크라이나, 키이우 차량 폭탄 테러 용의자 특정했다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79906",
+      "titleOriginal": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:04:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국, 세르비아 공장 폭발 사고의 원인을 러시아 스파이 탓으로 돌린 것으로 알려짐",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79904",
+      "titleOriginal": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
+      "url": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
+      "lang": "en",
+      "publishedAt": "2026-12-19T17:59:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "무고한 사람은 없다': 멕시코 카르텔 내전에서 여성과 어린이는 정당한 표적이라고 말하는 암살자",
+      "translated": true
+    },
     {
       "id": "sciencealert:92579",
       "titleOriginal": "Study of 30,000 People Reveals Which Antidepressants Work Best Long Term",
@@ -11,8 +165,8 @@
       "publishedAt": "2026-12-19T17:08:56.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Study of 30,000 People Reveals Which Antidepressants Work Best Long Term",
-      "translated": false
+      "title": "3만 명을 대상으로 한 연구 결과, 장기적으로 가장 효과가 좋은 항우울제는 무엇인지 밝혀졌습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21232",
@@ -22,8 +176,8 @@
       "publishedAt": "2026-12-19T17:02:05.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "AP journalists reconstructed minute by minute the November 2 strike on a bomb shelter in Komyshuvakha. That morning, residents had come to the gymnasium for bread, and around 9:35 two aerial bombs hit the buildings above ground.",
-      "translated": false
+      "title": "AP 통신 기자들은 11월 2일 코미슈바카의 방공호에 가해진 공격을 분 단위로 재구성했습니다. 그날 아침, 주민들이 빵을 사러 체육관에 왔고, 오전 9시 35분경 지상 건물에 폭탄 두 발이 떨어졌습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79903",
@@ -33,8 +187,8 @@
       "publishedAt": "2026-12-19T16:29:10.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-      "translated": false
+      "title": "아이젠코트 장군은 하마스에 4개월의 시간을 주어 무장 해제를 하도록 하거나 그렇지 않으면 가자지구에서 이스라엘의 군사 작전을 재개할 계획이라고 말했다",
+      "translated": true
     },
     {
       "id": "trtworld:15886",
@@ -44,8 +198,8 @@
       "publishedAt": "2026-12-19T16:03:12.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Eyewitness footage captures the moment a huge fireball erupts at a gas refilling station in Lagos, Nigeria. The explosion and subsequent fire injured three people and severely damaged more than 40 vehicles at a nearby car lot. Authorities s",
-      "translated": false
+      "title": "목격자가 촬영한 영상에는 나이지리아 라고스의 주유소에서 거대한 불덩이가 폭발하는 순간이 담겨 있습니다. 폭발과 그에 따른 화재로 3명이 부상을 입었고, 인근 주차장에 있던 차량 40대 이상이 심하게 파손되었습니다. 당국은",
+      "translated": true
     },
     {
       "id": "worldnews:79902",
@@ -55,8 +209,8 @@
       "publishedAt": "2026-12-19T15:59:18.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages | CBC News",
-      "translated": false
+      "title": "CBC 뉴스팀이 레바논 남부를 방문했습니다. 이스라엘군이 마을 전체를 파괴한 현장을 목격했습니다 | CBC 뉴스",
+      "translated": true
     },
     {
       "id": "wartranslated:21231",
@@ -66,8 +220,8 @@
       "publishedAt": "2026-12-19T15:39:47.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Andriushchenko Time reports growing evidence of Ukrainian FPV drones operating near Prymorsk and Pryazovske in recent days, plus a few isolated cases near Berdiansk.",
-      "translated": false
+      "title": "안드리우셴코 타임(Andriushchenko Time)은 최근 며칠 동안 프리모르스크(Prymorsk)와 프랴조프스케(Pryazovske) 인근에서 우크라이나 FPV 드론이 운용된 증거가 늘어나고 있으며, 베르댠스크(Berdiansk) 인근에서도 몇 건의 산발적인 사례가 있었다고 보도했",
+      "translated": true
     },
     {
       "id": "sciencealert:92578",
@@ -77,8 +231,8 @@
       "publishedAt": "2026-12-19T15:38:27.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Metal Recycling Has a Staggering Carbon Footprint Almost as Big as Japan's, Global Study Finds",
-      "translated": false
+      "title": "금속 재활용의 탄소 발자국이 일본의 탄소 발자국과 거의 맞먹는 수준이라는 충격적인 사실이 글로벌 연구에서 밝혀졌습니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12849",
@@ -88,8 +242,8 @@
       "publishedAt": "2026-12-19T15:32:26.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Romanian military pilots flying an F-16 fighter jet shot down a drone over Romania's territorial waters on Saturday afternoon. In recent hours, radar systems have detected five aerial targets near Snake Island. https://liveuamap.com/en/2026",
-      "translated": false
+      "title": "F-16 전투기를 조종하던 루마니아 공군 조종사들이 토요일 오후 루마니아 영해 상공에서 드론 한 대를 격추했습니다. 최근 몇 시간 동안 레이더 시스템이 뱀섬 근처에서 공중 표적 5개를 포착했습니다. https://liveuamap.com/en/2026",
+      "translated": true
     },
     {
       "id": "theverge_news:11016",
@@ -99,8 +253,8 @@
       "publishedAt": "2026-12-19T15:05:23.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The year AI got better, and the backlash got worse",
-      "translated": false
+      "title": "AI가 발전하고 반발이 심화된 한 해",
+      "translated": true
     },
     {
       "id": "theverge_news:11015",
@@ -110,19 +264,8 @@
       "publishedAt": "2026-12-19T15:00:32.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:21230",
-      "titleOriginal": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European intelligence partners on a growing risk of a small-scale Russian",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "lang": "en",
-      "publishedAt": "2026-12-19T14:51:37.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "The Guardian writes that a broad war with Russia has become a top political topic in Europe for the first time since the Cold War. Late in the summer, the CIA briefed European intelligence partners on a growing risk of a small-scale Russian",
-      "translated": false
+      "title": "The Verge의 2026년 어린이용 연말연시 선물 가이드",
+      "translated": true
     },
     {
       "id": "worldnews:79901",
@@ -132,8 +275,8 @@
       "publishedAt": "2026-12-19T14:44:19.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Kremlin Cyber Unit Linked to Destructive Attacks on Western Energy Infrastructure",
-      "translated": false
+      "title": "서방 에너지 인프라에 대한 파괴적 공격과 연계된 크렘린 사이버 부대",
+      "translated": true
     },
     {
       "id": "worldnews:79900",
@@ -143,8 +286,8 @@
       "publishedAt": "2026-12-19T14:29:28.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Three Commercial Ships Hit by Drones Near NATO’s Black Sea Coast, Romania Scrambles F-16s",
-      "translated": false
+      "title": "NATO의 흑해 연안 근해에서 상선 3척이 드론 공격을 받자 루마니아가 F-16 전투기를 긴급 출격시킴",
+      "translated": true
     },
     {
       "id": "sciencealert:92577",
@@ -154,8 +297,8 @@
       "publishedAt": "2026-12-19T14:07:47.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Unborn Babies Exposed to 6 Days of War Had Higher Blood Pressure 17 Years Later",
-      "translated": false
+      "title": "6일간의 전쟁에 노출된 태아는 17년 후 혈압이 더 높았습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11013",
@@ -165,8 +308,8 @@
       "publishedAt": "2026-12-19T14:04:21.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "translated": false
+      "title": "LG가 올해 초 TV 벤치마크에서 부정행위를 하려고 한 것 같습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11014",
@@ -176,8 +319,8 @@
       "publishedAt": "2026-12-19T14:04:21.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Of course AI can’t make GTA VI",
-      "translated": false
+      "title": "물론 AI가 GTA VI를 만들 수는 없습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21229",
@@ -187,8 +330,8 @@
       "publishedAt": "2026-12-19T13:40:13.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Ukraine's Defense Ministry says Ukrainian forces hit the Ilsky oil refinery in Kuban overnight on December 19. It is the ninth strike on the plant this year and the third in a month.",
-      "translated": false
+      "title": "우크라이나 국방부는 우크라이나군이 12월 19일 밤 쿠반의 일스키 정유소를 공격했다고 밝혔습니다. 이번 공격은 올해 들어 정유공장에 가해진 아홉 번째 공격이자 한 달 만에 세 번째 공격입니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21224",
@@ -198,8 +341,8 @@
       "publishedAt": "2026-12-19T13:31:00.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "AND says the railway section of the Kerch Bridge was successfully hit overnight from the Taman side and was probably hit again from the Crimean side. According to available data, over 100 m of track and a bridge arch are damaged.",
-      "translated": false
+      "title": "AND는 케르치 대교의 철도 구간이 전날 밤 타만 쪽에서 성공적으로 공격을 받았으며, 크림반도 쪽에서도 다시 공격을 받은 것으로 보인다고 밝혔습니다. 현재까지 확인된 정보에 따르면, 100m가 넘는 철로와 교량 아치가 파손된 것으로 나타났습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21223",
@@ -209,8 +352,8 @@
       "publishedAt": "2026-12-19T13:29:03.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "A major fire at Safran's Landing Systems plant in Molsheim, Alsace, left four people with minor injuries, French media report. The plant makes components for civil and military aircraft, including Rafale fighters and A400M transport planes.",
-      "translated": false
+      "title": "프랑스 언론에 따르면, 알자스 몰스하임에 위치한 사프란의 랜딩 시스템 공장에서 대형 화재가 발생하여 4명이 경상을 입었다고 합니다. 이 공장은 라팔 전투기와 A400M 수송기를 포함한 민간 및 군용 항공기용 부품을 생산합니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92576",
@@ -220,8 +363,8 @@
       "publishedAt": "2026-12-19T13:17:06.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Ancient Bible passage found on papyrus yields new clues about its age",
-      "translated": false
+      "title": "파피루스에서 발견된 고대 성경 구절이 그 연대에 대한 새로운 단서를 제공합니다",
+      "translated": true
     },
     {
       "id": "worldnews:79899",
@@ -231,8 +374,8 @@
       "publishedAt": "2026-12-19T13:09:26.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Japan Offers 3.5 B. Dollars in Additional Aid to Ukraine",
-      "translated": false
+      "title": "일본, 우크라이나에 35억 달러의 추가 지원 제공",
+      "translated": true
     },
     {
       "id": "theverge_news:11012",
@@ -242,8 +385,8 @@
       "publishedAt": "2026-12-19T13:04:21.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Our favorite Installer things of 2026",
-      "translated": false
+      "title": "2026년 저희가 가장 좋아하는 설치 프로그램 관련 사항",
+      "translated": true
     },
     {
       "id": "wartranslated:21222",
@@ -253,8 +396,8 @@
       "publishedAt": "2026-12-19T12:52:48.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Fire is raging at the Butler restaurant in central Moscow, where RBC was holding a New Year event for 138 people, 66 of them children. The roof has partially collapsed, with people possibly still inside.",
-      "translated": false
+      "title": "RBC가 138명(이 중 66명은 어린이)을 대상으로 신년 행사를 개최하던 모스크바 중심가의 버틀러 레스토랑에서 대형 화재가 발생했습니다. 지붕이 부분적으로 무너졌으며, 아직 안에 사람들이 남아 있을 가능성이 있습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21221",
@@ -264,8 +407,8 @@
       "publishedAt": "2026-12-19T12:11:41.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "A military hospital has burned down in Russia's Volgograd. Russian media report that seven occupiers died in the fire, which covered 1,000 m² of a building owned by Russia's Defense Ministry.",
-      "translated": false
+      "title": "러시아 볼고그라드에서 군 병원이 전소되었습니다. 러시아 언론은 러시아 국방부 소유의 건물 1,000m²에 걸쳐 발생한 화재로 인해 점령군 7명이 사망했다고 보도했습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79898",
@@ -275,8 +418,8 @@
       "publishedAt": "2026-12-19T11:29:08.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "European Diplomats Urge Zelensky to Soften Criticism of Trump",
-      "translated": false
+      "title": "유럽 외교관들이 젤렌스키 대통령에게 트럼프 대통령에 대한 비판을 완화할 것을 촉구하다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46603",
@@ -286,8 +429,8 @@
       "publishedAt": "2026-12-19T10:04:55.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "NEW: Japan issues 'megaquake' advisrory after magnitude 7.4 earthquake",
-      "translated": false
+      "title": "신규: 일본, 규모 7.4의 지진 발생 후 '메가지진' 주의보 발령",
+      "translated": true
     },
     {
       "id": "wartranslated:21219",
@@ -297,8 +440,8 @@
       "publishedAt": "2026-12-19T10:00:52.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Estonia has completed the border fortifications with Russia that it started building in 2015, its border guard says. The work included 91 km of fence along the land border and the Narva River, 105 km of roads for border guards, 26 observati",
-      "translated": false
+      "title": "에스토니아 국경경비대는 2015년에 착공한 러시아와의 국경 방어시설 공사를 완료했다고 밝혔다. 이 공사에는 육지 국경과 나르바강을 따라 91km의 울타리, 105km의 국경 경비대용 도로, 26개의 감시탑이 포함되었습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79897",
@@ -308,8 +451,8 @@
       "publishedAt": "2026-12-19T09:44:16.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "translated": false
+      "title": "트럼프 대통령, 한국 대통령에게 무역 적자가 줄지 않으면 주한미군 철수하겠다고 밝혀",
+      "translated": true
     },
     {
       "id": "wartranslated:21216",
@@ -319,8 +462,8 @@
       "publishedAt": "2026-12-19T08:48:22.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Drones attacked three commercial ships in Romanian waters near the Sulina canal. The chemical tanker Oris Sofi, bound for Ukraine's Izmail, was hit first. Romania evacuated 13 crew members, one of them injured. The captain is missing.",
-      "translated": false
+      "title": "드론이 술리나 운하 인근 루마니아 해역에서 상선 3척을 공격했습니다. 우크라이나 이즈마일을 향해 가던 화학물질 탱커 오리스 소피(Oris Sofi)가 가장 먼저 공격을 받았습니다. 루마니아는 승무원 13명을 대피시켰으며, 이 중 1명이 부상을 입었습니다. 선장은 실종되었습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21215",
@@ -330,8 +473,8 @@
       "publishedAt": "2026-12-19T08:16:01.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Ukrainian fighters destroyed 1,718 Russian personnel over the past day, bringing Russia's total losses since the full-scale invasion to about 1,694,757 as of December 19, 2026.",
-      "translated": false
+      "title": "우크라이나군은 지난 하루 동안 러시아군 1,718명을 사살했으며, 이에 따라 2026년 12월 19일 기준 러시아의 전면 침공 이후 총 사상자 수는 약 1,694,757명에 달합니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21214",
@@ -341,8 +484,8 @@
       "publishedAt": "2026-12-19T08:06:50.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "The missile and drone attack on Crimea continues. Missiles and drones are also striking the Krasnodar region and Rostov-on-Don.",
-      "translated": false
+      "title": "크림반도에 대한 미사일 및 드론 공격이 계속되고 있습니다. 미사일과 드론은 크라스노다르 지역과 로스토프나도누에도 공격을 가하고 있습니다",
+      "translated": true
     },
     {
       "id": "trtworld:15885",
@@ -352,8 +495,8 @@
       "publishedAt": "2026-12-19T07:13:19.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Follow our Daily News Brief for Saturday, December 19th",
-      "translated": false
+      "title": "12월 19일 토요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
     },
     {
       "id": "worldnews:79896",
@@ -1508,149 +1651,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "현재 - 트럼프 전 대통령은 2028년 대선에서 루비오-밴스 후보 조합을 지지하겠다고 밝혔습니다. \"두 사람이 함께 출마한다면, 정말 좋을 것\"이라고 말했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46597",
-      "titleOriginal": "JUST IN - Sen. Tommy Tuberville was the only senator to vote against overriding Trump’s veto of Epstein Files Transparency Act ll: \"He’s got to have a good reason for doing this\"",
-      "url": "https://t.me/insiderpaper/46597",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:09:28.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수 - 톰미 터버빌 상원의원은 트럼프 전 대통령의 에프스타인 사건 관련 정보 공개법 II에 대한 거부권을 무효화하는 데 반대표를 던진 유일한 상원의원이었습니다. \"그는 그렇게 할 만한 타당한 이유가 있을 겁니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79871",
-      "titleOriginal": "Witkoff Stalls Efforts to Free Americans Held in Russia — Because He Doesn’t Want to Make Putin Mad: Report",
-      "url": "https://www.mediaite.com/media/news/witkoff-stalls-efforts-to-free-americans-held-in-russia-because-he-doesnt-want-to-make-putin-mad-report/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:59:36.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "위트코프, 푸틴 대통령을 화나게 하고 싶지 않다며 러시아에 억류된 미국인 석방을 위한 노력을 중단 — 보도",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22443",
-      "titleOriginal": "NOW - Trump says he has \"no objection,\" \"whatsoever,\" to the Epstein Files being released: \"All I'm doing is fighting for the Constitution of the United States.\"",
-      "url": "https://t.me/disclosetv/22443",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:48:39.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "현재 - 트럼프 전 대통령은 에프스타인 사건 관련 서류 공개에 대해 \"어떤 이의도 없다\"고 말했습니다. \"제가 하는 일은 미국의 헌법을 지키기 위한 투쟁일 뿐입니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92564",
-      "titleOriginal": "Japan's Upside-Down Lunar Lander Finds Evidence The Moon Once Turned Inside Out",
-      "url": "https://www.sciencealert.com/japans-upside-down-lunar-lander-finds-evidence-the-moon-once-turned-inside-out",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:32:15.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "일본의 뒤집힌 달 착륙선, 달이 한때 뒤집혔다는 증거 발견",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10989",
-      "titleOriginal": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "url": "https://telegra.ph/The-latest-MacBook-Air-is-now-as-cheap-as-it-was-on-Black-Fr-12-17-3",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:20:16.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "최신 MacBook Air가 이제 블랙프라이데이 때만큼 저렴합니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22442",
-      "titleOriginal": "NOW - U.S. Senate officially overrides Trump's veto of the Epstein Files Transparency Act II.",
-      "url": "https://t.me/disclosetv/22442",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:05:09.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 미국 상원이 트럼프 대통령의 '엡스타인 사건 관련 정보 공개법 II'에 대한 거부권을 공식적으로 무효화했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46596",
-      "titleOriginal": "BREAKING: Epstein transparency bill becomes law after Senate joins House in overriding Trump’s veto - AP",
-      "url": "https://t.me/insiderpaper/46596",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:04:49.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 상원이 하원에 이어 트럼프의 거부권을 무효화하면서 에프스타인 투명성 법안이 법률로 제정됨 - AP",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79870",
-      "titleOriginal": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:04:24.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프가 젤렌스키 대통령을 향해 전쟁 종식을 원하지 않는다고 비난하자 마크롱 대통령이 젤렌스키 대통령을 옹호했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10988",
-      "titleOriginal": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:56:01.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "사람들이 GPT-6.3 Astra를 감시 기계로 전환하는 것이 화제가 되고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21173",
-      "titleOriginal": "Reportedly, in the occupied areas Berdiansk and Kakhovka. Russians continue to burn in the occupied territories.",
-      "url": "https://t.me/wartranslated/21173",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:26:32.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "점령 지역인 베르댠스크와 카호프카에서 발생한 것으로 알려졌습니다. 러시아인들은 점령지에서 계속 불타고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79869",
-      "titleOriginal": "France scraps notion of marital duty to have sex",
-      "url": "https://www.yahoo.com/news/world/articles/france-scraps-notion-marital-duty-163524993.html?ncid=redditnewsus",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:24:28.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "프랑스, 성관계를 가질 부부의 의무 개념 폐지",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10987",
-      "titleOriginal": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:16:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "이제 다른 앱과 웹사이트에서 Claude를 사용하여 텍스트를 받아쓸 수 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21170",
-      "titleOriginal": "Footage shows the aftermath of the strike on the \"Planeta\" Design Bureau in Veliky Novgorod: part of the administrative building burned, and a fire gutted and partially destroyed a production building. The facility develops and manufactures",
-      "url": "https://t.me/wartranslated/21170",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:06:33.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "영상에는 벨리키노브고로드에 위치한 '플라네타' 설계국에 대한 공격의 여파가 담겨 있습니다. 행정 건물 일부가 불타고, 화재로 인해 생산 건물이 전소되고 부분적으로 파괴되었습니다. 이 시설은 다음을 개발하고 제조합니다",
       "translated": true
     }
   ]
