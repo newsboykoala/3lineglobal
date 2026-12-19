@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-18T21:38:53.388Z",
+  "updatedAt": "2026-12-19T01:01:49.663Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79893",
+      "titleOriginal": "Trump labels Taiwan-made chips as ‘made in China’",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china",
+      "lang": "en",
+      "publishedAt": "2026-12-19T00:54:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, 대만산 칩을 '중국산'으로 분류",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79892",
+      "titleOriginal": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "lang": "en",
+      "publishedAt": "2026-12-19T00:24:23.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "구글의 선도적인 AI 연구원이 'AI 체르노빌'을 경고하며 사임하고 속도 조절을 촉구하다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11011",
+      "titleOriginal": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "lang": "en",
+      "publishedAt": "2026-12-18T23:50:01.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Linux 앱 지원으로 Googlebooks의 가장 큰 문제 중 하나가 해결됩니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79891",
+      "titleOriginal": "China’s navy ‘now outguns US and Japan in Asia’",
+      "url": "https://www.telegraph.co.uk/world-news/2026/12/18/chinas-navy-now-outguns-us-and-japan-in-asia/?WT.mc_id=tmgoff_reddit_us-and-japan-in-asia/&amp;accesscontrol=facebookchannel_open",
+      "lang": "en",
+      "publishedAt": "2026-12-18T23:49:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "중국 해군, '이제 아시아에서 미국과 일본을 능가",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11010",
+      "titleOriginal": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "lang": "en",
+      "publishedAt": "2026-12-18T23:05:52.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "ChatGPT의 Skydive 음성 제어가 이제 Windows에서 지원됩니다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11009",
+      "titleOriginal": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "lang": "en",
+      "publishedAt": "2026-12-18T22:39:43.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "FTC와 DOJ는 역인수합병이 독과점 규제 심사를 거쳐야 한다고 말합니다",
+      "translated": true
+    },
     {
       "id": "worldnews:79890",
       "titleOriginal": "Cuban Parliament Warns of \"Significant Loss of Life\" if U.S. Initiates Military Intervention on the Island",
@@ -1585,72 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "랴잔은 밤새 공격을 받은 것으로 알려졌습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10977",
-      "titleOriginal": "Tesla spent 2026 quietly quitting the car business",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:05:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "테슬라는 2026년까지 조용히 자동차 사업에서 철수했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46587",
-      "titleOriginal": "lrm;NEW: Kremlin accuses Europe of waging ‘hybrid war’ against Russia ‘for a long time’",
-      "url": "https://insiderpaper.com/kremlin-accuses-europe-of-waging-hybrid-war-against-russia-for-a-long-time/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:01:53.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 크렘린, 유럽이 '오랫동안' 러시아에 대해 '하이브리드 전쟁'을 벌이고 있다고 비난",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22436",
-      "titleOriginal": "NEW - EU regulators fined TikTok $2 billion over \"harmful\" addictive app design.",
-      "url": "https://www.disclose.tv/id/jtrvzlvvuk/",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:01:13.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "새 소식 - EU 규제 당국이 '유해한' 중독성 앱 디자인을 이유로 틱톡에 20억 달러의 벌금을 부과했습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92560",
-      "titleOriginal": "61 years ago, the Gemini 6A astronauts reported a festive close encounter",
-      "url": "https://www.unexplained-mysteries.com/news/400246/61-years-ago-the-gemini-6a-astronauts-reported-a-festive-close-encounter",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:38:22.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "61년 전, 제미니 6A 우주비행사들이 특별한 근접 조우를 보고했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21159",
-      "titleOriginal": "A Ukrainian USF FPV interceptor shoots down Russia’s latest \"Geran-5K\" cruise missile.",
-      "url": "https://t.me/wartranslated/21159",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:36:12.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 USF FPV 요격기가 러시아의 최신 순항미사일 '게란-5K'를 격추했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10976",
-      "titleOriginal": "Google is limiting Search results for users who aren’t signed in",
-      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:30:41.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Google은 로그인하지 않은 사용자의 검색 결과를 제한하고 있습니다",
       "translated": true
     }
   ]
