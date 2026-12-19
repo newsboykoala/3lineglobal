@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-19T20:28:40.179Z",
+  "updatedAt": "2026-12-19T23:23:00.084Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79913",
+      "titleOriginal": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b?utm_source=copy&amp;utm_medium=share",
+      "lang": "en",
+      "publishedAt": "2026-12-19T23:19:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "루마니아 대통령, 흑해에서 발생한 드론 공격으로 3척의 선박이 피해를 입은 사건에 대해 러시아를 비난",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79912",
+      "titleOriginal": "Russia has relaunched forced mobilization without public announcement and has since increased the number of soldiers sent into battle almost twofold with monthly losses potentially reaching 100,000 in 2027, says commander of Ukraine's Unman",
+      "url": "https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says/",
+      "lang": "en",
+      "publishedAt": "2026-12-19T22:09:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아가 공개 발표 없이 강제 동원을 재개했으며, 이후 전투에 투입되는 병사 수를 거의 두 배로 늘려 2027년에는 월간 손실이 10만 명에 이를 수 있다고 우크라이나 무인기 부대 사령관이 밝혔다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79911",
+      "titleOriginal": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
+      "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+      "lang": "en",
+      "publishedAt": "2026-12-19T21:59:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "2026년 강한 엘니뇨 현상 속에서 대기 중 이산화탄소 농도가 지난 10년간 평균 증가율의 거의 두 배로 증가하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92582",
+      "titleOriginal": "Letting Children Taste a Sip of Alcohol Can Backfire Years Later, Study Warns",
+      "url": "https://www.sciencealert.com/letting-children-taste-a-sip-of-alcohol-can-backfire-years-later-study-warns",
+      "lang": "en",
+      "publishedAt": "2026-12-19T21:35:17.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "어린이에게 술 한 모금을 맛보게 하는 것이 몇 년 후 역효과를 낳을 수 있다고 연구 결과가 경고합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79910",
+      "titleOriginal": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "lang": "en",
+      "publishedAt": "2026-12-19T21:29:13.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 행정부, 의회를 우회하여 이스라엘에 약 70억 달러 규모의 무기 지원 추진",
+      "translated": true
+    },
     {
       "id": "worldnews:79909",
       "titleOriginal": "Russia Is Flying Mystery Cargo Into Kaliningrad—and Its Giant An-124 Is Returning Empty",
@@ -1596,61 +1651,6 @@
       "source": "The Verge",
       "region": "테크",
       "title": "많은 Switch 2 컨트롤러를 테스트해 봤는데, 이 제품이 최고입니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79872",
-      "titleOriginal": "BBC Removes 110 Names From List of 179 Journalists Killed in Gaza After Probe Finds Ties to Militant Groups",
-      "url": "https://www.ibtimes.com.au/bbc-cuts-gaza-journalist-list-after-telegraph-investigation-1880842",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:59:24.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "BBC, 조사 결과 무장 단체와의 연관성이 드러난 가자지구 사망 기자 179명 중 110명의 이름을 명단에서 삭제",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21174",
-      "titleOriginal": "Lukashenko has started threatening World War III. According to him, an attempt to inflict a strategic defeat on Russia and Belarus could lead to a global conflict.",
-      "url": "https://t.me/wartranslated/21174",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:21:16.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "루카셴코 대통령이 제3차 세계대전을 언급하며 위협하기 시작했습니다. 그에 따르면, 러시아와 벨라루스에 전략적 패배를 안기려는 시도는 세계적인 분쟁으로 이어질 수 있다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10990",
-      "titleOriginal": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "url": "https://telegra.ph/Hotos-electric-PixelDrive-screwdriver-is-matching-its-lowes-12-17-2",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:18:53.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Hoto의 전기 PixelDrive 스크루드라이버가 지금까지 최저가에 판매되고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22445",
-      "titleOriginal": "NOW - Trump: \"Robots will end up being a very good thing in my opinion.\"",
-      "url": "https://t.me/disclosetv/22445",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:16:10.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 트럼프: \"제 생각에는 로봇이 결국 매우 좋은 존재가 될 것입니다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22444",
-      "titleOriginal": "NOW - Trump says he would support a Rubio-Vance 2028 presidential ticket: \"If the two of them ran together, it would be uh it would be great.\"",
-      "url": "https://t.me/disclosetv/22444",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:14:19.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "현재 - 트럼프 전 대통령은 2028년 대선에서 루비오-밴스 후보 조합을 지지하겠다고 밝혔습니다. \"두 사람이 함께 출마한다면, 정말 좋을 것\"이라고 말했습니다",
       "translated": true
     }
   ]
