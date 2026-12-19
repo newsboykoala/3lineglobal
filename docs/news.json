@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-19T01:01:49.663Z",
+  "updatedAt": "2026-12-19T06:45:32.014Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79896",
+      "titleOriginal": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.com/news/articles/c64gnge034p7o",
+      "lang": "en",
+      "publishedAt": "2026-12-19T06:04:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "경찰에 거의 10여 차례나 단속된 흑인 남성이 캐나다 법원에서 획기적인 판결을 이끌어냈습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46602",
+      "titleOriginal": "JUST IN - US determines Somali refugees without permanent residence can be deported",
+      "url": "https://t.me/insiderpaper/46602",
+      "lang": "en",
+      "publishedAt": "2026-12-19T03:29:05.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 - 미국, 영주권이 없는 소말리아 난민 추방 결정",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92575",
+      "titleOriginal": "Scientists May Have Found The Brain Chemical That Controls Your Sense of Time",
+      "url": "https://www.sciencealert.com/scientists-may-have-found-the-brain-chemical-that-controls-your-sense-of-time",
+      "lang": "en",
+      "publishedAt": "2026-12-19T03:27:23.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 시간 감각을 조절하는 뇌 화학 물질을 발견했을 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92574",
+      "titleOriginal": "A Common Virus Helps Trigger Multiple Sclerosis – And We May Finally Know How",
+      "url": "https://www.sciencealert.com/a-common-virus-helps-trigger-multiple-sclerosis-and-we-may-finally-know-how",
+      "lang": "en",
+      "publishedAt": "2026-12-19T02:17:06.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "흔한 바이러스가 다발성 경화증을 유발하는 데 일조합니다. 이제 우리는 그 원인을 마침내 알게 되었을지도 모릅니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22456",
+      "titleOriginal": "JUST IN - Trump admin bypasses Congress pushing through nearly $7 billion in offensive arms sales to Israel.",
+      "url": "https://www.disclose.tv/id/ce8tx94d32/",
+      "lang": "en",
+      "publishedAt": "2026-12-19T01:50:28.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - 트럼프 행정부가 의회를 우회하여 이스라엘에 약 70억 달러 규모의 공격용 무기 판매를 강행하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79894",
+      "titleOriginal": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.ctvnews.ca/world/article/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/",
+      "lang": "en",
+      "publishedAt": "2026-12-19T01:24:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, 내년 김정은 위원장과 만날 것이라고 밝히며 한국 주둔 미군 철수 가능성 시사",
+      "translated": true
+    },
     {
       "id": "worldnews:79893",
       "titleOriginal": "Trump labels Taiwan-made chips as ‘made in China’",
@@ -1585,72 +1651,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "방금 입수한 소식 - 트럼프 대통령이 \"헌법에 위배되는\" 에프스타인 법안이 다시 제출될 경우 \"반복적으로\" 거부권을 행사하겠다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10979",
-      "titleOriginal": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "lang": "en",
-      "publishedAt": "2026-12-17T13:11:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "틱톡, '중독성' 디자인으로 사상 최고액인 16억 달러의 EU 과징금 부과",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21161",
-      "titleOriginal": "The General Staff of the Armed Forces of Ukraine confirmed a strike on the Ryazan oil refinery. It is one of Russia’s largest oil refineries, with a design capacity of about 17 million metric tons of oil per year. The General Staff also con",
-      "url": "https://t.me/wartranslated/21161",
-      "lang": "en",
-      "publishedAt": "2026-12-17T13:06:48.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나군 총참모부는 랴잔 정유 공장에 대한 공격을 확인했습니다. 이 정유소는 연간 약 1,700만 톤의 석유를 처리할 수 있는 설계 용량을 갖춘 러시아 최대 정유소 중 하나입니다. 총참모부는 또한",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10978",
-      "titleOriginal": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "lang": "en",
-      "publishedAt": "2026-12-17T13:04:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Govee 스마트 크리스마스 조명이 해커에게 사용자의 집 주소를 알려줬을 수 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79864",
-      "titleOriginal": "House of Lords to be abolished under Andy Burnham’s 10-year plan for Britain",
-      "url": "https://www.standard.co.uk/news/politics/house-of-lords-abolished-andy-burnham-10-year-plan-b1309399.html",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:49:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "앤디 번햄(Andy Burnham)의 영국 10개년 계획에 따라 상원이 폐지될 예정입니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92561",
-      "titleOriginal": "Our Bodies May Slowly Digest Themselves as We Age, Rat Study Suggests",
-      "url": "https://www.sciencealert.com/our-bodies-may-slowly-digest-themselves-as-we-age-rat-study-suggests",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:24:39.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "쥐를 대상으로 한 연구에 따르면, 우리가 나이가 들면서 우리 몸이 서서히 스스로를 소화할 수 있다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21160",
-      "titleOriginal": "Ryazan was reportedly attacked overnight.",
-      "url": "https://t.me/wartranslated/21160",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:12:57.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "랴잔은 밤새 공격을 받은 것으로 알려졌습니다",
       "translated": true
     }
   ]
