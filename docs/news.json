@@ -1,8 +1,151 @@
 {
-  "updatedAt": "2026-12-20T15:04:31.236Z",
+  "updatedAt": "2026-12-20T19:28:19.880Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79929",
+      "titleOriginal": "Iran orders nationwide closure of government offices to save energy",
+      "url": "https://www.iranintl.com/en/202612208092",
+      "lang": "en",
+      "publishedAt": "2026-12-20T19:04:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "이란, 에너지 절약을 위해 전국적으로 정부 기관 폐쇄 명령",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21263",
+      "titleOriginal": "Ukrainian air defense neutralized more than 8,500 Russian strike drones between December 13 and 19. Of over 2,200 launched deep into Ukraine at energy sites, railways, homes, a hospital and a kindergarten, more than 1,800 were downed, or 83",
+      "url": "https://t.me/wartranslated/21263",
+      "lang": "en",
+      "publishedAt": "2026-12-20T19:04:07.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 방공군은 12월 13일부터 19일까지 러시아 공격 드론 8,500대 이상을 격추했습니다. 우크라이나 내륙 깊숙한 곳에 위치한 에너지 시설, 철도, 주택, 병원, 유치원을 겨냥해 발사된 2,200대 이상의 드론 중 1,800대 이상, 즉 83%가 격추되었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79928",
+      "titleOriginal": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "lang": "en",
+      "publishedAt": "2026-12-20T18:19:23.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, 한국 대통령에게 무역 적자가 줄지 않으면 주한미군 철수하겠다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11020",
+      "titleOriginal": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "lang": "en",
+      "publishedAt": "2026-12-20T18:04:52.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "The Verge의 2026년 연말연시 선물 가이드",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21262",
+      "titleOriginal": "Ukrainian drones are heading toward the Crimean Bridge again right now.",
+      "url": "https://t.me/wartranslated/21262",
+      "lang": "en",
+      "publishedAt": "2026-12-20T17:46:20.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 우크라이나 드론이 다시 크림대교를 향해 날아가고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21261",
+      "titleOriginal": "Russia's Transport Ministry says trains will not run on the railway section of the Crimean Bridge until its inspection is finished, citing safety. Meanwhile, the head of Crimea's occupation authorities promises to answer all questions about",
+      "url": "https://t.me/wartranslated/21261",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:56:47.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 교통부는 안전을 이유로 크림대교 철도 구간에 대한 점검이 완료될 때까지 열차가 운행되지 않을 것이라고 밝혔습니다. 한편, 크림반도 점령 당국의 수장은 모든 질문에 답하겠다고 약속합니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92590",
+      "titleOriginal": "Scientists Used UV Light to Completely And Efficiently Break Down Forever Chemicals",
+      "url": "https://www.sciencealert.com/scientists-used-uv-light-to-completely-and-efficiently-break-down-forever-chemicals",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:25:12.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 자외선을 사용하여 영구 화학물질을 완전히 그리고 효율적으로 분해했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92589",
+      "titleOriginal": "Iguanas Have a Secret Weapon – And It Slashed Viral Replication in Human Cells by Up to 99.99%",
+      "url": "https://www.sciencealert.com/iguanas-have-a-secret-weapon-and-it-slashed-viral-replication-in-human-cells-by-up-to-99-99",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:25:07.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "이구아나는 비밀 무기를 가지고 있습니다. 이 무기는 인간 세포에서 바이러스 복제를 최대 99.99%까지 감소시켰습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21260",
+      "titleOriginal": "A Flamingo missile reportedly slammed into the Crimean Bridge during today's attack. Thermal imaging suggests a second hit on the railway arch.",
+      "url": "https://t.me/wartranslated/21260",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:21:42.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "오늘 발생한 공격에서 플라밍고 미사일이 크림 반도 다리에 명중한 것으로 알려졌습니다. 열화상 이미지를 보면 철도 아치에 두 번째 타격이 가해진 것으로 보입니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79927",
+      "titleOriginal": "Canada exports to non-U.S. countries soar, following efforts to diversify global trade",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/canada-exports-to-non-us-countries-soar-following-efforts-to-diversify-global-trade/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:09:16.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "글로벌 무역 다변화 노력에 힘입어 캐나다의 비미국 국가 대상 수출이 급증하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79926",
+      "titleOriginal": "European Intelligence Agencies Begin Withholding Intelligence on Ukrainian Strikes From U.S.",
+      "url": "https://militarnyi.com/en/news/european-intelligence-agencies-begin-withholding-intelligence-on-ukrainian-strikes-from-us-wsj/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T15:19:30.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "유럽 정보기관, 우크라이나 공습 관련 정보를 미국에 제공하지 않기 시작",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46606",
+      "titleOriginal": "NEW: Cyberattack on a southwestern region of Switzerland stole personal data of police officers, judges and other civil servants, a federation for public sector workers and a site monitoring such intrusions said.",
+      "url": "https://insiderpaper.com/cyberattack-steals-data-on-police-judges-in-swiss-region/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T15:15:50.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "신규: 스위스 남서부 지역에서 발생한 사이버 공격으로 경찰관, 판사 및 기타 공무원의 개인정보가 유출되었다고 공공 부문 근로자 연맹과 이러한 침입을 모니터링하는 사이트가 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79925",
+      "titleOriginal": "Russia Halts Rail Traffic on Crimean Bridge After Overnight Drone and Missile Attack",
+      "url": "https://www.kyivpost.com/post/93474",
+      "lang": "en",
+      "publishedAt": "2026-12-20T15:04:12.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아, 야간 드론 및 미사일 공격 후 크림반도 교량 철도 운행 중단",
+      "translated": true
+    },
     {
       "id": "worldnews:79924",
       "titleOriginal": "Ukraine’s Flamingo Missiles Strike Crimean Bridge, Leaving Railway Arch Deformed",
@@ -23,17 +166,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "12월 20일 공격 이후의 케르치 대교 위성 사진을 보면 케르치 쪽 아치가 심하게 변형되었으며, 아마도 부분적으로 파괴된 것으로 보입니다. 더 나은 품질의 이미지가 이를 확인해 줄 것입니다. FP-5 드론이 그쪽의 지지대를 타격했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21258",
-      "titleOriginal": "A Flamingo missile reportedly slammed into the Crimean Bridge during today's attack. Thermal imaging suggests a second hit on the railway arch.",
-      "url": "https://t.me/wartranslated/21258",
-      "lang": "en",
-      "publishedAt": "2026-12-20T14:51:22.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오늘 발생한 공격에서 플라밍고 미사일이 크림대교에 명중한 것으로 알려졌습니다. 열화상 이미지를 통해 철도 아치에 두 번째 타격이 가해진 것으로 추정됩니다",
       "translated": true
     },
     {
@@ -906,17 +1038,6 @@
       "translated": true
     },
     {
-      "id": "worldnews:79897",
-      "titleOriginal": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "lang": "en",
-      "publishedAt": "2026-12-19T09:44:16.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프 대통령, 한국 대통령에게 무역 적자가 줄지 않으면 주한미군 철수하겠다고 밝혀",
-      "translated": true
-    },
-    {
       "id": "wartranslated:21216",
       "titleOriginal": "Drones attacked three commercial ships in Romanian waters near the Sulina canal. The chemical tanker Oris Sofi, bound for Ukraine's Izmail, was hit first. Romania evacuated 13 crew members, one of them injured. The captain is missing.",
       "url": "https://t.me/wartranslated/21216",
@@ -1530,127 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "볼로디미르 젤렌스키 우크라이나 대통령은 휴전이 12월 24일, 12월 31일, 1월 6일에 시작되는 세 단계로 시행될 것이라고 밝혔습니다. 군 당국이 세부 사항을 논의할 예정이며, 젤렌스키 대통령은 휴전이 성공할 가능성이 충분하다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11004",
-      "titleOriginal": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:25:02.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "첫 번째 실사판 젤다 영화 영상이 다음 주에 공개됩니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11003",
-      "titleOriginal": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:19:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "유출된 사양을 통해 Google Pixel 11a의 프로세서와 배터리 수명이 향상된 것으로 밝혀졌습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79884",
-      "titleOriginal": "Russia’s Kerch Bridge Reportedly Struck by Ukraine’s Neptune Missiles Overnight",
-      "url": "https://www.kyivpost.com/post/93304",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:19:12.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아의 케르치 대교가 밤새 우크라이나의 네프튠 미사일에 피격당한 것으로 알려짐",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11002",
-      "titleOriginal": "Silksong’s first expansion feels like a grand pirate adventure",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:00:35.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "실크송의 첫 번째 확장팩은 대규모 해적 모험 같네요",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79883",
-      "titleOriginal": "“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War",
-      "url": "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T13:44:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우리는 아이들을 죽이고 있습니다\": 이란 전쟁에서 귀환한 공군 대원이 자살로 사망했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79882",
-      "titleOriginal": "German states approves commission to explore legal grounds for banning the far-right AfD party",
-      "url": "https://p.dw.com/p/5QlfU",
-      "lang": "en",
-      "publishedAt": "2026-12-18T13:19:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "독일 주 정부, 극우 정당 AfD 금지 법적 근거를 조사하는 위원회 승인",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15884",
-      "titleOriginal": "At least 19 people, including eight children, were killed and 12 others injured after a massive landslide swept through the Ascension district of Peru’s Huancavelica region on December 16, following heavy rainfall. The mudslide buried homes",
-      "url": "https://t.me/trtworld/15884",
-      "lang": "en",
-      "publishedAt": "2026-12-18T13:14:51.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "12월 16일, 폭우가 내린 후 페루 완카벨리카 지역의 아센시온 지구를 대규모 산사태가 휩쓸면서 어린이 8명을 포함한 최소 19명이 사망하고 12명이 부상을 입었습니다. 토사가 집들을 덮쳤습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11001",
-      "titleOriginal": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "lang": "en",
-      "publishedAt": "2026-12-18T13:00:14.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "앤트로픽, 과학자들에게 Claude의 수천 가지 생물학 '발견'을 테스트해 달라고 요청",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92568",
-      "titleOriginal": "A Physicist Has Designed a Theoretical Engine That Runs on Gravitational Waves",
-      "url": "https://www.sciencealert.com/a-physicist-has-designed-a-theoretical-engine-that-runs-on-gravitational-waves",
-      "lang": "en",
-      "publishedAt": "2026-12-18T12:41:28.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "물리학자가 중력파로 작동하는 이론적 엔진을 설계했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11000",
-      "titleOriginal": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "lang": "en",
-      "publishedAt": "2026-12-18T12:05:33.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "리비안, 테슬라의 자율주행 선두 지위를 위협할 수 있다고 생각 — 그 방법은 다음과 같습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10999",
-      "titleOriginal": "In 2026, we asked what TVs were really doing with our data",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "lang": "en",
-      "publishedAt": "2026-12-18T12:00:42.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "2026년, 우리는 TV가 실제로 우리의 데이터를 어떻게 처리하는지 물었습니다",
       "translated": true
     }
   ]
