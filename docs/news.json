@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-20T19:28:19.880Z",
+  "updatedAt": "2026-12-20T22:42:50.091Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "sciencealert:92591",
+      "titleOriginal": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines",
+      "url": "https://www.sciencealert.com/ancient-time-machines-may-once-have-littered-the-universe-physicist-proposes",
+      "lang": "en",
+      "publishedAt": "2026-12-20T22:14:22.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "놀라운 새로운 이론에 따르면 우주는 한때 스스로 타임머신을 만들었다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79930",
+      "titleOriginal": "Russia says Crimean Bridge will remain closed to rail traffic until inspection is complete",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068635/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T21:39:11.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아, 크림대교 철도 운행이 검사 완료 시까지 중단될 것이라고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22459",
+      "titleOriginal": "JUST IN - Israeli Defense Minister, Avigdor Liberman, tells Board of Peace officials that if Hamas is not disarmed within 90 days, \"Israel will act to disarm Hamas by all means at its disposal.\"",
+      "url": "https://t.me/disclosetv/22459",
+      "lang": "en",
+      "publishedAt": "2026-12-20T20:37:18.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - 아비그도르 리버먼(Avigdor Liberman) 이스라엘 국방장관이 평화위원회 관계자들에게 하마스가 90일 이내에 무장해제되지 않으면 \"이스라엘은 모든 수단을 동원해 하마스를 무장해제하기 위해 행동할 것\"이라고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15889",
+      "titleOriginal": "Six people were killed as police clashed with supporters of ousted Bangladeshi Prime Minister Sheikh Hasina in Gopalganj on December 19. Footage shows police dragging a bloodied person off a bridge. Witnesses said police fired bullets, tear",
+      "url": "https://t.me/trtworld/15889",
+      "lang": "en",
+      "publishedAt": "2026-12-20T20:25:09.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 19일 고팔간지에서 경찰이 축출된 셰이크 하시나 방글라데시 총리의 지지자들과 충돌하면서 6명이 사망했습니다. 영상에는 경찰이 피투성이가 된 사람을 다리에서 끌어내리는 모습이 담겨 있습니다. 목격자들은 경찰이 총탄과 최루탄을 발사했다고 전했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21264",
+      "titleOriginal": "A Russian sailor is showing the situation in Novorossiysk, apparently hinting to Ukrainian drone operators where to fly.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-20T20:13:17.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 선원이 노보로시스크의 상황을 보여주며 겉보기에는 우크라이나 드론 조종사들에게 어디로 비행해야 하는지 암시하는 듯합니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22458",
+      "titleOriginal": "NEW - Nvidia partners with Israel’s Sheba Medical Center to establish a new AI health research center in Sderot, with plans to open late March 2027.",
+      "url": "https://www.disclose.tv/id/rclhbwafva/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T20:09:53.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - Nvidia가 이스라엘의 Sheba Medical Center와 협력하여 스데롯에 새로운 AI 의료 연구 센터를 설립합니다. 이 센터는 2027년 3월 말에 개소할 예정입니다",
+      "translated": true
+    },
     {
       "id": "worldnews:79929",
       "titleOriginal": "Iran orders nationwide closure of government offices to save energy",
@@ -1585,72 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "우크라이나 총참모부는 방위군이 대형 수송기 안-124 루슬란과 일-76 수송기가 주둔한 브랸스크 지역의 세슈차 비행장을 공격했다고 밝혔습니다. 공격 결과는 알려지지 않았습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11006",
-      "titleOriginal": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:20:22.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "007 퍼스트 라이트, 속편 제작 예정",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46601",
-      "titleOriginal": "NEW 🚨 Magnitude 7.2 earthquake strikes off Japan’s northern island: weather agency",
-      "url": "https://insiderpaper.com/magnitude-7-2-earthquake-strikes-off-japans-northern-island-weather-agency/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:47:20.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "새로운 소식 🚨 일본 북부 섬에서 규모 7.2의 지진 발생: 기상청",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92569",
-      "titleOriginal": "Scientists make microscopic Christmas tree out of 56 atoms",
-      "url": "https://www.unexplained-mysteries.com/news/400247/scientists-make-microscopic-christmas-tree-out-of-56-atoms",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:42:54.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "과학자들이 56개의 원자로 미세한 크리스마스트리를 만들었습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11005",
-      "titleOriginal": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:40:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "스냅 스펙은 정말 최악이에요",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79885",
-      "titleOriginal": "Russia Keeps Expanding Its Armed Forces With Putin Raising Authorized Strength to Over 2.44 Million",
-      "url": "https://united24media.com/war-in-ukraine/russia-keeps-expanding-its-armed-forces-with-putin-raising-authorized-strength-to-over-244-million-25354",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:39:06.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아, 군 병력 계속 확대... 푸틴 대통령, 정규 병력 244만 명 이상으로 증강",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21193",
-      "titleOriginal": "Ukrainian President Volodymyr Zelensky says the ceasefire will take effect in three stages, starting on December 24, December 31 and January 6. The military will discuss the details, and Zelensky says there is every chance it will work.",
-      "url": "https://t.me/wartranslated/21193",
-      "lang": "en",
-      "publishedAt": "2026-12-18T14:33:54.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "볼로디미르 젤렌스키 우크라이나 대통령은 휴전이 12월 24일, 12월 31일, 1월 6일에 시작되는 세 단계로 시행될 것이라고 밝혔습니다. 군 당국이 세부 사항을 논의할 예정이며, 젤렌스키 대통령은 휴전이 성공할 가능성이 충분하다고 밝혔습니다",
       "translated": true
     }
   ]
