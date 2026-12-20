@@ -1,8 +1,107 @@
 {
-  "updatedAt": "2026-12-20T02:09:01.679Z",
+  "updatedAt": "2026-12-20T08:36:44.578Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "trtworld:15887",
+      "titleOriginal": "Follow our Daily News Brief for Sunday, December 20th",
+      "url": "https://trt.world/cvcq",
+      "lang": "en",
+      "publishedAt": "2026-12-20T08:34:04.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 20일 일요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21246",
+      "titleOriginal": "Ukrainian drones launched a massive overnight attack on the Crimean Bridge. According to Russian milbloggers, more than 100 drones and missiles were involved in the strike.",
+      "url": "https://t.me/wartranslated/21246",
+      "lang": "en",
+      "publishedAt": "2026-12-20T08:18:54.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 드론이 밤새 크림 대교에 대대적인 공격을 가했습니다. 러시아 군사 블로거들에 따르면, 이번 공격에는 100대 이상의 드론과 미사일이 동원되었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79919",
+      "titleOriginal": "The EU has begun requiring Russian citizens applying for short-stay Schengen visas to sign a declaration confirming that they have not served in the Russian armed forces or government-linked armed groups since and state that they did not ta",
+      "url": "https://united24media.com/world/eu-introduces-military-service-checks-for-russian-schengen-visa-applicants-25374",
+      "lang": "en",
+      "publishedAt": "2026-12-20T08:09:14.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "EU는 단기 체류 솅겐 비자를 신청하는 러시아 시민들에게 러시아 군대나 정부 연계 무장 단체에서 복무한 적이 없으며,",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21245",
+      "titleOriginal": "Russian media report that a representative of the Radio-Technical Troops of the Russian Aerospace Forces claims Ukraine tried to hit Moscow with S-200 surface-to-air missiles converted into ballistic ones. He called this identification pres",
+      "url": "https://t.me/wartranslated/21245",
+      "lang": "en",
+      "publishedAt": "2026-12-20T07:55:51.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아 언론은 러시아 항공우주군 방공미사일부대 대변인이 우크라이나가 지대공 미사일 S-200을 탄도 미사일로 개조하여 모스크바를 공격하려 했다고 주장했다고 보도했습니다. 그는 이 식별을..",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79918",
+      "titleOriginal": "Dozens hurt, 45 arrested after Netanyahu’s mass anti-government rally descends into riot",
+      "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T04:54:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "네타냐후 총리의 반정부 대규모 집회가 폭동으로 번지면서 수십 명이 부상을 입고 45명이 체포되었습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21244",
+      "titleOriginal": "Crimean Wind reports that an oil depot near the sea fishing port in Kerch was probably attacked.",
+      "url": "https://t.me/wartranslated/21244",
+      "lang": "en",
+      "publishedAt": "2026-12-20T04:26:00.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "크림 윈드(Crimean Wind)는 케르치 해상 어항 근처의 유류 저장소가 공격을 받은 것으로 추정된다고 보도했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21241",
+      "titleOriginal": "Ukrainian drones launched a massive overnight attack on the Crimean Bridge.",
+      "url": "https://t.me/wartranslated/21241",
+      "lang": "en",
+      "publishedAt": "2026-12-20T04:12:39.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 드론이 밤새 크림 대교에 대대적인 공격을 가했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79916",
+      "titleOriginal": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "url": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T03:49:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "네타냐후 총리, 아이젠코트 정부의 퇴진을 촉구하며 텔아비브 시위가 다시 폭력 사태로 번짐",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79915",
+      "titleOriginal": "Romanian pilots shoot down drone over Black Sea",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T02:59:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "루마니아 조종사, 흑해 상공에서 드론 격추",
+      "translated": true
+    },
     {
       "id": "sciencealert:92583",
       "titleOriginal": "Your Brain's Internal GPS System May Have Led to Abstract Thought, Philosopher Argues",
@@ -1552,105 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "소식통에 따르면, 쿠바에서 미군이 작전을 펼칠 가능성에 대비한 고위급 군사 계획이 진행 중이라고 합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10996",
-      "titleOriginal": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "lang": "en",
-      "publishedAt": "2026-12-17T23:56:01.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "뉴욕시, 아마존의 제3자 배달을 제한하는 배달 보호법 통과",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10995",
-      "titleOriginal": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "lang": "en",
-      "publishedAt": "2026-12-17T23:05:56.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Dreame, 재정적 어려움 징후 속 CES 2027 참가 취소",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10994",
-      "titleOriginal": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "lang": "en",
-      "publishedAt": "2026-12-17T23:05:53.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "넷플릭스가 2030년과 2034년 월드컵을 스트리밍합니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21177",
-      "titleOriginal": "Also today, Russia’s so-called Defense Ministry published another set of maps showing territories allegedly \"liberated\" by the Russian occupation army. According to an analysis by DeepState, the Russians fabricated the capture of roughly 4,",
-      "url": "https://t.me/wartranslated/21177",
-      "lang": "en",
-      "publishedAt": "2026-12-17T23:05:42.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "또한 오늘 러시아의 이른바 국방부는 러시아 점령군이 '해방'했다고 주장하는 지역을 보여주는 또 다른 지도 세트를 공개했습니다. 딥스테이트(DeepState)의 분석에 따르면, 러시아군은 약 4,",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21176",
-      "titleOriginal": "Another out-of-touch Russian woman who simply cannot understand why her \"gas station country\" has no gas.",
-      "url": "https://t.me/wartranslated/21176",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:59:26.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "왜 '주유소 국가'인 러시아에 가스가 없는지 도저히 이해할 수 없는, 또 한 명의 현실 감각이 없는 러시아 여성",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10993",
-      "titleOriginal": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:00:32.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Googlebook에 Linux 앱을 실행할 수 있는 새로운 앱 랩이 도입됩니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10992",
-      "titleOriginal": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:00:31.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "의회가 젠슨 황보다 더 화가 난 사람을 찾았습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21175",
-      "titleOriginal": "The \"Lipetsk-2\" military airfield, which hosts Su-34, Su-35, Su-30, and MiG-31 aircraft, was reportedly attacked this evening. The airfield is used for pilot training and launching strikes against Ukraine. The base was previously targeted b",
-      "url": "http://patreon.com/c/WarTranslated",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:42:16.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "Su-34, Su-35, Su-30 및 MiG-31 항공기가 주둔하고 있는 '리페츠크-2' 군용 비행장이 오늘 저녁 공격을 받은 것으로 알려졌습니다. 이 비행장은 조종사 훈련과 우크라이나에 대한 공습을 위해 사용됩니다. 이 기지는 이전에 공격 대상이었습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46598",
-      "titleOriginal": "BREAKING: Cuba leaders have asked US for help to leave country, US official says",
-      "url": "https://t.me/insiderpaper/46598",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:38:20.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 미국 정부 관계자에 따르면, 쿠바 지도자들이 미국에 망명을 요청했다고 합니다",
       "translated": true
     }
   ]
