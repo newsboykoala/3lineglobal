@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-19T23:23:00.084Z",
+  "updatedAt": "2026-12-20T02:09:01.679Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "sciencealert:92583",
+      "titleOriginal": "Your Brain's Internal GPS System May Have Led to Abstract Thought, Philosopher Argues",
+      "url": "https://www.sciencealert.com/your-brains-internal-gps-system-may-have-led-to-abstract-thought-philosopher-argues",
+      "lang": "en",
+      "publishedAt": "2026-12-20T02:06:09.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "철학자가 주장하는 바로는, 우리 뇌의 내부 GPS 시스템이 추상적 사고로 이어졌을 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79914",
+      "titleOriginal": "Thousands rally against Eisenkot in Tel Aviv Netanyahu vows to bring down government",
+      "url": "https://www.ynetnews.com/article/bk003srnzme",
+      "lang": "en",
+      "publishedAt": "2026-12-19T23:24:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "수천 명이 텔아비브에서 아이젠코트에 반대하는 시위를 벌이고, 네타냐후 총리는 정부를 무너뜨리겠다고 공언했습니다",
+      "translated": true
+    },
     {
       "id": "worldnews:79913",
       "titleOriginal": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
@@ -1629,28 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "속보: 미국 정부 관계자에 따르면, 쿠바 지도자들이 미국에 망명을 요청했다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79873",
-      "titleOriginal": "Singapore's PM says Canada is the best partner in an unstable world",
-      "url": "https://nationalnewswatch.com/2026/12/17/singapores-pm-says-canada-is-the-best-partner-in-an-unstable-world",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:29:20.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "싱가포르 총리, \"캐나다는 불안정한 세계에서 최고의 파트너\"라고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:10991",
-      "titleOriginal": "I’ve tested many Switch 2 controllers, and these are the best",
-      "url": "https://telegra.ph/Ive-tested-many-Switch-2-controllers-and-these-are-the-best-12-17-2",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:04:42.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "많은 Switch 2 컨트롤러를 테스트해 봤는데, 이 제품이 최고입니다",
       "translated": true
     }
   ]
