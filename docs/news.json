@@ -1,8 +1,41 @@
 {
-  "updatedAt": "2026-12-20T22:42:50.091Z",
+  "updatedAt": "2026-12-21T01:52:34.043Z",
   "count": 150,
-  "translatedCount": 150,
+  "translatedCount": 147,
   "items": [
+    {
+      "id": "sciencealert:92592",
+      "titleOriginal": "World's Oldest Evidence of Elephant Butchery Found – And It Dates Back 2.6 Million Years",
+      "url": "https://www.sciencealert.com/worlds-oldest-evidence-of-elephant-butchery-found-and-it-dates-back-2-6-million-years",
+      "lang": "en",
+      "publishedAt": "2026-12-21T01:09:29.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "World's Oldest Evidence of Elephant Butchery Found – And It Dates Back 2.6 Million Years",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79932",
+      "titleOriginal": "Fearing leaks, Europeans are withholding Ukraine's plans for strikes on Russia from US",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068619/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T23:39:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Fearing leaks, Europeans are withholding Ukraine's plans for strikes on Russia from US",
+      "translated": false
+    },
+    {
+      "id": "worldnews:79931",
+      "titleOriginal": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+      "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+      "lang": "en",
+      "publishedAt": "2026-12-20T23:19:13.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+      "translated": false
+    },
     {
       "id": "sciencealert:92591",
       "titleOriginal": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines",
@@ -1618,39 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "페스코프 대변인은 위트코프와 쿠슈너가 우크라이나에 전달한 미국의 새로운 평화 제안에 대해 러시아는 전혀 모른다고 말했다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21196",
-      "titleOriginal": "Zelensky says a lasting ceasefire would be a victory for Ukraine. A meeting with Putin, mediated by the US and Europe, could put an end to the hot phase of the war, he adds.",
-      "url": "https://t.me/wartranslated/21196",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:32:56.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "젤렌스키 대통령은 지속적인 휴전이 우크라이나의 승리가 될 것이라고 말합니다. 그는 미국과 유럽의 중재로 이루어지는 푸틴 대통령과의 회담이 전쟁의 격렬한 국면을 종식시킬 수 있다고 덧붙였습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11007",
-      "titleOriginal": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://telegra.ph/Amazons-latest-streaming-sticks-are-over-50-percent-off-rig-12-18",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:25:14.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "현재 아마존의 최신 스트리밍 스틱이 50% 이상 할인 중입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21194",
-      "titleOriginal": "Ukraine's General Staff says Defense Forces hit Seshcha airfield in Bryansk region, where heavy An-124 Ruslan transport planes and Il-76 transports are based. The result is unknown.",
-      "url": "https://t.me/wartranslated/21194",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:24:25.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 총참모부는 방위군이 대형 수송기 안-124 루슬란과 일-76 수송기가 주둔한 브랸스크 지역의 세슈차 비행장을 공격했다고 밝혔습니다. 공격 결과는 알려지지 않았습니다",
       "translated": true
     }
   ]
