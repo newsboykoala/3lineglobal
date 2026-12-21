@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-21T01:52:34.043Z",
+  "updatedAt": "2026-12-21T08:28:05.866Z",
   "count": 150,
-  "translatedCount": 147,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "liveuamap:12853",
+      "titleOriginal": "Ukraine's Third Army Corps has liberated another 100 square kilometers and eliminated more than 5,000 Russian troops as part of Operation Vivaldi. Ivanivka, Novoliubivka, and Bilohorivka in the Donetsk and Luhansk regions have been liberate",
+      "url": "https://liveuamap.com/en/2026/21-december-07-ukraines-third-army-corps-has-liberated-another",
+      "lang": "en",
+      "publishedAt": "2026-12-21T08:17:34.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "우크라이나 제3군단이 비발디 작전의 일환으로 100제곱킬로미터를 추가로 해방하고 러시아군 5,000명 이상을 섬멸했습니다. 도네츠크주와 루한스크주의 이바니프카, 노볼리우비프카, 빌로호리프카가 해방되었습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92594",
+      "titleOriginal": "Most People Develop Diverticulosis in Their Gut by 80… So What Is It?",
+      "url": "https://www.sciencealert.com/most-people-develop-diverticulosis-in-their-gut-by-80-so-what-is-it-2",
+      "lang": "en",
+      "publishedAt": "2026-12-21T07:39:20.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "대부분의 사람들은 80세가 되면 장에 결장 게실증이 생깁니다... 그렇다면 결장 게실증이란 무엇일까요?",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79935",
+      "titleOriginal": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "lang": "en",
+      "publishedAt": "2026-12-21T07:34:05.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "이스라엘 아이젠코트 총리, 우익 시위에서 발생한 폭력 사태 규탄... 경찰 43명 부상",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92593",
+      "titleOriginal": "Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why.",
+      "url": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why",
+      "lang": "en",
+      "publishedAt": "2026-12-21T06:30:35.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "1999년, 태양과 지구 사이에 이상한 일이 일어났습니다. 이제 그 이유를 알게 될지도 모릅니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15890",
+      "titleOriginal": "Follow our Daily News Brief for Monday, December 21st",
+      "url": "https://trt.world/cvc8",
+      "lang": "en",
+      "publishedAt": "2026-12-21T05:57:53.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 21일 월요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11021",
+      "titleOriginal": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "lang": "en",
+      "publishedAt": "2026-12-21T02:05:31.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "OpenAI, 실험적 AI 모델이 예기치 않게 '딸'을 훈련시키고 시를 썼다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79933",
+      "titleOriginal": "Trump Just Got Handed a Warning From Joe Biden: He Feared Putin Would Go Nuclear if Russia Faced a Humiliating Defeat",
+      "url": "https://nationalsecurityjournal.org/trump-just-got-handed-a-warning-from-joe-biden-he-feared-putin-would-go-nuclear-if-russia-faced-a-humiliating-defeat/?utm_source=chatgpt.com",
+      "lang": "en",
+      "publishedAt": "2026-12-21T01:59:32.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프, 조 바이든으로부터 경고를 받음: 그는 러시아가 굴욕적인 패배에 직면할 경우 푸틴이 핵무기를 사용할 것이라고 우려했다",
+      "translated": true
+    },
     {
       "id": "sciencealert:92592",
       "titleOriginal": "World's Oldest Evidence of Elephant Butchery Found – And It Dates Back 2.6 Million Years",
@@ -11,8 +88,8 @@
       "publishedAt": "2026-12-21T01:09:29.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "World's Oldest Evidence of Elephant Butchery Found – And It Dates Back 2.6 Million Years",
-      "translated": false
+      "title": "세계에서 가장 오래된 코끼리 도축 증거 발견 – 그 연대는 260만 년 전으로 거슬러 올라갑니다",
+      "translated": true
     },
     {
       "id": "worldnews:79932",
@@ -22,8 +99,8 @@
       "publishedAt": "2026-12-20T23:39:22.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Fearing leaks, Europeans are withholding Ukraine's plans for strikes on Russia from US",
-      "translated": false
+      "title": "정보 유출을 우려하는 유럽, 우크라이나의 러시아 공격 계획을 미국에 알리지 않아",
+      "translated": true
     },
     {
       "id": "worldnews:79931",
@@ -33,8 +110,8 @@
       "publishedAt": "2026-12-20T23:19:13.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-      "translated": false
+      "title": "젤렌스키 대통령, 캐나다가 우크라이나의 2027년 예산 지원을 위해 31억 5천만 달러를 지원할 것이라고 밝힘",
+      "translated": true
     },
     {
       "id": "sciencealert:92591",
@@ -1574,83 +1651,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "헤즈볼라 지지자들이 베이루트의 베샤라 엘 쿠리(Bechara El Khoury) 도로와 링 브리지(Ring Bridge) 도로를 타이어를 태워 가로막았습니다. https://lebanon.liveuamap.com/en/2026/18-december-17-hezbollah-supporte",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79886",
-      "titleOriginal": "'Weird story' — Ukraine denies Rubio has stopped taking Zelensky's calls",
-      "url": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T17:09:11.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "이상한 이야기' — 우크라이나는 루비오 상원의원이 젤렌스키 대통령의 전화를 받지 않았다는 사실을 부인함",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22449",
-      "titleOriginal": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help \"investigate online crimes.\" AfD parliamentary opposition group voted against it.",
-      "url": "https://www.disclose.tv/id/ahc0fkfrkz/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:24:10.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "신규 - 독일 연방의회(Bundestag)가 '온라인 범죄 수사'에 도움을 주기 위해 인터넷 서비스 제공업체가 고객의 IP 주소를 3개월 동안 보관하도록 의무화하는 법안을 통과시켰습니다. 독일 대안당(AfD) 의회 야당 의원들은 이에 반대했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21200",
-      "titleOriginal": "Oko Gora analysts say Russia built and handed over 9 Su-34, 8 Su-35S and 4 Su-57 fighters to its Aerospace Forces in 2026. Deliveries dropped by about half, which they tie to export contracts for Algeria and Iran and to plant capacity shift",
-      "url": "https://t.me/wartranslated/21200",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:18:33.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오코 고라(Oko Gora) 분석가들은 러시아가 2026년에 Su-34 9대, Su-35S 8대, Su-57 전투기 4대를 제작하여 항공우주군에 인도했다고 밝혔습니다. 인도 물량은 약 절반으로 감소했는데, 이는 알제리와 이란과의 수출 계약 및 공장 가동률 변화와 관련이 있는 것으로 분석",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22448",
-      "titleOriginal": "JUST IN - Man sentenced to 130 years in prison for murdering two teenage girls has his conviction overturned by an Indiana appeals court after his lawyers claimed he was suffering from \"psychosis\" when police obtained his confessions.",
-      "url": "https://www.disclose.tv/id/kdfo1i9n22/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:07:31.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "속보 - 두 명의 10대 소녀를 살해한 혐의로 징역 130년에 선고받은 남성의 유죄 판결이 인디애나 항소법원에 의해 뒤집혔습니다. 그의 변호사들은 경찰이 자백을 받아낼 당시 이 남성이 \"정신병\"을 앓고 있었다고 주장했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21198",
-      "titleOriginal": "Zelensky denies ordering calls with Rubio and being ignored. Rubio's counterpart is Sybiha, and they talk and meet, most recently at the Paris summit. Rubio himself wanted to talk and ordered one bilateral call. Zelensky says he never order",
-      "url": "https://t.me/wartranslated/21198",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:55:22.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "젤렌스키 대통령은 루비오 상원 의원과의 통화를 지시한 적이 없으며 무시당한 적도 없다고 부인했다. 루비오 의원의 상대는 시비하 장관이며, 두 사람은 대화를 나누고 만나고 있다. 가장 최근에는 파리 정상회담에서 만났다. 루비오 의원 본인이 대화를 원했고, 양자 통화를 요청했다. 젤렌스키 ",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22447",
-      "titleOriginal": "NEW - Germany's upper house of parliament has voted to set up \"a commission\" to assess a possible ban on the AfD, the country's largest opposition party, in order to \"protect democracy.\"",
-      "url": "https://www.disclose.tv/id/bizjq01rr0/",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:38:45.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "신규 - 독일 상원이 \"민주주의를 보호\"하기 위해 독일 최대 야당인 독일대안당(AfD)에 대한 금지 가능성을 평가하는 \"위원회\"를 구성하기로 의결했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21197",
-      "titleOriginal": "Peskov says Russia knows nothing about the new US peace proposals that Witkoff and Kushner handed to Ukraine.",
-      "url": "https://t.me/wartranslated/21197",
-      "lang": "en",
-      "publishedAt": "2026-12-18T15:35:09.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "페스코프 대변인은 위트코프와 쿠슈너가 우크라이나에 전달한 미국의 새로운 평화 제안에 대해 러시아는 전혀 모른다고 말했다",
       "translated": true
     }
   ]
