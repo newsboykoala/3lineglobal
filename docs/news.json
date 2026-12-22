@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-22T00:58:15.996Z",
+  "updatedAt": "2026-12-22T07:24:19.385Z",
   "count": 150,
-  "translatedCount": 124,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "sciencealert:92602",
+      "titleOriginal": "Something Doesn't Add Up About The Famous Geysers of Saturn's Moon Enceladus",
+      "url": "https://www.sciencealert.com/something-doesnt-add-up-about-the-famous-geysers-of-saturns-moon-enceladus",
+      "lang": "en",
+      "publishedAt": "2026-12-22T05:55:37.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "토성의 위성 엔켈라두스의 유명한 간헐천에 대해 뭔가 맞지 않는 점이 있습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46628",
+      "titleOriginal": "ALERT: CYBERATTACKS OR DATA BREACHES REPORTED TODAY",
+      "url": "https://t.me/insiderpaper/46628",
+      "lang": "en",
+      "publishedAt": "2026-12-22T04:49:34.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "경고: 오늘 신고된 사이버 공격 또는 데이터 유출",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79957",
+      "titleOriginal": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+      "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+      "lang": "en",
+      "publishedAt": "2026-12-22T02:59:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국이 유럽에 전하는 메시지: 푸틴과 안보 협정을 체결하지 않으면 우크라이나를 보호하지 않겠다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79956",
+      "titleOriginal": "China demands U.S. immediately end threats, sanctions against Cuba",
+      "url": "https://www.yahoo.com/news/world/articles/china-demands-u-immediately-end-181529939.html",
+      "lang": "en",
+      "publishedAt": "2026-12-22T00:59:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "중국, 미국에 쿠바에 대한 위협과 제재 즉각 중단 요구",
+      "translated": true
+    },
     {
       "id": "worldnews:79955",
       "titleOriginal": "Ukrainian arms maker Fire Point built pieces of Russia's Kerch bridge from Moscow's own blueprints—then tested a steel-cutting drone on them",
@@ -11,8 +55,8 @@
       "publishedAt": "2026-12-22T00:44:24.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Ukrainian arms maker Fire Point built pieces of Russia's Kerch bridge from Moscow's own blueprints—then tested a steel-cutting drone on them",
-      "translated": false
+      "title": "우크라이나의 무기 제조업체인 파이어포인트(Fire Point)는 모스크바의 설계도를 바탕으로 러시아의 케르치 다리 일부를 제작한 다음, 이 다리에서 강철 절단 드론을 테스트했습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11034",
@@ -22,8 +66,8 @@
       "publishedAt": "2026-12-21T23:05:45.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "translated": false
+      "title": "엔비디아 스캔들로 인해 의회가 칩 수출 단속에 나서다",
+      "translated": true
     },
     {
       "id": "worldnews:79954",
@@ -33,8 +77,8 @@
       "publishedAt": "2026-12-21T22:49:21.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Poland Prepares to Mine the Kaliningrad Border in Hours as NATO Braces for Russia",
-      "translated": false
+      "title": "NATO가 러시아에 대비하는 가운데 폴란드가 몇 시간 내로 칼리닌그라드 국경에 지뢰를 매설할 준비를 하다",
+      "translated": true
     },
     {
       "id": "theverge_news:11033",
@@ -44,8 +88,8 @@
       "publishedAt": "2026-12-21T22:40:10.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Congress approves warrantless surveillance but swears change is coming",
-      "translated": false
+      "title": "미 의회, 영장 없는 감시를 승인했지만 변화가 있을 것이라고 약속",
+      "translated": true
     },
     {
       "id": "insiderpaper:46627",
@@ -55,8 +99,8 @@
       "publishedAt": "2026-12-21T21:56:48.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Rep. Lauren Boebert: \"I am announcing my resignation immediately from the US Congress.\"",
-      "translated": false
+      "title": "속보 - 로렌 보버트 하원의원: \"저는 즉시 미국 의회에서 사퇴하겠다고 발표합니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12857",
@@ -66,8 +110,8 @@
       "publishedAt": "2026-12-21T21:52:27.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Kuwaiti air defenses are currently countering hostile missile and drone attacks, - Kuwaiti Ministry of Defense https://iran.liveuamap.com/en/2026/21-december-21-kuwaiti-air-defenses-are-currently-countering",
-      "translated": false
+      "title": "쿠웨이트 방공 부대가 현재 적의 미사일 및 드론 공격을 저지하고 있습니다. - 쿠웨이트 국방부 https://iran.liveuamap.com/en/2026/21-december-21-kuwaiti-air-defenses-are-currently-countering",
+      "translated": true
     },
     {
       "id": "wartranslated:21277",
@@ -77,8 +121,8 @@
       "publishedAt": "2026-12-21T21:51:37.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Lavrov kept his word and finally handed over that incredible \"evidence of Nazism in Ukraine\".",
-      "translated": false
+      "title": "라브로프 장관은 약속을 지키고 마침내 그 놀라운 '우크라이나의 나치즘 증거'를 전달했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21276",
@@ -88,8 +132,8 @@
       "publishedAt": "2026-12-21T21:46:14.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "This is the situation at the railway stations on the Krasnodar Krai side, near the damaged Crimean Bridge. Hundreds of Russians are unable to enter Crimea.",
-      "translated": false
+      "title": "이곳은 파손된 크림 대교 근처, 크라스노다르 크라이 쪽의 기차역 상황입니다. 수백 명의 러시아인들이 크림반도에 입국하지 못하고 있습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11032",
@@ -99,8 +143,8 @@
       "publishedAt": "2026-12-21T21:45:41.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "translated": false
+      "title": "Linux 7.4가 AMD 그래픽 카드에 대한 HDMI 2.1 지원과 함께 출시되었습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79953",
@@ -110,8 +154,8 @@
       "publishedAt": "2026-12-21T21:34:24.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Fiji is facing a water crisis during El Niño, yet Fiji bottled water is still exporting millions of liters to the U.S.",
-      "translated": false
+      "title": "피지는 엘니뇨 현상으로 인해 물 부족 사태에 직면해 있지만, 여전히 피지 생수를 수백만 리터씩 미국으로 수출하고 있습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21275",
@@ -121,8 +165,8 @@
       "publishedAt": "2026-12-21T21:33:57.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Bloomberg writes that Russia is pushing to join the probe into the factory blasts in Serbia.",
-      "translated": false
+      "title": "블룸버그는 러시아가 세르비아 공장 폭발 사건에 대한 조사에 참여하기 위해 노력하고 있다고 전했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46626",
@@ -132,8 +176,8 @@
       "publishedAt": "2026-12-21T21:32:10.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Elon Musk's SpaceX catches its massive Starship booster midair with giant mechanical chopsticks.",
-      "translated": false
+      "title": "속보: 일론 머스크의 스페이스X가 거대한 기계식 집게로 거대한 스타십 부스터를 공중에서 포착했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22462",
@@ -143,8 +187,8 @@
       "publishedAt": "2026-12-21T21:25:46.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - SpaceX successfully catches Starship Super Heavy booster.",
-      "translated": false
+      "title": "지금 - SpaceX가 Starship Super Heavy 부스터를 성공적으로 포착했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46625",
@@ -154,8 +198,8 @@
       "publishedAt": "2026-12-21T21:23:15.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "10 billionaires got $572 billion richer in 2026, adding a combined:",
-      "translated": false
+      "title": "10명의 억만장자가 2026년에 5,720억 달러의 자산을 늘렸으며, 총합은 다음과 같습니다",
+      "translated": true
     },
     {
       "id": "worldnews:79952",
@@ -165,8 +209,8 @@
       "publishedAt": "2026-12-21T21:14:19.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Zelensky approves new long-range strikes against Russia",
-      "translated": false
+      "title": "젤렌스키 대통령, 러시아에 대한 새로운 장거리 공격 승인",
+      "translated": true
     },
     {
       "id": "worldnews:79951",
@@ -176,8 +220,8 @@
       "publishedAt": "2026-12-21T21:09:26.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "Polish foreign minister: Biden's calls halted Ukrainian counteroffensive in Kherson Oblast in 2022",
-      "translated": false
+      "title": "폴란드 외무장관: 바이든 대통령의 전화가 2022년 헤르손주에서의 우크라이나 반격을 중단시켰다",
+      "translated": true
     },
     {
       "id": "wartranslated:21274",
@@ -187,8 +231,8 @@
       "publishedAt": "2026-12-21T20:54:05.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "A Russian woman sent five of her sons to war: three of them are already dead.",
-      "translated": false
+      "title": "한 러시아 여성은 다섯 아들을 전쟁터로 보냈는데, 그중 세 명이 이미 전사했습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11031",
@@ -198,8 +242,8 @@
       "publishedAt": "2026-12-21T20:50:52.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "translated": false
+      "title": "NASA의 화성 오디세이 궤도선이 촬영한 마지막 이미지에는 큐리오시티가 탐사한 분화구가 포함되어 있습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46624",
@@ -209,8 +253,8 @@
       "publishedAt": "2026-12-21T20:27:12.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Elon Musk and SpaceX have begun donating potentially more than $20 billion in company shares to Trump accounts for children, marking one of the largest charitable donations in history, NYT reports.",
-      "translated": false
+      "title": "속보: 뉴욕타임스(NYT)의 보도에 따르면, 일론 머스크와 스페이스X가 트럼프의 자녀들을 위한 계좌에 회사 주식으로 잠재적으로 200억 달러 이상을 기부하기 시작했으며, 이는 역사상 가장 큰 규모의 자선 기부 중 하나입니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46622",
@@ -220,8 +264,8 @@
       "publishedAt": "2026-12-21T20:17:51.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "NEW: Sam Altman is reportedly turning his $30 million California ranch into a doomsday-ready compound with major alternative energy and emergency preparedness upgrades, the California Post reports.",
-      "translated": false
+      "title": "새로운 소식: 캘리포니아 포스트(California Post)의 보도에 따르면, 샘 알트먼(Sam Altman)은 3천만 달러 상당의 캘리포니아 목장을 주요 대체 에너지 및 비상 대비 시설을 갖춘 종말 대비 단지로 전환하고 있다고 합니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21273",
@@ -231,8 +275,8 @@
       "publishedAt": "2026-12-21T20:08:54.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Zelenskyy announced that he has approved new long-range operations by the Defense Forces of Ukraine following briefings from the military and intelligence services.",
-      "translated": false
+      "title": "젤렌스키 대통령은 군과 정보기관의 브리핑에 따라 우크라이나 국방군의 새로운 장거리 작전을 승인했다고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46621",
@@ -242,8 +286,8 @@
       "publishedAt": "2026-12-21T20:00:12.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - President Trump: \"Trump Accounts are like a rocket ship 🚀 .. it is one of the largest investment in our nation's history for children\"",
-      "translated": false
+      "title": "방금 입수 - 트럼프 대통령: \"트럼프 계좌는 로켓선과 같습니다 🚀 .. 이는 우리 국가 역사상 어린이들을 위한 가장 큰 투자 중 하나입니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22461",
@@ -253,8 +297,8 @@
       "publishedAt": "2026-12-21T19:49:52.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Left-wing protesters sing anti-ICE Christmas carols at San Francisco International Airport, demanding ICE detainees be released: \"We want them home for Christmas.\"",
-      "translated": false
+      "title": "지금 - 좌파 시위대가 샌프란시스코 국제공항에서 ICE 반대 성탄절 캐럴을 부르며 ICE 구금자 석방을 요구하고 있습니다. \"우리는 그들이 성탄절에 집으로 돌아가기를 바랍니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92601",
@@ -264,8 +308,8 @@
       "publishedAt": "2026-12-21T19:22:55.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Your Dog May Have More in Common With You Than You Realize, DNA Study Reveals",
-      "translated": false
+      "title": "DNA 연구 결과, 반려견이 생각보다 더 많은 공통점을 가지고 있을 수 있음이 밝혀졌습니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12856",
@@ -275,8 +319,8 @@
       "publishedAt": "2026-12-21T19:12:46.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Four people were killed in a car explosion on the Basra-Baghdad highway in Iraq. Iraqi media report that a senior Iraqi official and a leader of an Iranian-backed militia are among the dead. Al-Arabiya reports two Iranian nationals were kil",
-      "translated": false
+      "title": "이라크 바스라-바그다드 고속도로에서 차량 폭발로 4명이 사망했습니다. 이라크 언론은 사망자 중 이라크 고위 관리와 이란이 지원하는 민병대 지도자가 포함되어 있다고 보도했습니다. 알-아라비야는 이란 국적자 2명이 사망했다고 보도했습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11030",
@@ -286,8 +330,8 @@
       "publishedAt": "2026-12-21T19:01:02.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "translated": false
+      "title": "Anthropic, AI 연구에 대한 논란의 여지가 있는 제한을 적용한 새로운 모델 출시",
+      "translated": true
     },
     {
       "id": "theverge_news:11029",
@@ -1607,50 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "루마니아 대통령, 흑해에서 발생한 드론 공격으로 3척의 선박이 피해를 입은 사건에 대해 러시아를 비난",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79912",
-      "titleOriginal": "Russia has relaunched forced mobilization without public announcement and has since increased the number of soldiers sent into battle almost twofold with monthly losses potentially reaching 100,000 in 2027, says commander of Ukraine's Unman",
-      "url": "https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says/",
-      "lang": "en",
-      "publishedAt": "2026-12-19T22:09:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아가 공개 발표 없이 강제 동원을 재개했으며, 이후 전투에 투입되는 병사 수를 거의 두 배로 늘려 2027년에는 월간 손실이 10만 명에 이를 수 있다고 우크라이나 무인기 부대 사령관이 밝혔다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79911",
-      "titleOriginal": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
-      "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
-      "lang": "en",
-      "publishedAt": "2026-12-19T21:59:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "2026년 강한 엘니뇨 현상 속에서 대기 중 이산화탄소 농도가 지난 10년간 평균 증가율의 거의 두 배로 증가하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92582",
-      "titleOriginal": "Letting Children Taste a Sip of Alcohol Can Backfire Years Later, Study Warns",
-      "url": "https://www.sciencealert.com/letting-children-taste-a-sip-of-alcohol-can-backfire-years-later-study-warns",
-      "lang": "en",
-      "publishedAt": "2026-12-19T21:35:17.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "어린이에게 술 한 모금을 맛보게 하는 것이 몇 년 후 역효과를 낳을 수 있다고 연구 결과가 경고합니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79910",
-      "titleOriginal": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-      "lang": "en",
-      "publishedAt": "2026-12-19T21:29:13.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프 행정부, 의회를 우회하여 이스라엘에 약 70억 달러 규모의 무기 지원 추진",
       "translated": true
     }
   ]
