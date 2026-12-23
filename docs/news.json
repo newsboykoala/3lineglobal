@@ -1,8 +1,129 @@
 {
-  "updatedAt": "2026-12-23T01:13:51.162Z",
+  "updatedAt": "2026-12-23T07:40:07.181Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79981",
+      "titleOriginal": "Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports",
+      "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+      "lang": "en",
+      "publishedAt": "2026-12-23T06:44:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "뉴욕타임스, 러시아가 치명적인 폭발 사고가 발생하기 전 세르비아 방위 산업체에 드론을 투입한 것으로 추정된다고 보도",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79980",
+      "titleOriginal": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "lang": "en",
+      "publishedAt": "2026-12-23T06:34:21.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "아리스토텔레스가 알렉산드로스 대왕을 가르쳤던 '세계 최초의 대학'에서 발견된 거대한 모자이크",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15900",
+      "titleOriginal": "Follow our Daily News Brief for Wednesday, December 23rd",
+      "url": "https://trt.world/cvsy",
+      "lang": "en",
+      "publishedAt": "2026-12-23T05:58:03.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 23일 수요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46655",
+      "titleOriginal": "NEW: Hollywood giant Clint Eastwood dead at 96",
+      "url": "https://x.com/theinsiderpaper/status/2135607063091032353",
+      "lang": "en",
+      "publishedAt": "2026-12-23T05:24:00.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "새 소식: 할리우드 거장 클린트 이스트우드, 96세로 별세",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12864",
+      "titleOriginal": "Israeli Prime Minister Eisenkot told reporters after his meeting with President Trump that they agreed not to allow Iran to develop chemical weapons. Eisenkot warned that any country that uses non-conventional weapons against Israel ״will p",
+      "url": "https://iran.liveuamap.com/en/2026/23-december-04-israeli-prime-minister-eisenkot-told-reporters",
+      "lang": "he",
+      "publishedAt": "2026-12-23T05:20:57.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이스라엘의 아이젠코트 총리는 트럼프 대통령과의 회담 후 기자들에게 이란이 화학무기를 개발하지 못하도록 하는 데 합의했다고 밝혔습니다. 아이젠코트 총리는 이스라엘에 대해 비전통적 무기를 사용하는 모든 국가는 \"...\"이라고 경고했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79979",
+      "titleOriginal": "Legendary actor Clint Eastwood passed away at 96 - RIP",
+      "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-deaths/clint-eastwood-dead-at-96-tributes-pour-in-for-hollywood-legend/news-story/387031f70fa7f87f3d6d46023a2149d2",
+      "lang": "en",
+      "publishedAt": "2026-12-23T04:24:21.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "전설적인 배우 클린트 이스트우드가 96세의 나이로 별세했습니다 - 삼가 고인의 명복을 빕니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15899",
+      "titleOriginal": "Mohammed Abdel Razeq was just 16 years old when Israeli forces shot him dead during a raid on the city of Tubas in the northern occupied West Bank, Palestinian media reported.",
+      "url": "https://t.me/trtworld/15899",
+      "lang": "en",
+      "publishedAt": "2026-12-23T04:10:44.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "팔레스타인 언론에 따르면, 모하메드 압델 라제크는 요르단강 서안 북부의 투바스시에 대한 급습 중 이스라엘군이 그를 총격해 사망했을 때 겨우 16세였습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12863",
+      "titleOriginal": "On December 22, under the direction of SOUTHCOM, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean. Confirmed intelligence reveale",
+      "url": "https://caribbean.liveuamap.com/en/2026/23-december-02-on-december-22-under-the-direction-of-southcom",
+      "lang": "en",
+      "publishedAt": "2026-12-23T03:26:37.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "12월 22일, 미 남부사령부(SOUTHCOM)의 지휘 하에 서반구 합동 특수부대(Joint Task Force Western Hemisphere)가 카리브해의 기존 마약 밀매 경로를 따라 운항하던 고속정을 상대로 치명적인 물리적 타격을 가했습니다. 확인된 정보에 따르면,",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79977",
+      "titleOriginal": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit?CMP=share_btn_url",
+      "lang": "en",
+      "publishedAt": "2026-12-23T02:59:34.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아의 공격으로 자포리자에서 최소 6명 사망, 키이우도 공격받음",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79976",
+      "titleOriginal": "Italy revolt against Usa “Farm Bill” which considers made in Italy excellences as “common” names",
+      "url": "https://winenews.it/en/italy-revolt-against-usa-farm-bill-which-considers-made-in-italy-excellences-as-common-names_611051/",
+      "lang": "en",
+      "publishedAt": "2026-12-23T02:19:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "이탈리아, 이탈리아산 우수 제품을 '일반' 명칭으로 간주하는 미국의 '농업법'에 반발",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22465",
+      "titleOriginal": "JUST IN - Clint Eastwood dies at 96.",
+      "url": "https://www.disclose.tv/id/zsc7ti5ud8/",
+      "lang": "en",
+      "publishedAt": "2026-12-23T01:49:21.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 클린트 이스트우드, 향년 96세로 별세",
+      "translated": true
+    },
     {
       "id": "worldnews:79975",
       "titleOriginal": "U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article)",
@@ -1530,127 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "해킹으로 이케아 고객 데이터 유출",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79945",
-      "titleOriginal": "Greenland made plan for possible kidnapping of PM during US tensions",
-      "url": "https://www.bssnews.net/international/459009",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:34:22.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "그린란드, 미국과의 긴장 고조 속 총리 납치 가능성에 대비한 계획 수립",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46615",
-      "titleOriginal": "lrm;ALERT: Google researcher quits, warns of looming ‘AI Chernobyl’",
-      "url": "https://insiderpaper.com/google-researcher-quits-warns-of-looming-ai-chernobyl/",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:24:57.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;경고: 구글 연구원이 퇴사하며 'AI 체르노빌'이 임박했다고 경고",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92599",
-      "titleOriginal": "China Reports First Birth of a Baby Conceived Using Immature Sperm Cells",
-      "url": "https://www.sciencealert.com/china-reports-first-birth-of-a-baby-conceived-using-immature-sperm-cells",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:07:21.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "중국, 미성숙 정자 세포를 사용해 임신한 아기의 첫 출생 사례 보고",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92598",
-      "titleOriginal": "Single Injection Reverses Osteoarthritis in Animals in as Little as 4 Weeks",
-      "url": "https://www.sciencealert.com/single-injection-reverses-osteoarthritis-in-animals-in-as-little-as-4-weeks",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:07:16.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "단 한 번의 주사로 동물의 골관절염을 불과 4주 만에 역전시킵니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11024",
-      "titleOriginal": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:00:40.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Instinct는 아마존 상품 페이지에 액세스할 수 있는 최초의 AI 에이전트입니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46614",
-      "titleOriginal": "BREAKING: OpenAI and Anthropic are reportedly offering select partners access to their most advanced unreleased AI models, with some potential deals worth $100 million or more - Axios",
-      "url": "https://t.me/insiderpaper/46614",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:59:56.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: OpenAI와 Anthropic이 일부 파트너에게 가장 진보된 미출시 AI 모델에 대한 액세스를 제공하고 있으며, 일부 잠재적 거래의 가치는 1억 달러 이상인 것으로 알려짐 - Axios",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79944",
-      "titleOriginal": "Poland Foils Alleged Russian Plot to Burn Warehouse Storing Tires for Ukraine’s Military",
-      "url": "https://united24media.com/war-in-ukraine/poland-foils-alleged-russian-plot-to-burn-warehouse-storing-tires-for-ukraines-military-25416",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:49:24.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "폴란드, 우크라이나 군용 타이어를 보관하는 창고에 불을 지르려는 러시아의 음모를 저지하다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92597",
-      "titleOriginal": "New study questions what the Star of Bethlehem actually was",
-      "url": "https://www.unexplained-mysteries.com/news/400250/new-study-questions-what-the-star-of-bethlehem-actually-was",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:26:18.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "새로운 연구에서 베들레헴의 별이 실제로 무엇이었는지에 대한 의문을 제기합니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21267",
-      "titleOriginal": "DeepState has updated its map for December 19–20, 2026: Ukrainian Defense Forces liberated Novoliubivka, Ivanivka, Bilohorivka, Myrne, and surrounding territories.",
-      "url": "https://t.me/wartranslated/21267",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:26:00.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "딥스테이트(DeepState)가 2026년 12월 19~20일 자로 지도를 업데이트했습니다. 우크라이나 방위군이 노볼리우비브카, 이바니브카, 빌로호리브카, 미르네 및 주변 지역을 탈환했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79943",
-      "titleOriginal": "No more engagement metrics on X, Musk to remove likes, replies, quotes, reposts from main feed",
-      "url": "https://www.aninews.in/news/business/no-more-engagement-metrics-on-x-musk-to-remove-likes-replies-quotes-reposts-from-main-feed20261221101045/",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:14:30.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "X에서 더 이상 참여도 지표를 볼 수 없게 됩니다. 머스크가 메인 피드에서 '좋아요', '답글', '인용', '리포스트'를 삭제할 예정입니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15892",
-      "titleOriginal": "Israeli police officers were seen punching one protester and throwing another to the ground on December 19 amid days-long demonstrations in Tel Aviv, Israel’s capital. The protests were called by ousted Prime Minister Netanyahu against the ",
-      "url": "https://t.me/trtworld/15892",
-      "lang": "en",
-      "publishedAt": "2026-12-21T13:06:51.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "이스라엘 수도 텔아비브에서 며칠간 이어진 시위가 한창이던 12월 19일, 이스라엘 경찰관들이 시위대 한 명을 주먹으로 때리고 다른 한 명을 바닥에 내던지는 모습이 목격되었습니다. 이 시위는 축출된 네타냐후 총리가",
       "translated": true
     }
   ]
