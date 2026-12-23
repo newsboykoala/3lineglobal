@@ -1,8 +1,129 @@
 {
-  "updatedAt": "2026-12-22T20:58:36.009Z",
+  "updatedAt": "2026-12-23T01:13:51.162Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:79975",
+      "titleOriginal": "U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article)",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?unlocked_article_code=1.Z1E.LXWJ.lC1dV3Zsbizj&amp;smid=nytcore-ios-share",
+      "lang": "en",
+      "publishedAt": "2026-12-23T01:09:15.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미군을 공격한 이란 드론에 사용된 미국산 칩(기사 무료 제공)",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92611",
+      "titleOriginal": "The Inside of The Human Womb Is Not as Dark as We Thought, Scientists Suggest",
+      "url": "https://www.sciencealert.com/the-inside-of-the-human-womb-is-not-as-dark-as-we-thought-scientists-suggest",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:34:15.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들은 자궁 내부가 우리가 생각했던 것만큼 어둡지 않다고 말합니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22464",
+      "titleOriginal": "NOW - Trump says Israel \"does not expect\" to get U.S. money anymore.",
+      "url": "https://t.me/disclosetv/22464",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:45:26.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 트럼프 대통령은 이스라엘이 더 이상 미국으로부터 자금을 받을 것으로 \"기대하지 않는다\"고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79974",
+      "titleOriginal": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html?unlocked_article_code=1.Z1E.Pu5I.gMwM01tT0Ujv&amp;smid=nytcore-android-share",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:14:18.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "드론이 러시아의 지시에 따라 세르비아 무기 공장을 폭파한 것으로 보인다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11047",
+      "titleOriginal": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "lang": "en",
+      "publishedAt": "2026-12-22T22:55:01.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "Grammarly, AI '전문가 검토' 기능과 관련한 작가들의 소송을 해결하다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22463",
+      "titleOriginal": "NOW - Trump holds hands with Israel's new Prime Minister Eisenkot at Mar-a-Lago: \"Looks like a nice man to me.\"",
+      "url": "https://t.me/disclosetv/22463",
+      "lang": "en",
+      "publishedAt": "2026-12-22T22:10:34.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 트럼프 대통령이 마러라고에서 이스라엘의 신임 총리 아이젠코트와 손을 잡고 \"나에게는 좋은 사람으로 보인다\"라고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46654",
+      "titleOriginal": "BREAKING - North Korea threatens to target Japan over military buildup: KCNA",
+      "url": "https://t.me/insiderpaper/46654",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:43:10.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 - 북한, 군사력 증강을 이유로 일본을 겨냥하겠다고 위협: 조선중앙통신",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79973",
+      "titleOriginal": "Report: Kyiv under ballistic missile attack",
+      "url": "https://www.ynetnews.com/article/az98nkntz",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:39:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "보고: 키이우, 탄도미사일 공격을 받음",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12862",
+      "titleOriginal": "U.S. forces disabled a commercial vessel in the Gulf of Oman on December 22 after its crew repeatedly attempted to violate the naval blockade against Iran. A U.S. military aircraft struck the Panama-flagged M/V Ken G with precision munition",
+      "url": "https://iran.liveuamap.com/en/2026/22-december-20-us-forces-disabled-a-commercial-vessel-in",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:26:23.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미군이 12월 22일 오만만에서 상선을 무력화했다. 이 선박의 승무원들이 이란에 대한 해상 봉쇄를 반복적으로 위반하려 했기 때문이다. 미국 군용기가 정밀 유도탄으로 파나마 국적의 M/V 켄 G호를 공격했다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79972",
+      "titleOriginal": "Japan Prepares for Prolonged War in Biggest Military Overhaul Since 1945",
+      "url": "https://united24media.com/world/japan-prepares-for-prolonged-war-in-biggest-military-overhaul-since-1945-25389",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:04:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "일본, 1945년 이후 최대 규모의 군사 개혁을 통해 장기전을 준비하다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21296",
+      "titleOriginal": "Crowds of Russians are stuck on the station platforms in Taman and Kerch, still unable to get across the bridge.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:01:49.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "많은 러시아인들이 여전히 다리를 건너지 못한 채 타만과 케르치 역 플랫폼에 발이 묶여 있습니다",
+      "translated": true
+    },
     {
       "id": "worldnews:79971",
       "titleOriginal": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
@@ -45,17 +166,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "러시아가 개입을 계속 부인하는 가운데 세르비아 폭발 사고 사망자 수가 20명으로 증가했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79969",
-      "titleOriginal": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "lang": "en",
-      "publishedAt": "2026-12-22T20:04:26.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "드론이 러시아의 지시에 따라 세르비아 무기 공장을 폭파한 것으로 보인다",
       "translated": true
     },
     {
@@ -1541,116 +1651,6 @@
       "source": "TRT World",
       "region": "종합",
       "title": "이스라엘 수도 텔아비브에서 며칠간 이어진 시위가 한창이던 12월 19일, 이스라엘 경찰관들이 시위대 한 명을 주먹으로 때리고 다른 한 명을 바닥에 내던지는 모습이 목격되었습니다. 이 시위는 축출된 네타냐후 총리가",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46613",
-      "titleOriginal": "NEW: Reform UK party says it \"will ban nationals from Iran, Iraq, Somalia, Afghanistan, and Albania from entering Britain.\"",
-      "url": "https://t.me/insiderpaper/46613",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:37:34.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "새로운 소식: 영국 개혁당(Reform UK)은 \"이란, 이라크, 소말리아, 아프가니스탄, 알바니아 국적자의 영국 입국을 금지할 것\"이라고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92596",
-      "titleOriginal": "Taking a Sauna After You Exercise Helps Metabolize Bad Cholesterol, Study Shows",
-      "url": "https://www.sciencealert.com/taking-a-sauna-after-you-exercise-helps-metabolize-bad-cholesterol-study-shows",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:37:24.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "연구에 따르면 운동 후 사우나를 하면 나쁜 콜레스테롤을 대사하는 데 도움이 된다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79942",
-      "titleOriginal": "Russia Sends Women Into Frontline Assaults as Casualties Mount Near Pokrovsk",
-      "url": "https://united24media.com/war-in-ukraine/russia-sends-women-into-frontline-assaults-as-casualties-mount-near-pokrovsk-25407",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:34:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아, 포크로프스크 인근 사상자 급증에 따라 여성 병력을 최전선 공격에 투입",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79941",
-      "titleOriginal": "Canada Imposes Tariffs on Imports Containing russian Steel and Aluminum",
-      "url": "https://www.kyivpost.com/post/93446",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:19:09.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "캐나다, 러시아산 철강 및 알루미늄이 포함된 수입품에 관세 부과",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46612",
-      "titleOriginal": "AI could erode students’ ability to think for themselves, Anthropic warns",
-      "url": "https://insiderpaper.com/ai-could-erode-students-ability-to-think-for-themselves-anthropic-warns/",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:13:57.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "앤트로픽, AI가 학생들의 자기 주도적 사고 능력을 저하시킬 수 있다고 경고",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11023",
-      "titleOriginal": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:00:44.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "우리가 AI를 바라볼 때 보이는 것은 우리 자신뿐입니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11022",
-      "titleOriginal": "We’re getting a Halo movie and Warcraft TV series",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-      "lang": "en",
-      "publishedAt": "2026-12-21T11:55:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "헤일로' 영화와 '워크래프트' TV 시리즈가 제작됩니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21266",
-      "titleOriginal": "A Russian woman is crying because she can't get to Crimea - she's already been waiting for a day and a half on a train that stopped in the middle of a field.",
-      "url": "https://t.me/wartranslated/21266",
-      "lang": "en",
-      "publishedAt": "2026-12-21T11:49:58.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "한 러시아 여성이 크림반도에 갈 수 없어서 울고 있습니다. 그녀는 이미 들판 한가운데에서 멈춰 선 기차 안에서 하루 반나절을 기다렸습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46611",
-      "titleOriginal": "lrm;NEW: Australia speeds up long-range missile production",
-      "url": "https://insiderpaper.com/australia-speeds-up-long-range-missile-production/",
-      "lang": "en",
-      "publishedAt": "2026-12-21T11:48:57.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;신규: 호주, 장거리 미사일 생산 가속화",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12855",
-      "titleOriginal": "Yemeni government forces: We shelled Houthi fortifications and positions southeast of Al-Hazm city using multiple rocket launchers. https://yemen.liveuamap.com/en/2026/21-december-11-yemeni-government-forces-we-shelled-houthi",
-      "url": "https://yemen.liveuamap.com/en/2026/21-december-11-yemeni-government-forces-we-shelled-houthi",
-      "lang": "en",
-      "publishedAt": "2026-12-21T11:33:19.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "예멘 정부군: 다연장 로켓포를 사용하여 알하즘시 남동쪽의 후티족 방어시설과 진지를 포격했습니다. https://yemen.liveuamap.com/en/2026/21-december-11-yemeni-government-forces-we-shelled-houthi",
       "translated": true
     }
   ]
