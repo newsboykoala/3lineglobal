@@ -1,8 +1,129 @@
 {
-  "updatedAt": "2026-12-23T21:05:55.320Z",
+  "updatedAt": "2026-12-24T01:41:48.912Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:80001",
+      "titleOriginal": "Russian Attack Hits International Red Cross Office in Kyiv, Sybiha Calls for Global Condemnation",
+      "url": "https://www.kyivpost.com/post/93792",
+      "lang": "en",
+      "publishedAt": "2026-12-23T23:54:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아의 공격이 키이우 국제적십자사 사무소에 가해지자, 시비하 장관이 전 세계적인 규탄을 촉구하다",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11062",
+      "titleOriginal": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:45:11.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "SpaceX, 우크라이나에서 '오용 방지'를 위해 Starlink 속도를 의도적으로 낮췄다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21312",
+      "titleOriginal": "According to information from an Azovstal combat medic , the Russians deployed around 30 tanks today in an attempt to break through toward Zaporizhzhia. According to preliminary reports, the enemy committed the following forces to the offen",
+      "url": "https://t.me/wartranslated/21312",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:40:30.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "아조우스탈 전투 의무병의 정보에 따르면, 러시아군은 오늘 자포리자 방면으로 돌파하기 위해 약 30대의 전차를 배치했습니다. 예비 보고에 따르면, 적은 다음과 같은 병력을 공세에 투입했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22467",
+      "titleOriginal": "NOW - Trump announces the creation of the \"Department of Seafood.\"",
+      "url": "https://t.me/disclosetv/22467",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:39:14.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 트럼프 대통령이 '해산물부' 신설을 발표했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22466",
+      "titleOriginal": "NOW - Trump: \"I live every day by the motto: promises made, promises kept... It's true. We're getting things approved that we never even talked about during the campaign.\"",
+      "url": "https://t.me/disclosetv/22466",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:36:27.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 트럼프: \"저는 매일 '약속은 지켜져야 한다'는 좌우명에 따라 살고 있습니다... 사실입니다. 우리는 선거 운동 기간 동안 한 번도 언급하지 않았던 것들을 승인받고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80000",
+      "titleOriginal": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:29:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국, 쿠바에 대한 가능한 공격 계획 강화",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21311",
+      "titleOriginal": "A Christmas truce has officially begun in Ukraine. It will last 48 hours, until 11:01 PM on December 25.",
+      "url": "https://t.me/wartranslated/21311",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:27:14.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나에서 성탄절 휴전이 공식적으로 시작되었습니다. 휴전은 48시간 동안, 12월 25일 오후 11시 1분까지 지속됩니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46675",
+      "titleOriginal": "BREAKING: At least three people are dead and two are injured after a warehouse collapses in South Texas.",
+      "url": "https://t.me/insiderpaper/46675",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:22:24.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 텍사스주 남부에서 창고가 붕괴되어 최소 3명이 사망하고 2명이 부상당했습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21310",
+      "titleOriginal": "\"Ukraine is ready to ensure everything necessary on our part for the silence to hold. We will respond in kind if there are violations by the Russian Federation.\" - Zelenskyy said.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:20:55.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나는 휴전이 유지될 수 있도록 우리 측에서 필요한 모든 것을 보장할 준비가 되어 있습니다. 러시아 연방이 이를 위반할 경우, 우리는 같은 방식으로 대응할 것\"이라고 젤렌스키 대통령은 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:79999",
+      "titleOriginal": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:14:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "SpaceX, 우크라이나에서 무단 드론 사용으로 인해 Starlink 속도 저하했다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11061",
+      "titleOriginal": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "lang": "en",
+      "publishedAt": "2026-12-23T21:10:04.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "테슬라, 최초의 스티어링 휠 없는 사이버캡을 개인 구매자에게 인도",
+      "translated": true
+    },
     {
       "id": "worldnews:79998",
       "titleOriginal": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
@@ -1530,127 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "경고: 이번 달 여러 홍콩 브로커에 대한 사이버 공격이 의심되며, 이로 인해 무단 거래가 발생했을 수 있다고 홍콩 증권 감독기관이 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12860",
-      "titleOriginal": "Syrian President Ahmed al-Sharaa held a telephone conversation with French President Emmanuel Macron ahead of Macron's meeting with Lebanese President Joseph Aoun. https://syria.liveuamap.com/en/2026/22-december-12-syrian-president-ahmed-al",
-      "url": "https://syria.liveuamap.com/en/2026/22-december-12-syrian-president-ahmed-alsharaa-held-a-telephone",
-      "lang": "en",
-      "publishedAt": "2026-12-22T12:08:37.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "시리아의 바샤르 알-아사드 대통령은 에마뉘엘 마크롱 프랑스 대통령이 조셉 아운 레바논 대통령과 회담하기에 앞서 마크롱 대통령과 전화 통화를 가졌습니다. https://syria.liveuamap.com/en/2026/22-december-12-syrian-president-ahmed-a",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11036",
-      "titleOriginal": "The smart home in 2026 was all talk",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "lang": "en",
-      "publishedAt": "2026-12-22T12:01:03.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "2026년의 스마트홈은 온통 이야기뿐이었습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92604",
-      "titleOriginal": "Truck driver encounters 'Bigfoot' in remote town in Michigan",
-      "url": "https://www.unexplained-mysteries.com/news/400251/truck-driver-encounters-bigfoot-in-remote-town-in-michigan",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:59:43.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "트럭 운전사가 미시간주의 외딴 마을에서 '빅풋'을 만났습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21284",
-      "titleOriginal": "Reportedly, Ukrainian Defense Forces struck Russia's 68th GRAU arsenal in North Ossetia on December 21, causing at least one ammunition bunker to detonate and catch fire.",
-      "url": "https://t.me/wartranslated/21284",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:55:54.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "보도에 따르면, 우크라이나 국방군은 12월 21일 북오세티야에 있는 러시아 제68 GRAU 무기고를 공격하여 최소 한 개의 탄약 저장고가 폭발하고 화재가 발생했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21283",
-      "titleOriginal": "Zelenskyy stated that Russia is trying to cut off the right-bank and left-bank parts of Zaporizhzhia by attacking the city's bridges. According to him, the enemy is striking the cable-stayed bridge and the Preobrazhensky Bridge in an attemp",
-      "url": "https://t.me/wartranslated/21283",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:52:14.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "젤렌스키 대통령은 러시아가 자포리자 시의 다리를 공격함으로써 자포리자의 우안 지역과 좌안 지역을 단절시키려 한다고 밝혔습니다. 그에 따르면, 적은 사장교와 프레오브라셴스키 교를 공격하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21282",
-      "titleOriginal": "The moment of today's FP-7 ballistic missile launch.",
-      "url": "https://t.me/wartranslated/21282",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:48:56.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오늘의 FP-7 탄도미사일 발사 순간",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46634",
-      "titleOriginal": "AI-powered hackers hit UK financial firms with a record number of attacks in 2026, with 241 major cyber incidents reported in the first 11 months, including 89 in November alone, FT reports.",
-      "url": "https://t.me/insiderpaper/46634",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:45:30.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "FT의 보도에 따르면, AI 기반 해커들이 2026년 영국 금융 회사들을 상대로 사상 최대 규모의 공격을 가했으며, 첫 11개월 동안 241건의 대규모 사이버 사고가 보고되었고, 이 중 89건은 11월에만 발생한 것으로 나타났습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46633",
-      "titleOriginal": "lrm;Offshore criminals and not state actors are behind a wave of cyberattacks on Australia’s businesses and organizations, intelligence officials said",
-      "url": "https://insiderpaper.com/australia-says-hacks-carried-out-by-opportunistic-criminals/",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:15:29.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;정보기관 관계자들은 호주 기업과 기관을 대상으로 한 사이버 공격의 배후에 국가 주체가 아닌 해외 범죄자들이 있다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79961",
-      "titleOriginal": "Zelensky: Ukraine’s Own FP-7 Ballistic Missile Scores First ‘100% Effective’ Strike on Russian Troops",
-      "url": "https://www.kyivpost.com/post/93644",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:14:16.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "젤렌스키: 우크라이나 자체 개발 FP-7 탄도미사일, 러시아군에 대한 첫 '100% 효과적인' 공격 성공",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15897",
-      "titleOriginal": "“Get out of our country!”",
-      "url": "https://t.me/trtworld/15897",
-      "lang": "en",
-      "publishedAt": "2026-12-22T11:07:11.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "우리나라에서 나가!",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11035",
-      "titleOriginal": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "lang": "en",
-      "publishedAt": "2026-12-22T10:46:00.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "이제 Meta Muse들이 서로 대화할 수 있습니다",
       "translated": true
     }
   ]
