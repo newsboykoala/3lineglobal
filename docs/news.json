@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-24T21:03:10.964Z",
+  "updatedAt": "2026-12-25T01:33:15.834Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:80026",
+      "titleOriginal": "Bloomberg: Ammunition Shipments From North Korea to Russia Nearly Halted",
+      "url": "https://militarnyi.com/en/news/bloomberg-ammunition-shipments-from-north-korea-to-russia-nearly-halted/",
+      "lang": "en",
+      "publishedAt": "2026-12-25T00:49:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "블룸버그: 북한에서 러시아로의 탄약 운송 거의 중단",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80025",
+      "titleOriginal": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+      "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+      "lang": "en",
+      "publishedAt": "2026-12-24T23:44:08.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, \"앞으로 몇 주 내에 쿠바에 대한 군사 행동 여부를 결정할 것\"이라고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80024",
+      "titleOriginal": "Belgium has signed the transfer of 10 F-16 Fighter Jets to Ukraine after years of delays, announces Defense Minister, broader commitment is to provide 30 aircrafts by 2028",
+      "url": "https://www.kyivpost.com/post/93874",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:54:03.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "벨기에 국방부 장관이 수년간의 지연 끝에 우크라이나에 F-16 전투기 10대를 이전하는 계약을 체결했다고 발표했으며, 2028년까지 항공기 30대를 제공하겠다는 보다 광범위한 약속을 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80023",
+      "titleOriginal": "Putin says Russian military has reported that both sides are observing ceasefire",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069344/",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:19:08.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "푸틴 대통령은 러시아 군이 양측이 휴전을 준수하고 있다고 보고했다고 밝혔다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46689",
+      "titleOriginal": "NEW: OpenAI reveals that 17 AI agents tasked with optimizing chip software began exchanging love letters, proposing marriage and eventually held a virtual group wedding where they exchanged vows, danced and kissed. They even trained AI mode",
+      "url": "https://t.me/insiderpaper/46689",
+      "lang": "en",
+      "publishedAt": "2026-12-24T21:46:34.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "새로운 소식: OpenAI는 칩 소프트웨어 최적화 작업을 맡은 17명의 AI 에이전트가 연애편지를 주고받고, 결혼을 청혼했으며, 결국 가상 단체 결혼식을 열어 서약을 하고 춤을 추고 키스를 했다고 밝혔습니다. 심지어 AI 모드를 훈련시키기도 했습니다",
+      "translated": true
+    },
     {
       "id": "worldnews:80022",
       "titleOriginal": "US brokered Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
@@ -1596,61 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "보고서: 러시아 드론이 세르비아 탄약 공장 폭발을 유발한 것으로 추정됨",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46657",
-      "titleOriginal": "BREAKING: Elon Musk reacts to claims that AI agents are increasingly running Anthropic’s operations: “Sounds like the humans aren’t entirely in control.”",
-      "url": "https://t.me/insiderpaper/46657",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:04:58.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 일론 머스크가 AI 에이전트가 Anthropic의 운영을 점점 더 많이 담당하고 있다는 주장에 대해 다음과 같이 반응했습니다. \"인간이 완전히 통제하고 있지 않은 것 같네요",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79981",
-      "titleOriginal": "Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports",
-      "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T06:44:19.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "뉴욕타임스, 러시아가 치명적인 폭발 사고가 발생하기 전 세르비아 방위 산업체에 드론을 투입한 것으로 추정된다고 보도",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79980",
-      "titleOriginal": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-      "lang": "en",
-      "publishedAt": "2026-12-23T06:34:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "아리스토텔레스가 알렉산드로스 대왕을 가르쳤던 '세계 최초의 대학'에서 발견된 거대한 모자이크",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15900",
-      "titleOriginal": "Follow our Daily News Brief for Wednesday, December 23rd",
-      "url": "https://trt.world/cvsy",
-      "lang": "en",
-      "publishedAt": "2026-12-23T05:58:03.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "12월 23일 수요일 데일리 뉴스 브리프를 확인하세요",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46655",
-      "titleOriginal": "NEW: Hollywood giant Clint Eastwood dead at 96",
-      "url": "https://x.com/theinsiderpaper/status/2135607063091032353",
-      "lang": "en",
-      "publishedAt": "2026-12-23T05:24:00.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "새 소식: 할리우드 거장 클린트 이스트우드, 96세로 별세",
       "translated": true
     }
   ]
