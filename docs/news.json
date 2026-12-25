@@ -1,8 +1,206 @@
 {
-  "updatedAt": "2026-12-25T16:16:28.915Z",
+  "updatedAt": "2026-12-25T21:26:43.249Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "sciencealert:92632",
+      "titleOriginal": "Earth's Seasons Are Strangely Out of Sync, Scientists Detect From Space",
+      "url": "https://www.sciencealert.com/earths-seasons-are-strangely-out-of-sync-scientists-detect-from-space",
+      "lang": "en",
+      "publishedAt": "2026-12-25T21:16:24.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "지구의 계절이 이상하게도 서로 맞지 않는다는 사실을 과학자들이 우주에서 발견했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80045",
+      "titleOriginal": "A Russian aircraft is suspected of violating Finnish airspace off the coast of Porvoo",
+      "url": "https://yle.fi/a/74-20264022",
+      "lang": "en",
+      "publishedAt": "2026-12-25T21:04:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아 항공기가 포르보 해안에서 핀란드 영공을 침범한 것으로 의심됨",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21359",
+      "titleOriginal": "Finnish Major General Timo Herranen says the Russian Kh-101 cruise missile that flew into Finland was heading toward the Haapajärvi weapons depot before it was shot down, OSINT accounts report. A Finnish F/A-18 downed it about 30 km before ",
+      "url": "https://t.me/wartranslated/21359",
+      "lang": "en",
+      "publishedAt": "2026-12-25T20:51:17.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "핀란드의 티모 헤라넨(Timo Herranen) 소장은 핀란드로 날아온 러시아 Kh-101 순항미사일이 격추되기 전 하파예르비(Haapajärvi) 무기 저장고를 향해 날아가고 있었다고 말했으며, OSINT 계정들도 이를 보도했습니다. 핀란드의 F/A-18 전투기가 약 30km 전방에서",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12872",
+      "titleOriginal": "Media outlets affiliated with the Houthi Ansar Allah movement report airstrikes on the Yemeni capital, Sanaa. https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houthi-ansar",
+      "url": "https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houthi-ansar",
+      "lang": "en",
+      "publishedAt": "2026-12-25T20:20:30.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "후티 반군 안사르 알라(Ansar Allah) 운동과 연계된 언론 매체들이 예멘 수도 사나에 대한 공습을 보도하고 있습니다. https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houth",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12871",
+      "titleOriginal": "Egypt has condemned the Rapid Support Forces' (RSF) incursion into eastern Sudan from Ethiopia as a \"flagrant violation\" of Sudanese sovereignty, backing urgent talks at the African Union, Arab League, and UN Security Council ahead of an em",
+      "url": "https://sudan.liveuamap.com/en/2026/25-december-19-egypt-has-condemned-the-rapid-support-forces",
+      "lang": "en",
+      "publishedAt": "2026-12-25T20:17:17.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이집트는 에티오피아에서 수단 동부로 침입한 신속대응군(RSF)을 수단 주권에 대한 \"명백한 침해\"라고 비난하며, 긴급 회담이 예정된 아프리카연합(AU), 아랍연맹(AL), 유엔 안전보장이사회(UNSC)에서",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21358",
+      "titleOriginal": "Ukrainian troops delivered 500 kg of Christmas gifts by drone to residents of occupied Oleshky, according to the 34th Marine Brigade «Borysfen.»",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-25T20:16:54.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "보리스펜 제34해병여단에 따르면, 우크라이나군은 드론을 통해 점령된 올레시키 주민들에게 500kg의 크리스마스 선물을 전달했습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12870",
+      "titleOriginal": "Situation in Gallabat: The Sudanese Armed Forces (SAF) announced a few hours ago that they had repelled the Rapid Support Forces (RSF) and released footage of several drone strikes in the area. In a statement issued three hours ago, the RSF",
+      "url": "https://sudan.liveuamap.com/en/2026/25-december-19-situation-in-gallabat-the-sudanese-armed-forces",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:59:03.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "갈라바트 상황: 수단군은 몇 시간 전 신속대응군(RSF)을 격퇴했다고 발표하고 해당 지역에서 여러 차례 드론 공격이 이뤄진 영상을 공개했습니다. 3시간 전 발표한 성명에서 RSF는 다음과 같이 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80044",
+      "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4?utm_source=copy&amp;utm_medium=share",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:24:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "트럼프 대통령, 세르비아 폭발 사건 배후에 러시아의 사보타주가 있었는지 의문 제기",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21357",
+      "titleOriginal": "Ukraine has enough Russian POWs for an «all-for-all» exchange of all Ukrainian soldiers confirmed in captivity by the Red Cross, the Coordination Headquarters says.",
+      "url": "https://t.me/wartranslated/21357",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:00:11.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "우크라이나 조정본부는 우크라이나가 적십자에서 확인된 모든 우크라이나 포로 병사들을 대상으로 한 '모두를 위한' 교환을 할 수 있을 만큼 충분한 러시아 포로를 보유하고 있다고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92631",
+      "titleOriginal": "Eating Blueberries Daily For 3 Months Boosted Blood Flow in The Brain, Clinical Trial Shows",
+      "url": "https://www.sciencealert.com/eating-blueberries-daily-for-3-months-boosted-blood-flow-in-the-brain-clinical-trial-shows",
+      "lang": "en",
+      "publishedAt": "2026-12-25T18:56:47.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "임상 시험 결과, 3개월 동안 매일 블루베리를 섭취하면 뇌 혈류가 증가하는 것으로 나타났습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80043",
+      "titleOriginal": "Jewish groups concerned that Quebec barred menorahs but not Christmas trees on city property",
+      "url": "https://www.timesofisrael.com/jewish-groups-concerned-that-quebec-barred-menorahs-but-not-christmas-trees-on-city-property/",
+      "lang": "en",
+      "publishedAt": "2026-12-25T18:44:15.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "퀘벡주가 시유지에 성탄절 트리는 허용하면서 유대교의 메노라(촛대)는 금지한 데 대해 유대인 단체들이 우려를 표명했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80042",
+      "titleOriginal": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069440/",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:59:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "핀란드 공군 사령관: 미사일이 무기고를 향해 날아왔기 때문에 격추했다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80041",
+      "titleOriginal": "Finland says ‘highly likely’ it downed Russian cruise missile",
+      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-says-highly-likely-it-downed-russian-cruise-missile/",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:49:12.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "핀란드, 러시아 순항미사일 격추 '매우 가능성 높음",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21356",
+      "titleOriginal": "US Secretary of State Marco Rubio says the US has spent a lot of time getting Ukraine and Russia to the negotiating table, but neither side is ready to make concessions, Russia most of all.",
+      "url": "https://t.me/wartranslated/21356",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:32:04.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "마르코 루비오 미국 국무장관은 미국이 우크라이나와 러시아를 협상 테이블에 앉히기 위해 많은 시간을 들였지만, 어느 쪽도 양보할 준비가 되어 있지 않으며, 특히 러시아가 가장 그렇지 않다고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15911",
+      "titleOriginal": "An Israeli police officer throws a stun grenade toward right-wing protesters. The grenade rolled beneath a pregnant woman’s vehicle before detonating, injuring her hand.",
+      "url": "https://t.me/trtworld/15911",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:25:21.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "이스라엘 경찰관이 우파 시위대를 향해 섬광탄을 던지고 있습니다. 수류탄이 폭발하기 전에 임산부의 차량 아래로 굴러가 그녀의 손을 다치게 했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80040",
+      "titleOriginal": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:04:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "중국, 트럼프 대통령이 군사 행동을 고려하는 가운데 미국에 쿠바에 대한 '무력 위협 중단' 촉구",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21355",
+      "titleOriginal": "Kremlin spokesman Dmitry Peskov says only three temporary segments of the ceasefire are agreed for now, when asked if it will go on once the Christmas and New Year holidays end. Putin said yesterday that no concrete proposals for anything b",
+      "url": "https://t.me/wartranslated/21355",
+      "lang": "en",
+      "publishedAt": "2026-12-25T16:44:04.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "크렘린궁 대변인 드미트리 페스코프는 크리스마스와 새해 연휴가 끝난 후에도 휴전이 계속될지 묻는 질문에 대해, 현재로서는 휴전의 3개 임시 구간에 대해서만 합의가 이루어졌다고 답했습니다. 푸틴 대통령은 어제 어떤 것에 대한 구체적인 제안도 없다고 말했다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22468",
+      "titleOriginal": "Merry Christmas.",
+      "url": "https://t.me/disclosetv/22468",
+      "lang": "en",
+      "publishedAt": "2026-12-25T16:39:05.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "메리 크리스마스",
+      "translated": true
+    },
     {
       "id": "sciencealert:92629",
       "titleOriginal": "Ancient Builders Mixed Blood Into Their Mortar. Now We're Learning Why.",
@@ -12,17 +210,6 @@
       "source": "ScienceAlert",
       "region": "과학",
       "title": "고대 건축가들은 모르타르에 피를 섞었습니다. 이제 그 이유를 알아가고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21354",
-      "titleOriginal": "Finnish Major General Timo Herranen says the Russian Kh-101 cruise missile that flew into Finland was heading toward the Haapajärvi weapons depot before it was shot down, OSINT accounts report. A Finnish F/A-18 downed it about 30 km before ",
-      "url": "https://t.me/wartranslated/21354",
-      "lang": "en",
-      "publishedAt": "2026-12-25T15:30:22.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "핀란드의 티모 헤라넨 소장은 핀란드로 날아온 러시아 Kh-101 순항미사일이 격추되기 전 하파예르비 무기 저장고를 향해 날아가고 있었다고 말했으며, OSINT 계정들이 이를 보도했습니다. 핀란드의 F/A-18 전투기가 약 30km 떨어진 지점에서 미사일을 격추했습니다",
       "translated": true
     },
     {
@@ -56,17 +243,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "오코 고라(Oko Gora) 분석가들에 따르면, 2026년 러시아 내 목표물에 대한 평균 타격 거리는 우크라이나 국경 또는 접촉선으로부터 644km로 2025년의 516km에 비해 25% 증가했습니다. 최대 사거리는 1년 전 1,988km에서 2,806km로 늘어났습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21352",
-      "titleOriginal": "Kremlin spokesman Dmitry Peskov says only three temporary segments of the ceasefire are agreed for now, when asked if it will go on once the Christmas and New Year holidays end. Putin said yesterday that no concrete proposals for anything b",
-      "url": "https://t.me/wartranslated/21352",
-      "lang": "en",
-      "publishedAt": "2026-12-25T14:37:52.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "크렘린 대변인 드미트리 페스코프는 크리스마스와 새해 연휴가 끝난 후에도 휴전이 계속될지 묻는 질문에 현재로서는 휴전의 임시 구간 3개만 합의된 상태라고 답했습니다. 푸틴 대통령은 어제 어떤 것에 대한 구체적인 제안도 없다고 말했다",
       "translated": true
     },
     {
@@ -1475,182 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "아난드 장관, 러시아 드론 공격이 키이우의 캐나다 외교관 주거지를 강타했다고 확인",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46674",
-      "titleOriginal": "BREAKING - Ottawa summons Russia envoy after Canada diplomatic building struck in Kyiv",
-      "url": "https://insiderpaper.com/ottawa-summons-russia-envoy-after-canada-diplomatic-building-struck-in-kyiv/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:16:43.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 캐나다, 키이우 주재 외교 건물 피격 후 러시아 대사 소환",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79995",
-      "titleOriginal": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-      "url": "https://www.thecanadianpressnews.ca/world/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/article_95f19cd4-6174-50f6-94c8-c6e23a593d3e.html",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:04:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "크리스마스 휴전 전날 러시아의 장시간 포격으로 우크라이나에서 17명 사망",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46673",
-      "titleOriginal": "JUST IN - Turkey’s President Erdogan says his country “stands tall amid this ring of fire,” citing the Russia-Ukraine war, Israel’s actions, attacks on Iran and conflicts across the Middle East.",
-      "url": "https://t.me/insiderpaper/46673",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:59:01.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수한 소식 - 터키의 에르도안 대통령은 러시아-우크라이나 전쟁, 이스라엘의 행동, 이란에 대한 공격, 중동 전역의 분쟁을 언급하며 터키가 \"이 불의 고리 속에서도 당당히 맞서고 있다\"고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11059",
-      "titleOriginal": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:50:22.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "삼성의 새로운 스토브는 냄비가 넘치지 않도록 지켜봅니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46672",
-      "titleOriginal": "BREAKING - Bangladesh ex-PM Hasina to return home Saturday, via land: aide",
-      "url": "https://insiderpaper.com/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:49:02.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 방글라데시 전 총리 하시나, 토요일 육로를 통해 귀국 예정: 보좌관",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21306",
-      "titleOriginal": "The New York Times reports that a Serbian explosives plant was struck by drones on Russian orders.",
-      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:28:26.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "뉴욕타임스는 러시아의 명령에 따라 세르비아의 폭발물 공장이 드론 공격을 받았다고 보도했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79994",
-      "titleOriginal": "Israel's defense minister seeks to prosecute Benjamin Netanyahu over Iran strike plan",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:24:07.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "이스라엘 국방부 장관, 이란 공격 계획과 관련해 베냐민 네타냐후 기소 추진",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79993",
-      "titleOriginal": "Zelenskyy on Russian attack: six waves of missile strikes, 36 ballistic missiles",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069117/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:19:17.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "젤렌스키 대통령, 러시아의 공격에 대해 언급: 미사일 공격 6차례, 탄도미사일 36발",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15902",
-      "titleOriginal": "Javier Milei made mocking gestures toward opposition lawmakers from a gallery in the Chamber of Deputies in response to boos and criticism from opposition lawmakers during a congressional session on December 22, after his government secured",
-      "url": "https://t.me/trtworld/15902",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:11:09.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "하비에르 밀레이 대통령은 12월 22일 의회 회기 중 야당 의원들의 야유와 비판에 대응하여 하원 방청석에서 야당 의원들을 향해 조롱하는 제스처를 취했습니다. 이는 그의 정부가",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11058",
-      "titleOriginal": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:09:30.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Anthropic의 AI 모델이 감독을 회피하는 데 더 능숙해질 수 있다고 AI 안전 연구원들이 경고합니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11057",
-      "titleOriginal": "2026, shipped",
-      "url": "https://telegra.ph/2026-shipped-12-23-5",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:04:41.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "2026년, 배송 완료",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46671",
-      "titleOriginal": "BREAKING: The president of Paraguay has declared a climate catastrophe across the entire country.",
-      "url": "https://t.me/insiderpaper/46671",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:55:33.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 파라과이 대통령이 전국에 기후 재난을 선포했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46670",
-      "titleOriginal": "French journalist body says 157,000 accounts hit in cyberattack",
-      "url": "https://insiderpaper.com/french-journalist-body-says-157000-accounts-hit-in-cyberattack/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:46:29.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "프랑스 언론인 단체, 사이버 공격으로 157,000개의 계정이 피해를 입었다고 밝힘",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21305",
-      "titleOriginal": "Russians released a New Year's propaganda video. It's just unclear whether they meant to make people laugh or actually scare them.",
-      "url": "https://t.me/wartranslated/21305",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:28:19.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아가 새해를 맞아 선전 영상을 공개했습니다. 사람들을 웃기려는 것인지, 아니면 실제로 겁을 주려는 것인지 불분명합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46669",
-      "titleOriginal": "BREAKING - Poland warns of growing AI-powered cyberattacks, urges citizens to keep cash at home and fill up their cars ahead of Christmas: report",
-      "url": "https://insiderpaper.com/poland-warns-of-ai-powered-cyberattacks-urges-citizens-to-keep-cash-and-fuel-ahead-of-holidays/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:27:50.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 폴란드, AI 기반 사이버 공격 증가에 대한 경고 발령. 시민들에게 크리스마스 전에 현금을 집에 보관하고 차량에 연료를 가득 채울 것을 촉구: 보고서",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11056",
-      "titleOriginal": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-      "url": "https://telegra.ph/Pikmin-4-is-one-of-Nintendos-best-Switch-games-and-its-2-12-23-2",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:20:24.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Pikmin 4는 닌텐도의 최고의 Switch 게임 중 하나이며, 오늘 20달러 할인됩니다",
       "translated": true
     }
   ]
