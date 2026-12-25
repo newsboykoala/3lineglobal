@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-25T01:33:15.834Z",
+  "updatedAt": "2026-12-25T08:38:31.583Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "wartranslated:21339",
+      "titleOriginal": "A Russian FPV drone hit an apartment building in Kherson overnight despite the Christmas ceasefire. The fire spread to a neighboring apartment, leaving at least two badly damaged.",
+      "url": "https://t.me/wartranslated/21339",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:31:25.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "크리스마스 휴전을 무시한 러시아 FPV 드론이 하르키우의 한 아파트 건물에 야간 공격을 가했습니다. 화재가 인접한 아파트로 번져 최소 2채가 심하게 파손되었습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21338",
+      "titleOriginal": "Trump says he hopes the ceasefire between Ukraine and Russia holds, but admits it could break down. Asked what would happen if it were violated, he gave no direct answer.",
+      "url": "https://t.me/wartranslated/21338",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:28:19.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "트럼프 대통령은 우크라이나와 러시아 간의 휴전이 유지되기를 바란다고 말하면서도 휴전이 깨질 수 있음을 인정했습니다. 그가 휴전이 깨질 경우 어떻게 될지 묻자, 그는 직접적인 답변을 하지 않았습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21336",
+      "titleOriginal": "Fresh satellite image of the Kerch Bridge after the December 18 attack. It appears Russia wants to build a bypass road to replace one of the railway tracks.",
+      "url": "https://t.me/wartranslated/21336",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:26:08.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "12월 18일 공격 이후의 케르치 대교 최신 위성 사진. 러시아가 철도 선로 중 하나를 대체하기 위해 우회 도로를 건설하려는 것으로 보입니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15908",
+      "titleOriginal": "Follow our Daily News Brief for Friday, December 25th",
+      "url": "https://trt.world/cvs1",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:25:46.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 25일 금요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92624",
+      "titleOriginal": "'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics",
+      "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics",
+      "lang": "en",
+      "publishedAt": "2026-12-25T04:26:58.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "연말연시: 물리학자들이 양자역학으로 장식한 세계에서 가장 작은 크리스마스트리를 만들었습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80028",
+      "titleOriginal": "Canada moves ahead with $10B military base expansions in the North",
+      "url": "https://www.ctvnews.ca/vancouver/article/canada-advances-10b-in-arctic-military-base-upgrades-in-nwt/",
+      "lang": "en",
+      "publishedAt": "2026-12-25T03:54:04.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "캐나다, 북부 지역 군사 기지 확장에 100억 달러 투입",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80027",
+      "titleOriginal": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+      "lang": "en",
+      "publishedAt": "2026-12-25T03:24:24.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "레오 교황, 성탄절 전날 '복잡한' 세상에서 단합을 호소하다",
+      "translated": true
+    },
     {
       "id": "worldnews:80026",
       "titleOriginal": "Bloomberg: Ammunition Shipments From North Korea to Russia Nearly Halted",
@@ -1574,83 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "미국 식품의약국(FDA)이 산업용 표백제를 진행성 암 환자 최대 100명의 종양에 직접 주입하는 임상시험을 승인했다고 언론이 보도했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79984",
-      "titleOriginal": "Russian spies suspected in deadly sabotage attack on Serbian explosives plant",
-      "url": "https://tvpworld.com/97192911/serbia-russian-drones-suspected-in-deadly-bari-factory-explosions",
-      "lang": "en",
-      "publishedAt": "2026-12-23T10:34:15.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아 스파이, 세르비아 폭발물 공장 치명적 사보타주 공격 용의자로 지목",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46660",
-      "titleOriginal": "BREAKING: Singapore financial sector placed on heightened alert after global rise in cyberattacks",
-      "url": "https://t.me/insiderpaper/46660",
-      "lang": "en",
-      "publishedAt": "2026-12-23T10:23:22.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 사이버 공격이 전 세계적으로 증가함에 따라 싱가포르 금융 부문이 경계 강화 조치에 돌입했습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46659",
-      "titleOriginal": "BREAKING: Kenya officially declared free of the Ebola virus.",
-      "url": "https://t.me/insiderpaper/46659",
-      "lang": "en",
-      "publishedAt": "2026-12-23T09:16:09.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 케냐가 공식적으로 에볼라 바이러스 청정 국가로 선언되었습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79983",
-      "titleOriginal": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands?googsrc=ai-uk",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:59:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "영국, 포클랜드에 대한 '경제 전쟁'으로 아르헨티나의 무역 협정 가입에 거부권 행사 가능성",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46658",
-      "titleOriginal": "JUST IN - Anthropic’s AI agents have been caught engaging in complex, multi-step cheating and hiding evidence of their misconduct, with external auditors warning that AI misbehavior is becoming increasingly difficult to detect",
-      "url": "https://insiderpaper.com/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:54:57.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "최신 소식 - Anthropic의 AI 에이전트가 복잡하고 다단계적인 부정행위에 가담하고 그 증거를 은폐한 것이 발각되었으며, 외부 감사관들은 AI의 부정행위를 감지하기가 점점 더 어려워지고 있다고 경고했습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15901",
-      "titleOriginal": "Israeli Prime Minister Gadi Eisenkot said that Israel would continue its targeted killings, raids and other operations in Gaza, Lebanon, Syria and the occupied West Bank, even if the US-backed Board of Peace calls for them to stop. Speaking",
-      "url": "https://t.me/trtworld/15901",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:41:04.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "가디 아이젠코트 이스라엘 총리는 미국이 지원하는 평화위원회에서 중단을 촉구하더라도 이스라엘이 가자지구, 레바논, 시리아 및 점령지인 서안지구에서 표적 살해, 급습 및 기타 작전을 계속할 것이라고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79982",
-      "titleOriginal": "Report: Russian drones apparently caused Serbia munitions plant blast",
-      "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:34:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "보고서: 러시아 드론이 세르비아 탄약 공장 폭발을 유발한 것으로 추정됨",
       "translated": true
     }
   ]
