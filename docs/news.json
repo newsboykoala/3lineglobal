@@ -1,8 +1,85 @@
 {
-  "updatedAt": "2026-12-26T01:30:10.285Z",
+  "updatedAt": "2026-12-26T07:45:38.892Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "trtworld:15912",
+      "titleOriginal": "Follow our Daily News Brief for Saturday, December 26th",
+      "url": "https://trt.world/cvsc",
+      "lang": "en",
+      "publishedAt": "2026-12-26T07:07:00.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 26일 토요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80054",
+      "titleOriginal": "Italian town votes on granting rights to bees as sentient beings in European first.",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "lang": "en",
+      "publishedAt": "2026-12-26T06:54:21.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "이탈리아의 한 마을이 유럽 최초로 꿀벌에게 감정을 가진 생명체로서의 권리를 부여하는 데 찬성했습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12874",
+      "titleOriginal": "\"U.S. Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of U.S. Naval Station Guantanamo Bay, Cuba,\" an official with U.S. Southern Command (SOUTHCOM) told ABC New",
+      "url": "https://caribbean.liveuamap.com/en/2026/26-december-05-us-southern-command-is-conducting-a-series",
+      "lang": "en",
+      "publishedAt": "2026-12-26T05:29:28.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미국 남부 사령부(SOUTHCOM)의 한 관계자는 ABC 뉴스에 \"미국 남부 사령부가 쿠바 관타나모만 미 해군 기지 인근을 포함한 카리브해에서 일련의 해상 및 상륙 훈련을 실시하고 있다\"고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12873",
+      "titleOriginal": "General Staff of the Armed Forces of Ukraine: Russia violated the ceasefire 7,383 times over a 48-hour period. The 48-hour ceasefire, which was supposed to apply throughout Ukraine, ended at 23:01 on December 25. https://liveuamap.com/en/20",
+      "url": "https://liveuamap.com/en/2026/26-december-04-general-staff-of-the-armed-forces-of-ukraine",
+      "lang": "en",
+      "publishedAt": "2026-12-26T05:22:50.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "우크라이나군 총참모부: 러시아가 48시간 동안 7,383회에 걸쳐 휴전을 위반했습니다. 우크라이나 전역에 적용될 예정이었던 48시간 휴전은 12월 25일 23시 1분에 종료되었습니다. https://liveuamap.com/en/20",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80053",
+      "titleOriginal": "Russian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin",
+      "url": "https://united24media.com/war-in-ukraine/russian-oligarchs-expect-two-more-years-of-war-in-ukraine-after-closed-door-meeting-with-putin-25566",
+      "lang": "en",
+      "publishedAt": "2026-12-26T04:24:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아 과두 정치인들, 푸틴과의 비공개 회동 후 우크라이나 전쟁이 2년 더 지속될 것으로 예상",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80051",
+      "titleOriginal": "U.S. warship spotted off Cuba amid fears of military strike",
+      "url": "https://www.theglobeandmail.com/world/article-us-warship-spotted-off-cuba-amid-fears-of-military-strike/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T02:49:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "미국 전함, 군사 공격 우려 속 쿠바 해안에서 포착",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92633",
+      "titleOriginal": "4,000-Year-Old Human Bone Holds Oldest Known Evidence of a Smallpox-Related Virus",
+      "url": "https://www.sciencealert.com/4000-year-old-human-bone-holds-oldest-known-evidence-of-a-smallpox-related-virus",
+      "lang": "en",
+      "publishedAt": "2026-12-26T02:31:22.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "4,000년 전 인골에서 천연두 관련 바이러스의 가장 오래된 증거 발견",
+      "translated": true
+    },
     {
       "id": "worldnews:80050",
       "titleOriginal": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
@@ -1574,83 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "미국, 쿠바에 대한 가능한 공격 계획 강화",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21311",
-      "titleOriginal": "A Christmas truce has officially begun in Ukraine. It will last 48 hours, until 11:01 PM on December 25.",
-      "url": "https://t.me/wartranslated/21311",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:27:14.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나에서 성탄절 휴전이 공식적으로 시작되었습니다. 휴전은 48시간 동안, 12월 25일 오후 11시 1분까지 지속됩니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46675",
-      "titleOriginal": "BREAKING: At least three people are dead and two are injured after a warehouse collapses in South Texas.",
-      "url": "https://t.me/insiderpaper/46675",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:22:24.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 텍사스주 남부에서 창고가 붕괴되어 최소 3명이 사망하고 2명이 부상당했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21310",
-      "titleOriginal": "\"Ukraine is ready to ensure everything necessary on our part for the silence to hold. We will respond in kind if there are violations by the Russian Federation.\" - Zelenskyy said.",
-      "url": "http://patreon.com/c/WarTranslated",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:20:55.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나는 휴전이 유지될 수 있도록 우리 측에서 필요한 모든 것을 보장할 준비가 되어 있습니다. 러시아 연방이 이를 위반할 경우, 우리는 같은 방식으로 대응할 것\"이라고 젤렌스키 대통령은 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79999",
-      "titleOriginal": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:14:19.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "SpaceX, 우크라이나에서 무단 드론 사용으로 인해 Starlink 속도 저하했다고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11061",
-      "titleOriginal": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:10:04.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "테슬라, 최초의 스티어링 휠 없는 사이버캡을 개인 구매자에게 인도",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79998",
-      "titleOriginal": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-      "url": "https://nationalnewswatch.com/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv",
-      "lang": "en",
-      "publishedAt": "2026-12-23T20:49:13.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "캐나다, 러시아 드론 공격이 키이우의 외교관 주거 건물에 가해졌다고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12865",
-      "titleOriginal": "Lebanese media: Clashes between Hezbollah supporters and security forces have resumed near the Grand Serail in Beirut. https://lebanon.liveuamap.com/en/2026/23-december-20-lebanese-media-clashes-between-hezbollah-supporters",
-      "url": "https://lebanon.liveuamap.com/en/2026/23-december-20-lebanese-media-clashes-between-hezbollah-supporters",
-      "lang": "en",
-      "publishedAt": "2026-12-23T20:30:50.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "레바논 언론: 베이루트 그랑 세라일(Grand Serail) 인근에서 헤즈볼라 지지자들과 보안군 간의 충돌이 재개되었습니다. https://lebanon.liveuamap.com/en/2026/23-december-20-lebanese-media-clashes-between-hezbol",
       "translated": true
     }
   ]
