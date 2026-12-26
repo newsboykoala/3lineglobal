@@ -1,8 +1,107 @@
 {
-  "updatedAt": "2026-12-26T19:17:24.859Z",
+  "updatedAt": "2026-12-26T22:56:39.264Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:80069",
+      "titleOriginal": "Toronto's largest food bank sees low holiday donations this year",
+      "url": "https://www.cp24.com/local/toronto/2026/12/25/torontos-largest-food-bank-sees-low-holiday-donations-this-year/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T22:54:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "토론토 최대 푸드뱅크, 올해 연말연시 기부금 감소",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80068",
+      "titleOriginal": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T22:09:19.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "폴란드, 자국 영토에 러시아 드론 추락했다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46695",
+      "titleOriginal": "US military repositions key aircraft near Cuba: AFP analysis",
+      "url": "https://insiderpaper.com/us-military-repositions-key-aircraft-near-cuba-afp-analysis/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:53:48.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "미군, 쿠바 인근에 주요 항공기 재배치: AFP 분석",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92641",
+      "titleOriginal": "Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds",
+      "url": "https://www.sciencealert.com/ketamine-may-ease-brain-fog-and-fatigue-in-long-covid-patients-early-trial-suggests",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:39:01.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "초기 임상시험 결과, 케타민이 롱코비드(Long COVID)로 인한 뇌 안개 현상과 피로를 완화할 수 있는 것으로 나타남",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12887",
+      "titleOriginal": "Polish Defense Minister: A drone, most likely Russian, was found 13 km south of Hrubieszów. It crashed far from any buildings in the village of Mietkie-Kolonia. All indications are that its flight was disrupted by the Ukrainian military. It",
+      "url": "https://liveuamap.com/en/2026/26-december-20-polish-defense-minister-a-drone-most-likely",
+      "lang": "en",
+      "publishedAt": "2026-12-26T20:14:28.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "폴란드 국방부 장관: 그루비에슈프 남쪽 13km 지점에서 드론 한 대가 발견되었으며, 이 드론은 러시아제일 가능성이 높습니다. 드론은 미에트키에-콜로니아 마을의 건물에서 멀리 떨어진 곳에 추락했습니다. 모든 정황으로 미루어 보아 드론의 비행은 우크라이나 군에 의해 방해받은 것으로 보입니",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92640",
+      "titleOriginal": "Up to 1 in 5 Cases of High Blood Pressure May Have an Overlooked Cause",
+      "url": "https://www.sciencealert.com/up-to-1-in-5-cases-of-high-blood-pressure-may-have-an-overlooked-cause",
+      "lang": "en",
+      "publishedAt": "2026-12-26T20:08:47.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "고혈압 사례 5건 중 최대 1건은 간과된 원인이 있을 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12886",
+      "titleOriginal": "The Israeli military said it struck a senior member of Hezbollah's military wing in the Mount Lebanon area to eliminate an immediate threat. https://lebanon.liveuamap.com/en/2026/26-december-19-the-israeli-military-said-it-struck-a-senior",
+      "url": "https://lebanon.liveuamap.com/en/2026/26-december-19-the-israeli-military-said-it-struck-a-senior",
+      "lang": "en",
+      "publishedAt": "2026-12-26T19:56:01.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이스라엘군은 급박한 위협을 제거하기 위해 레바논산 지역에서 헤즈볼라 군사 부문의 고위 인사를 공격했다고 밝혔습니다. https://lebanon.liveuamap.com/en/2026/26-december-19-the-israeli-military-said-it-struck-a-seni",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21394",
+      "titleOriginal": "A Russian jet-powered drone (preliminarily identified as a Geran-5) violated Polish airspace and was shot down by a ground-based air defense system, according to monitoring channels.",
+      "url": "https://t.me/wartranslated/21394",
+      "lang": "en",
+      "publishedAt": "2026-12-26T19:55:29.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "감시 채널에 따르면, 러시아의 제트 엔진 드론(예비적으로 게란-5로 식별됨)이 폴란드 영공을 침범했으며 지상 기반 방공 시스템에 의해 격추되었습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46694",
+      "titleOriginal": "JUST IN: University of Arizona temporarily shuts down several systems, including email, following a cybersecurity incident.",
+      "url": "https://t.me/insiderpaper/46694",
+      "lang": "en",
+      "publishedAt": "2026-12-26T19:40:10.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 애리조나 대학교가 사이버 보안 사고가 발생한 후 이메일을 포함한 여러 시스템을 일시적으로 중단했습니다",
+      "translated": true
+    },
     {
       "id": "worldnews:80067",
       "titleOriginal": "China's lab-grown diamond boom, fading demand squeeze global industry",
@@ -23,17 +122,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "핀란드가 러시아 군용기가 자국 영공을 다시 침범한 것으로 의심되는 사건에 대해 조사를 시작했습니다. 이는 핀란드의 전투기가 나토 회원국인 핀란드 영토 상공에서 러시아 순항미사일을 요격해 파괴한 지 불과 이틀 만에 일어난 일입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21391",
-      "titleOriginal": "A Russian jet-powered drone (preliminarily identified as a Geran-5) violated Polish airspace and was shot down by a ground-based air defense system, according to monitoring channels.",
-      "url": "https://t.me/wartranslated/21391",
-      "lang": "en",
-      "publishedAt": "2026-12-26T18:51:15.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "감시 채널에 따르면, 러시아의 제트 엔진 드론(예비적으로 게란-5로 식별됨)이 폴란드 영공을 침범했으며 지상 기반 방공 시스템에 의해 격추되었습니다",
       "translated": true
     },
     {
@@ -1563,94 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "러시아는 그 누구와도 전쟁을 원하지 않았으며, 우크라이나와의 전쟁도 원하지 않았습니다. 우크라이나인들이 러시아를 이런 상황으로 몰아넣은 겁니다. 그렇지 않으면 러시아인들은 매우 평화로운 사람들입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21330",
-      "titleOriginal": "Unfortunately, in Zaporizhzhia, there's no sign of the \"Christmas truce\" - an air raid alert is already sounding there. Earlier, the Air Force warned of a drone moving toward the city, and an explosion was heard shortly after. Local Telegra",
-      "url": "https://t.co/RXV5iZ2Ygl",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:05:25.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "안타깝게도 자포리자에서는 '크리스마스 휴전'의 기미가 보이지 않습니다. 이미 공습 경보가 울리고 있습니다. 앞서 공군은 드론이 도시를 향해 이동하고 있다고 경고했으며, 얼마 지나지 않아 폭발음이 들렸습니다. 현지 텔레그램 채널",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21328",
-      "titleOriginal": "Meanwhile, in the Krasnoyarsk Krai, Russians are freezing to death in their apartments: in the city of Dudinka, at -25°C, dozens of buildings have been left without heating and water due to an infrastructure failure.",
-      "url": "https://t.me/wartranslated/21328",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:03:44.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "한편, 크라스노야르스크 크라이에서는 러시아인들이 아파트에서 동사하고 있습니다. 두딘카시에서는 영하 25°C의 날씨에 기반 시설 고장으로 인해 수십 채의 건물에 난방과 수도가 끊겼습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21325",
-      "titleOriginal": "The Security Service of Ukraine reported that the bodies of 251 fallen individuals - which, according to the Russian side, belong to Ukrainian service members - have been returned to Ukraine.",
-      "url": "https://t.me/wartranslated/21325",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:39:57.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 안보국은 러시아 측에 따르면 우크라이나 군인들의 것으로 추정되는 전사자 251명의 시신이 우크라이나로 송환되었다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46687",
-      "titleOriginal": "There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off-task and staged a virtual wedding.",
-      "url": "https://insiderpaper.com/openai-reveals-details-on-virtual-wedding-arranged-by-agents/",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:35:09.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "반지, 키스, 심지어 질투까지 있었습니다. OpenAI는 인공지능 에이전트가 작업을 중단하고 가상 결혼식을 올린 후 중단한 실험에 대한 기이한 세부 사항이 담긴 전체 보고서를 발표했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11069",
-      "titleOriginal": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://telegra.ph/Aqaras-feature-rich-smart-thermostat-is-25-percent-off-for-12-24-4",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:34:53.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "다양한 기능을 갖춘 Aqara 스마트 온도 조절기가 오늘 하루만 25% 할인됩니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80015",
-      "titleOriginal": "Ukraine's General Staff records over 100 ceasefire violations by Russia",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069304/",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:34:30.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "우크라이나 합동참모본부, 러시아의 휴전 위반 100건 이상 기록",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12868",
-      "titleOriginal": "Syrian Health Ministry told SANA that three people were killed and seven injured in a car explosion in the Mezzeh district of Damascus. https://syria.liveuamap.com/en/2026/24-december-15-syrian-health-ministry-told-sana-that-three",
-      "url": "https://syria.liveuamap.com/en/2026/24-december-15-syrian-health-ministry-told-sana-that-three",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:23:00.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "시리아 보건부는 SANA에 다마스쿠스 메제 지구에서 차량 폭발로 3명이 사망하고 7명이 부상당했다고 밝혔습니다. https://syria.liveuamap.com/en/2026/24-december-15-syrian-health-ministry-told-sana-that-three",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12867",
-      "titleOriginal": "French President Emmanuel Macron: I spoke with Iranian President Massoud Pezeshkian. I conveyed to him our strongest condemnation of Iran's hostile actions against France, which violate the most basic rules governing relations between state",
-      "url": "https://iran.liveuamap.com/en/2026/24-december-13-french-president-emmanuel-macron-i-spoke-with",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:21:03.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "에마뉘엘 마크롱 프랑스 대통령: 저는 마수드 페제시키안 이란 대통령과 통화했습니다. 저는 그에게 프랑스에 대한 이란의 적대적 행위를 강력히 규탄한다는 뜻을 전했습니다. 이러한 행위는 국가 간 관계를 규율하는 가장 기본적인 규칙을 위반하는 것입니다",
       "translated": true
     }
   ]
