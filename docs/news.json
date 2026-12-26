@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-25T21:26:43.249Z",
+  "updatedAt": "2026-12-26T01:30:10.285Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:80050",
+      "titleOriginal": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T00:54:26.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아, 크리스마스 휴전 종료 직후 키이우에 탄도미사일 발사",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80049",
+      "titleOriginal": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+      "lang": "en",
+      "publishedAt": "2026-12-26T00:39:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "핀란드, 격추한 물체가 '높은 확률로' 러시아 순항미사일이라고 밝히고 새로운 영공 침범을 보고",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80048",
+      "titleOriginal": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
+      "lang": "en",
+      "publishedAt": "2026-12-25T22:49:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "카니 총리는 러시아 순항 미사일이 핀란드 영공을 침범했을 가능성이 '매우 높다'고 말하며 이를 비난했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80047",
+      "titleOriginal": "Russia Carries Out 38 Attacks Despite Christmas Truce, General Staff Says",
+      "url": "https://www.kyivpost.com/post/93988",
+      "lang": "en",
+      "publishedAt": "2026-12-25T22:39:22.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아, 크리스마스 휴전에도 불구하고 38차례 공격을 감행했다고 총참모부가 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80046",
+      "titleOriginal": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
+      "url": "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507",
+      "lang": "en",
+      "publishedAt": "2026-12-25T21:59:34.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아 군용기, 핀란드 영공 침범 의심",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21360",
+      "titleOriginal": "The Christmas ceasefire between Russia and Ukraine has ended. Both sides have carried out mutual UAV launches.",
+      "url": "https://t.me/wartranslated/21360",
+      "lang": "en",
+      "publishedAt": "2026-12-25T21:33:59.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아와 우크라이나 간의 성탄절 휴전이 종료되었습니다. 양측은 서로 무인기(UAV)를 발사했습니다",
+      "translated": true
+    },
     {
       "id": "sciencealert:92632",
       "titleOriginal": "Earth's Seasons Are Strangely Out of Sync, Scientists Detect From Space",
@@ -1585,72 +1651,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "레바논 언론: 베이루트 그랑 세라일(Grand Serail) 인근에서 헤즈볼라 지지자들과 보안군 간의 충돌이 재개되었습니다. https://lebanon.liveuamap.com/en/2026/23-december-20-lebanese-media-clashes-between-hezbol",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92616",
-      "titleOriginal": "One Type of Sitting Is Linked to a Lower Risk of Dementia, Study Finds",
-      "url": "https://www.sciencealert.com/one-type-of-sitting-is-linked-to-a-lower-risk-of-dementia-study-finds",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:22:59.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "연구에 따르면 한 가지 유형의 앉는 자세가 치매 위험 감소와 관련이 있는 것으로 나타났습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79997",
-      "titleOriginal": "Finland shoots down unmanned object — described as a drone or missile — flying in its airspace",
-      "url": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:04:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "핀란드, 자국 영공을 비행하는 무인체(드론 또는 미사일로 추정)를 격추",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11060",
-      "titleOriginal": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://telegra.ph/The-Kobo-Libra-Colour-is-a-great-Kindle-alternative-thats-12-23-2",
-      "lang": "en",
-      "publishedAt": "2026-12-23T18:50:13.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Kobo Libra Colour는 오늘 30달러 할인되는 훌륭한 Kindle 대안입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21309",
-      "titleOriginal": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a missile strike. One of the Shahed drones hit a building right in the city center.",
-      "url": "https://t.me/wartranslated/21309",
-      "lang": "en",
-      "publishedAt": "2026-12-23T18:39:38.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "휴전이 아직 발효되지 않은 가운데, 러시아군은 수도에 거의 지옥과 같은 상황을 불러일으켰습니다. 미사일 공격으로 다리 한 곳에서 수십 대의 차량이 불에 탔습니다. 샤헤드 드론 한 대가 도심 한복판의 한 건물을 공격했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21307",
-      "titleOriginal": "F/A-18 Hornet fighter jets in Finland reportedly shot down an unidentified UAV that violated the country's airspace. Radar systems detected the drone as it crossed Finland's eastern border, after which the fighters intercepted it near the t",
-      "url": "https://yle.fi/a/74-20263893",
-      "lang": "en",
-      "publishedAt": "2026-12-23T18:08:05.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "핀란드의 F/A-18 호넷 전투기가 핀란드 영공을 침범한 미확인 무인기를 격추한 것으로 알려졌습니다. 레이더 시스템이 핀란드의 동부 국경을 넘어오는 드론을 감지했고, 이후 전투기가 t 근처에서 드론을 요격했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:79996",
-      "titleOriginal": "Anand confirms Russian drone strike hit Canadian diplomatic housing in Kyiv",
-      "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:39:19.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "아난드 장관, 러시아 드론 공격이 키이우의 캐나다 외교관 주거지를 강타했다고 확인",
       "translated": true
     }
   ]
