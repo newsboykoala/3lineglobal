@@ -1,8 +1,173 @@
 {
-  "updatedAt": "2026-12-27T16:28:49.249Z",
+  "updatedAt": "2026-12-27T20:56:06.232Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "disclosetv:22470",
+      "titleOriginal": "NOW - Trump: \"We have a chance to free Cuba.\"",
+      "url": "https://t.me/disclosetv/22470",
+      "lang": "en",
+      "publishedAt": "2026-12-27T20:43:47.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "지금 - 트럼프: \"우리는 쿠바를 해방시킬 기회를 얻었습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21416",
+      "titleOriginal": "A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia.",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-27T20:31:41.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "현재 크림반도와 러시아 남부에 대규모 드론 및 미사일 공격이 진행되고 있으며, 크림반도 다리도 공격 대상에 포함되어 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80090",
+      "titleOriginal": "Russian drone that crashed in Poland was armed with a warhead",
+      "url": "https://tvpworld.com/97237169/crashed-russian-drone-in-poland-was-very-likely-a-geran-5-with-a-warhead",
+      "lang": "en",
+      "publishedAt": "2026-12-27T20:09:25.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "폴란드에 추락한 러시아 드론, 탄두 장착",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12908",
+      "titleOriginal": "Sudanese Defense Minister: Our border came under attack by 5,000 fighters and 500 combat vehicles from deep inside Ethiopian territory. https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
+      "url": "https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:41:32.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "수단 국방장관: 에티오피아 영토 깊숙한 곳에서 5,000명의 전투원과 500대의 전투 차량이 우리 국경을 공격했습니다. https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21415",
+      "titleOriginal": "The moment a Russian Geran-5 jet-powered drone crashed in Poland.",
+      "url": "https://www.rmf24.pl/regiony/lublin/news-gieran-5-spadl-kolo-hrubieszowa-byl-wyposazony-w-glowice-boj,nIdn,1031853",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:29:54.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "러시아의 제란-5 제트 엔진 드론이 폴란드에 추락한 순간",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12907",
+      "titleOriginal": "Russian Defense Minister Andrei Belousov congratulated Lieutenant General Saddam Haftar on his appointment as Commander-in-Chief of the Libyan National Army. https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei",
+      "url": "https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei-belousov-congratulated",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:06:28.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "러시아의 안드레이 벨로우소프 국방부 장관이 사담 하프타르 중장을 리비아 국민군의 총사령관으로 임명된 것을 축하했습니다. https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80089",
+      "titleOriginal": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
+      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/?-v11=",
+      "lang": "en",
+      "publishedAt": "2026-12-27T18:29:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "젤렌스키 대통령, 우크라이나가 처음으로 자국산 미사일만으로 러시아 공장 공격했다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80088",
+      "titleOriginal": "Spain Arrests NGO Leaders for Allegedly Financing Hamas",
+      "url": "https://www.moroccoworldnews.com/2026/12/352735/spain-arrests-ngo-leaders-for-allegedly-financing-hamas/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T18:19:28.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "스페인, 하마스 자금 지원 혐의로 NGO 지도자 체포",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21412",
+      "titleOriginal": "The Elektrodetal plant in Karachev, Bryansk Oblast, was attacked overnight, reportedly with Neptune missiles and at least two FP-7 ballistic missiles.",
+      "url": "https://t.me/wartranslated/21412",
+      "lang": "en",
+      "publishedAt": "2026-12-27T18:17:09.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "브랸스크주 카라체프에 위치한 엘렉트로데탈 공장이 밤새 공격을 받았으며, 네프튠 미사일과 FP-7 탄도미사일 최소 2발이 사용된 것으로 알려졌다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12906",
+      "titleOriginal": "A drone crashed near Erbil without exploding before reaching one of the Khabat Organization of Iranian Kurdistan's civilian camps, Bakhtiyar Azizi, a senior member of the Kurdish opposition group, told Rudaw English on Sunday. He added that",
+      "url": "https://iraq.liveuamap.com/en/2026/27-december-17-a-drone-crashed-near-erbil-without-exploding",
+      "lang": "en",
+      "publishedAt": "2026-12-27T18:06:37.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이란 쿠르디스탄의 카밧 조직이 운영하는 민간인 캠프 중 한 곳에 도달하기 전에 폭발하지 않고 에르빌 인근에 추락한 드론이 있다고 쿠르드족 반정부 단체의 고위 인사인 바흐티야르 아지지가 지난 10일 루다우 잉글리시(Rudaw English)에 밝혔다. 그는 다음과 같이 덧붙였다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80087",
+      "titleOriginal": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+      "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:59:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아의 공습으로 우크라이나에서 10명 사망, 폴란드와 몰도바는 드론 침입 신고",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21411",
+      "titleOriginal": "Slovak Prime Minister Robert Fico has landed in Moscow for talks with Putin.",
+      "url": "https://t.me/wartranslated/21411",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:11:18.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "슬로바키아의 로베르트 피초 총리가 푸틴 대통령과의 회담을 위해 모스크바에 도착했다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92647",
+      "titleOriginal": "Scientists Figured Out How Much Alcohol You're Going to Drink This Holiday Season",
+      "url": "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas",
+      "lang": "en",
+      "publishedAt": "2026-12-27T16:44:42.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 이번 연말연시에 여러분이 마실 술의 양을 알아냈습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12905",
+      "titleOriginal": "Joint statement by Saudi Arabia, Qatar, Egypt, Kuwait, Pakistan, and Turkey: We express our deep concern over recent developments along Sudan's eastern border. https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-saudi-arab",
+      "url": "https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-saudi-arabia-qatar-egypt",
+      "lang": "en",
+      "publishedAt": "2026-12-27T16:30:39.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "사우디아라비아, 카타르, 이집트, 쿠웨이트, 파키스탄, 튀르키예의 공동 성명: 우리는 수단의 동부 국경을 따라 최근 발생한 사태에 대해 깊은 우려를 표명합니다. https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80086",
+      "titleOriginal": "Iran says it will continue nuclear activities 'stronger than before'",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T16:29:10.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "이란, \"이전보다 더 강력하게\" 핵 활동을 계속하겠다고 밝혀",
+      "translated": true
+    },
     {
       "id": "wartranslated:21407",
       "titleOriginal": "Oko Gora says attacks on objects in Russia rose 55% in 2026 compared to 2025. The average range was 644 km and the maximum 2,804 km. At least one object was attacked on 261 days of the year, and the longest unbroken streak lasted 27 days.",
@@ -111,17 +276,6 @@
       "source": "The Verge",
       "region": "테크",
       "title": "최신 Yoto Mini는 아이가 가장 좋아하는 (그리고 유일한) 기기입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21403",
-      "titleOriginal": "The Elektrodetal plant in Karachev, Bryansk Oblast, was attacked overnight, reportedly with Neptune missiles and at least two FP-7 ballistic missiles.",
-      "url": "https://t.me/wartranslated/21403",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:56:06.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "브랸스크주 카라체프에 위치한 엘렉트로데탈 공장이 밤새 공격을 받았으며, 네프튠 미사일과 FP-7 탄도미사일 최소 2발이 사용된 것으로 알려졌습니다",
       "translated": true
     },
     {
@@ -342,17 +496,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "파이어포인트(Fire Point)의 공동 창립자인 데니스 슈틸레르만(Denys Shtilerman)은 노보로시스크 항에서 러시아 프리깃함이 피격당했다고 주장합니다. 러시아 측은 오늘 아침 항구 근처에서 방공 활동이 있었다고 밝혔습니다. 확인을 기다리고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21396",
-      "titleOriginal": "The moment a Russian Geran-5 jet-powered drone crashed in Poland.",
-      "url": "https://t.me/wartranslated/21396",
-      "lang": "en",
-      "publishedAt": "2026-12-27T09:27:34.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아의 제트 엔진 드론 '게란-5'가 폴란드에 추락한 순간",
       "translated": true
     },
     {
@@ -1508,149 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "퀘벡주가 시유지에 성탄절 트리는 허용하면서 유대교의 메노라(촛대)는 금지한 데 대해 유대인 단체들이 우려를 표명했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80042",
-      "titleOriginal": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069440/",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:59:25.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "핀란드 공군 사령관: 미사일이 무기고를 향해 날아왔기 때문에 격추했다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80041",
-      "titleOriginal": "Finland says ‘highly likely’ it downed Russian cruise missile",
-      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-says-highly-likely-it-downed-russian-cruise-missile/",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:49:12.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "핀란드, 러시아 순항미사일 격추 '매우 가능성 높음",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21356",
-      "titleOriginal": "US Secretary of State Marco Rubio says the US has spent a lot of time getting Ukraine and Russia to the negotiating table, but neither side is ready to make concessions, Russia most of all.",
-      "url": "https://t.me/wartranslated/21356",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:32:04.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "마르코 루비오 미국 국무장관은 미국이 우크라이나와 러시아를 협상 테이블에 앉히기 위해 많은 시간을 들였지만, 어느 쪽도 양보할 준비가 되어 있지 않으며, 특히 러시아가 가장 그렇지 않다고 말했습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15911",
-      "titleOriginal": "An Israeli police officer throws a stun grenade toward right-wing protesters. The grenade rolled beneath a pregnant woman’s vehicle before detonating, injuring her hand.",
-      "url": "https://t.me/trtworld/15911",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:25:21.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "이스라엘 경찰관이 우파 시위대를 향해 섬광탄을 던지고 있습니다. 수류탄이 폭발하기 전에 임산부의 차량 아래로 굴러가 그녀의 손을 다치게 했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80040",
-      "titleOriginal": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:04:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "중국, 트럼프 대통령이 군사 행동을 고려하는 가운데 미국에 쿠바에 대한 '무력 위협 중단' 촉구",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21355",
-      "titleOriginal": "Kremlin spokesman Dmitry Peskov says only three temporary segments of the ceasefire are agreed for now, when asked if it will go on once the Christmas and New Year holidays end. Putin said yesterday that no concrete proposals for anything b",
-      "url": "https://t.me/wartranslated/21355",
-      "lang": "en",
-      "publishedAt": "2026-12-25T16:44:04.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "크렘린궁 대변인 드미트리 페스코프는 크리스마스와 새해 연휴가 끝난 후에도 휴전이 계속될지 묻는 질문에 대해, 현재로서는 휴전의 3개 임시 구간에 대해서만 합의가 이루어졌다고 답했습니다. 푸틴 대통령은 어제 어떤 것에 대한 구체적인 제안도 없다고 말했다",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22468",
-      "titleOriginal": "Merry Christmas.",
-      "url": "https://t.me/disclosetv/22468",
-      "lang": "en",
-      "publishedAt": "2026-12-25T16:39:05.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "메리 크리스마스",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92629",
-      "titleOriginal": "Ancient Builders Mixed Blood Into Their Mortar. Now We're Learning Why.",
-      "url": "https://www.sciencealert.com/ancient-builders-mixed-blood-into-their-mortar-now-were-learning-why",
-      "lang": "en",
-      "publishedAt": "2026-12-25T15:56:32.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "고대 건축가들은 모르타르에 피를 섞었습니다. 이제 그 이유를 알아가고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80039",
-      "titleOriginal": "Trump Pledges More Patriot Missiles for Ukraine Via NATO After Heavy Russian Pre-Christmas Attacks",
-      "url": "https://united24media.com/war-in-ukraine/trump-pledges-more-patriot-missiles-for-ukraine-via-nato-after-heavy-russian-pre-christmas-attacks-25564",
-      "lang": "en",
-      "publishedAt": "2026-12-25T15:04:23.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프, 성탄절 전 러시아의 대규모 공격 후 나토를 통해 우크라이나에 더 많은 패트리엇 미사일 지원 약속",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80038",
-      "titleOriginal": "Russia’s Battered Crimean Bridge Reopens to Cars—But Using Railway Tracks",
-      "url": "https://united24media.com/war-in-ukraine/russias-battered-crimean-bridge-reopens-to-cars-but-using-railway-tracks-25558",
-      "lang": "en",
-      "publishedAt": "2026-12-25T14:54:25.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아의 파손된 크림 대교, 차량 통행 재개—하지만 철도 선로를 이용",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21353",
-      "titleOriginal": "Oko Gora analysts say the average range of hits on targets in Russia grew 25% to 644 km from the Ukrainian border or the line of contact in 2026, compared to 516 km in 2025. The maximum range reached 2,806 km against 1,988 km a year earlier",
-      "url": "https://t.me/wartranslated/21353",
-      "lang": "en",
-      "publishedAt": "2026-12-25T14:38:38.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오코 고라(Oko Gora) 분석가들에 따르면, 2026년 러시아 내 목표물에 대한 평균 타격 거리는 우크라이나 국경 또는 접촉선으로부터 644km로 2025년의 516km에 비해 25% 증가했습니다. 최대 사거리는 1년 전 1,988km에서 2,806km로 늘어났습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80037",
-      "titleOriginal": "Iran designates Australia’s navy a terrorist organization",
-      "url": "https://www.iranintl.com/en/202612254079",
-      "lang": "en",
-      "publishedAt": "2026-12-25T13:44:17.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "이란, 호주 해군을 테러 조직으로 지정",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21351",
-      "titleOriginal": "Finnish President Alexander Stubb says the object shot down in Finnish airspace on December 23 is presumably a Russian cruise missile launched from an aircraft, Reuters reports. He also says there are \"currently no grounds to believe this w",
-      "url": "https://t.me/wartranslated/21351",
-      "lang": "en",
-      "publishedAt": "2026-12-25T13:35:28.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "로이터 통신에 따르면, 알렉산더 스투브 핀란드 대통령은 12월 23일 핀란드 영공에서 격추된 물체가 항공기에서 발사된 러시아 순항 미사일일 것으로 추정된다고 밝혔습니다. 그는 또한 \"현재 이것이 의도된 것이라고 믿을 근거가 없다\"고 말합니다",
       "translated": true
     }
   ]
