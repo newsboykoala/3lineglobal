@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-26T22:56:39.264Z",
+  "updatedAt": "2026-12-27T02:21:58.405Z",
   "count": 150,
-  "translatedCount": 150,
+  "translatedCount": 144,
   "items": [
+    {
+      "id": "sciencealert:92642",
+      "titleOriginal": "Common Blood Pressure Drug Boosts Lifespan, Slows Aging in Animals",
+      "url": "https://www.sciencealert.com/common-blood-pressure-drug-boosts-lifespan-slows-aging-in-animals",
+      "lang": "en",
+      "publishedAt": "2026-12-27T02:09:36.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "Common Blood Pressure Drug Boosts Lifespan, Slows Aging in Animals",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80074",
+      "titleOriginal": "Russia hacked GPS of 2,000 British flights",
+      "url": "https://uk.news.yahoo.com/russia-hacked-gps-2-000-200000318.html",
+      "lang": "en",
+      "publishedAt": "2026-12-27T01:54:09.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Russia hacked GPS of 2,000 British flights",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80073",
+      "titleOriginal": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "lang": "en",
+      "publishedAt": "2026-12-27T00:54:16.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80072",
+      "titleOriginal": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions",
+      "url": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T00:24:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80071",
+      "titleOriginal": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+      "url": "https://www.newsday.com/news/nation/cuba-diesel-seize-dominican-republic-p18402",
+      "lang": "en",
+      "publishedAt": "2026-12-27T00:09:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80070",
+      "titleOriginal": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655",
+      "lang": "en",
+      "publishedAt": "2026-12-26T23:24:20.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+      "translated": false
+    },
     {
       "id": "worldnews:80069",
       "titleOriginal": "Toronto's largest food bank sees low holiday donations this year",
@@ -1585,72 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "이들은 기계화 공격으로 말라 토크마치카를 점령하려다 또다시 실패한 바로 그 러시아군입니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21333",
-      "titleOriginal": "Bloomberg reports that North Korea has nearly halted weapons supplies to Russia. According to the UK-based Open Source Centre, only five maritime shipments of weaponry from the DPRK to the Russian Federation have been recorded this year, co",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:48:54.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "블룸버그는 북한이 러시아에 대한 무기 공급을 거의 중단했다고 보도했습니다. 영국에 본사를 둔 오픈 소스 센터(Open Source Centre)에 따르면, 올해 북한에서 러시아 연방으로 이뤄진 해상 무기 수송은 5건에 불과한 것으로 기록되었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21332",
-      "titleOriginal": "The old man, who has been a so-called president for over 20 years, is talking about his concerns that Ukraine might have an illegitimate government and that treaties could therefore be invalid. He is definitely not the one to talk about thi",
-      "url": "https://t.me/wartranslated/21332",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:48:22.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "20년 넘게 소위 대통령으로 재임해 온 이 노인은 우크라이나가 불법 정부를 가질 수 있고 따라서 조약이 무효가 될 수 있다는 우려를 표명하고 있습니다. 그는 분명히 이 문제에 대해 말할 자격이 없습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46688",
-      "titleOriginal": "BREAKING - Putin says Christmas truce with Ukraine 'being observed by both sides'",
-      "url": "https://insiderpaper.com/putin-says-christmas-truce-with-ukraine-being-observed-by-both-sides/",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:28:06.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 푸틴 대통령, 우크라이나와의 크리스마스 휴전이 '양측 모두에 의해 준수되고 있다'고 밝힘",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15906",
-      "titleOriginal": "At least three people were killed and seven others injured in an explosion in the Mezzeh district of the Syrian capital, Damascus, according to Syria’s Ministry of Health.",
-      "url": "https://t.me/trtworld/15906",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:25:18.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "시리아 보건부에 따르면 시리아 수도 다마스쿠스의 메제 지구에서 발생한 폭발로 최소 3명이 사망하고 7명이 부상당했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80016",
-      "titleOriginal": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "url": "https://apnews.com/article/pakistan-funeral-bombing-northwest-85b9b651ac246fdf24edbb4fc076f188",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:24:04.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "자살 폭탄 테러로 파키스탄 북서부 장례식에서 27명이 사망하고 약 20명이 부상을 입었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21331",
-      "titleOriginal": "Russia never wanted war with anyone at all, nor did it want war with Ukraine. The Ukrainians forced them into all of this. Otherwise, Russians are very peaceful people.",
-      "url": "https://t.me/wartranslated/21331",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:08:47.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아는 그 누구와도 전쟁을 원하지 않았으며, 우크라이나와의 전쟁도 원하지 않았습니다. 우크라이나인들이 러시아를 이런 상황으로 몰아넣은 겁니다. 그렇지 않으면 러시아인들은 매우 평화로운 사람들입니다",
       "translated": true
     }
   ]
