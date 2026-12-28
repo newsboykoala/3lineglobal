@@ -1,8 +1,96 @@
 {
-  "updatedAt": "2026-12-27T20:56:06.232Z",
+  "updatedAt": "2026-12-28T00:41:39.956Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "worldnews:80093",
+      "titleOriginal": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship",
+      "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:59:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "네타냐후 총리가 아이젠코트 참모총장이 이란식 독재를 계획하고 있다고 집회에서 밝히면서 3주째 시위가 이어지고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92648",
+      "titleOriginal": "A Superstition Saw Births in Japan Plummet in 1966 – With a Strange Impact Decades Later",
+      "url": "https://www.sciencealert.com/a-superstition-saw-births-in-japan-plummet-in-1966-with-a-strange-impact-decades-later",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:47:13.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "1966년 일본에서 미신으로 인해 출생률이 급감했습니다. 수십 년 후에는 이상한 영향이 나타났습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80092",
+      "titleOriginal": "Cuban President Díaz-Canel warns Cuba will not surrender in the face of threat of aggression",
+      "url": "https://sonorapresente.com/en/2026/12/diaz-canel-warns-cuba-will-not-surrender-in-the-face-of-threat-of-aggression/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:44:27.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "쿠바의 디아스-카넬 대통령, 침략 위협에 굴복하지 않겠다고 경고",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22472",
+      "titleOriginal": "NEW - Germany's climate and energy policy is jeopardizing the country's prosperity, a new study shows.",
+      "url": "https://www.disclose.tv/id/lfe9doiduv/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:21:54.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 새로운 연구에 따르면 독일의 기후 및 에너지 정책이 국가의 번영을 위태롭게 하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80091",
+      "titleOriginal": "Russia Renews Nationwide Attacks After Christmas Ceasefire, Killing Civilians, Including Pregnant Woman",
+      "url": "https://united24media.com/war-in-ukraine/russia-renews-nationwide-attacks-after-christmas-ceasefire-killing-civilians-including-pregnant-woman-25596",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:09:23.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "러시아, 성탄절 휴전 후 전국적인 공격 재개, 임산부 등 민간인 사망",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22471",
+      "titleOriginal": "NEW - Trump says he won’t sign the bill restricting AI chip sales to China but will \"allow this misguided Legislation to move forward.\"",
+      "url": "https://www.disclose.tv/id/ppn89oijqw/",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:07:32.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 트럼프 전 대통령은 AI 칩 판매를 중국에 제한하는 법안에 서명하지는 않겠지만 \"이 잘못된 법안이 통과되도록 허용\"할 것이라고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21417",
+      "titleOriginal": "Preliminary reports say missiles struck the aviation plant in Smolensk, which works for Russia’s defense industry.",
+      "url": "https://t.me/wartranslated/21417",
+      "lang": "en",
+      "publishedAt": "2026-12-27T21:35:31.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "예비 보고서에 따르면, 미사일이 러시아 방위 산업을 위해 가동되는 스몰렌스크의 항공기 공장을 강타했다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46700",
+      "titleOriginal": "BREAKING: President Trump says \"we have a chance to free Cuba\" – Fox",
+      "url": "https://t.me/insiderpaper/46700",
+      "lang": "en",
+      "publishedAt": "2026-12-27T21:08:34.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 트럼프 대통령이 \"우리는 쿠바를 해방시킬 기회가 있다\"고 말했습니다 – 폭스뉴스",
+      "translated": true
+    },
     {
       "id": "disclosetv:22470",
       "titleOriginal": "NOW - Trump: \"We have a chance to free Cuba.\"",
@@ -1563,94 +1651,6 @@
       "source": "War Translated",
       "region": "분쟁",
       "title": "핀란드의 티모 헤라넨(Timo Herranen) 소장은 핀란드로 날아온 러시아 Kh-101 순항미사일이 격추되기 전 하파예르비(Haapajärvi) 무기 저장고를 향해 날아가고 있었다고 말했으며, OSINT 계정들도 이를 보도했습니다. 핀란드의 F/A-18 전투기가 약 30km 전방에서",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12872",
-      "titleOriginal": "Media outlets affiliated with the Houthi Ansar Allah movement report airstrikes on the Yemeni capital, Sanaa. https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houthi-ansar",
-      "url": "https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houthi-ansar",
-      "lang": "en",
-      "publishedAt": "2026-12-25T20:20:30.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "후티 반군 안사르 알라(Ansar Allah) 운동과 연계된 언론 매체들이 예멘 수도 사나에 대한 공습을 보도하고 있습니다. https://yemen.liveuamap.com/en/2026/25-december-20-media-outlets-affiliated-with-the-houth",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12871",
-      "titleOriginal": "Egypt has condemned the Rapid Support Forces' (RSF) incursion into eastern Sudan from Ethiopia as a \"flagrant violation\" of Sudanese sovereignty, backing urgent talks at the African Union, Arab League, and UN Security Council ahead of an em",
-      "url": "https://sudan.liveuamap.com/en/2026/25-december-19-egypt-has-condemned-the-rapid-support-forces",
-      "lang": "en",
-      "publishedAt": "2026-12-25T20:17:17.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "이집트는 에티오피아에서 수단 동부로 침입한 신속대응군(RSF)을 수단 주권에 대한 \"명백한 침해\"라고 비난하며, 긴급 회담이 예정된 아프리카연합(AU), 아랍연맹(AL), 유엔 안전보장이사회(UNSC)에서",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21358",
-      "titleOriginal": "Ukrainian troops delivered 500 kg of Christmas gifts by drone to residents of occupied Oleshky, according to the 34th Marine Brigade «Borysfen.»",
-      "url": "http://patreon.com/c/WarTranslated",
-      "lang": "en",
-      "publishedAt": "2026-12-25T20:16:54.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "보리스펜 제34해병여단에 따르면, 우크라이나군은 드론을 통해 점령된 올레시키 주민들에게 500kg의 크리스마스 선물을 전달했습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12870",
-      "titleOriginal": "Situation in Gallabat: The Sudanese Armed Forces (SAF) announced a few hours ago that they had repelled the Rapid Support Forces (RSF) and released footage of several drone strikes in the area. In a statement issued three hours ago, the RSF",
-      "url": "https://sudan.liveuamap.com/en/2026/25-december-19-situation-in-gallabat-the-sudanese-armed-forces",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:59:03.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "갈라바트 상황: 수단군은 몇 시간 전 신속대응군(RSF)을 격퇴했다고 발표하고 해당 지역에서 여러 차례 드론 공격이 이뤄진 영상을 공개했습니다. 3시간 전 발표한 성명에서 RSF는 다음과 같이 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80044",
-      "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4?utm_source=copy&amp;utm_medium=share",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:24:19.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "트럼프 대통령, 세르비아 폭발 사건 배후에 러시아의 사보타주가 있었는지 의문 제기",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21357",
-      "titleOriginal": "Ukraine has enough Russian POWs for an «all-for-all» exchange of all Ukrainian soldiers confirmed in captivity by the Red Cross, the Coordination Headquarters says.",
-      "url": "https://t.me/wartranslated/21357",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:00:11.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "우크라이나 조정본부는 우크라이나가 적십자에서 확인된 모든 우크라이나 포로 병사들을 대상으로 한 '모두를 위한' 교환을 할 수 있을 만큼 충분한 러시아 포로를 보유하고 있다고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92631",
-      "titleOriginal": "Eating Blueberries Daily For 3 Months Boosted Blood Flow in The Brain, Clinical Trial Shows",
-      "url": "https://www.sciencealert.com/eating-blueberries-daily-for-3-months-boosted-blood-flow-in-the-brain-clinical-trial-shows",
-      "lang": "en",
-      "publishedAt": "2026-12-25T18:56:47.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "임상 시험 결과, 3개월 동안 매일 블루베리를 섭취하면 뇌 혈류가 증가하는 것으로 나타났습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80043",
-      "titleOriginal": "Jewish groups concerned that Quebec barred menorahs but not Christmas trees on city property",
-      "url": "https://www.timesofisrael.com/jewish-groups-concerned-that-quebec-barred-menorahs-but-not-christmas-trees-on-city-property/",
-      "lang": "en",
-      "publishedAt": "2026-12-25T18:44:15.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "퀘벡주가 시유지에 성탄절 트리는 허용하면서 유대교의 메노라(촛대)는 금지한 데 대해 유대인 단체들이 우려를 표명했습니다",
       "translated": true
     }
   ]
