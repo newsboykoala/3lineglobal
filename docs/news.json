@@ -1,8 +1,239 @@
 {
-  "updatedAt": "2026-12-29T17:45:53.097Z",
+  "updatedAt": "2026-12-29T23:09:41.608Z",
   "count": 150,
-  "translatedCount": 60,
+  "translatedCount": 119,
   "items": [
+    {
+      "id": "theverge_news:11095",
+      "titleOriginal": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:51:01.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "메타의 AI 책임자가 인간을 '멍청하다'고 부르고 인간이 일하지 않는 AI 이후 사회를 예측했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22520",
+      "titleOriginal": "JUST IN - Israeli intelligence warned Trump that \"Iranian drones\" in Cuba allegedly posed a threat to Mar-a-Lago and the U.S. mainland — Reuters",
+      "url": "https://t.me/disclosetv/22520",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:37:15.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 이스라엘 정보기관이 트럼프 전 대통령에게 \"쿠바의 이란제 드론\"이 마라라고와 미국 본토에 위협이 된다고 경고했다고 로이터 통신이 보도했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22519",
+      "titleOriginal": "JUST IN - Internal documents show Nvidia's Jensen Huang helped Megaspeed executive Alice Huang route American AI chips to China — NYT",
+      "url": "https://t.me/disclosetv/22519",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:33:00.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 내부 문서에 따르면 엔비디아의 젠슨 황 CEO가 메가스피드의 앨리스 황(Alice Huang) 이사가 미국 AI 칩을 중국으로 유통하는 것을 도왔다고 합니다. - 뉴욕타임스",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12951",
+      "titleOriginal": "Explosions were reported in Kyiv and the Kyiv region following a ballistic missile strike involving up to six missiles. https://liveuamap.com/en/2026/29-december-22-explosions-were-reported-in-kyiv-and-the-kyiv",
+      "url": "https://liveuamap.com/en/2026/29-december-22-explosions-were-reported-in-kyiv-and-the-kyiv",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:18:16.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "최대 6발의 탄도미사일이 발사된 공격 이후 키이우와 키이우 지역에서 폭발이 발생한 것으로 보고되었습니다. https://liveuamap.com/en/2026/29-december-22-explosions-were-reported-in-kyiv-and-the-kyiv",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12950",
+      "titleOriginal": "UKMTO has received a report of an incident within the Strait of Hormuz. A verified source reports that a tanker has been struck by an unknown projectile while conducting an inbound transit. The crew are reported to be safe, and no environme",
+      "url": "https://iran.liveuamap.com/en/2026/29-december-22-ukmto-has-received-a-report-of-an-incident",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:17:43.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "영국해사무역기구(UKMTO)가 호르무즈 해협에서 발생한 사건에 대한 신고를 접수했습니다. 검증된 소식통에 따르면, 입항 중이던 유조선이 정체불명의 발사체에 피격당한 것으로 전해집니다. 승무원은 안전한 것으로 보고되었으며, 환경 피해는 없는 것으로 알려졌습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46776",
+      "titleOriginal": "BREAKING: US FAA reopens most Cuban airspace, including around Havana, to American airlines",
+      "url": "https://t.me/insiderpaper/46776",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:00:14.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 미국 연방항공청(FAA), 아바나 주변을 포함한 쿠바 영공 대부분을 미국 항공사에 재개방",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46775",
+      "titleOriginal": "BREAKING: North Korea's Kim says he has 'excellent personal relations' with Trump",
+      "url": "https://t.me/insiderpaper/46775",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:50:27.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 북한의 김정은 위원장이 트럼프 대통령과 '우수한 개인적 관계'를 맺고 있다고 말했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46774",
+      "titleOriginal": "BREAKING: Pakistan forms a national cybersecurity task force amid rising AI-powered cyberattacks targeting financial institutions worldwide, including in Pakistan, the IT Ministry says.",
+      "url": "https://t.me/insiderpaper/46774",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:43:57.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 파키스탄 정보통신부(IT Ministry)에 따르면, 파키스탄을 비롯한 전 세계 금융 기관을 대상으로 한 AI 기반 사이버 공격이 증가하는 가운데 파키스탄이 국가 사이버 보안 태스크포스를 구성했다고 합니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12949",
+      "titleOriginal": "Israeli intelligence told the Trump administration in 2025 that Iran had delivered attack drones to Cuba that could be used against targets in the U.S., including Trump's Mar-a-Lago residence in Florida, three people familiar with the matte",
+      "url": "https://caribbean.liveuamap.com/en/2026/29-december-21-israeli-intelligence-told-the-trump-administration",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:41:05.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이스라엘 정보기관은 2025년 트럼프 행정부에 이란이 플로리다주에 위치한 트럼프의 마라라고 저택을 포함한 미국 내 목표물을 공격하는 데 사용할 수 있는 공격용 드론을 쿠바에 제공했다고 밝혔다. 이 사안에 정통한 3명의 소식통이 전했다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46773",
+      "titleOriginal": "JUST IN - Rare mother-of-pearl clouds light up the sky over Oslo, Norway, creating a spectacular rainbow-colored display.",
+      "url": "https://t.me/insiderpaper/46773",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:28:24.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "방금 입고 - 노르웨이 오슬로 상공에 희귀한 진주구름이 떠서 하늘을 밝히며 장관을 이루는 무지개빛 광경을 연출했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22518",
+      "titleOriginal": "JUST IN - Far-left extremists are threatening a violent New Year's Eve in Berlin. Over 500 riot targets are marked on a map which is circulated by extremists — BILD",
+      "url": "https://t.me/disclosetv/22518",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:22:11.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 극좌파 극단주의자들이 베를린에서 폭력적인 새해 전야를 예고하고 있습니다. 극단주의자들이 배포한 지도에는 500곳 이상의 폭동 목표 지점이 표시되어 있습니다 — BILD",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46772",
+      "titleOriginal": "JUST IN - FBI is investigating a cyberattack at Google, in which a hacker stole proprietary code from two of its most advanced AI models — FT",
+      "url": "https://t.me/insiderpaper/46772",
+      "lang": "en",
+      "publishedAt": "2026-12-29T20:39:53.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "방금 입수한 소식 - FBI가 Google에서 발생한 사이버 공격을 조사하고 있습니다. 이 공격에서 해커는 Google의 가장 진보된 AI 모델 2개에서 독점 코드를 훔쳤습니다. - FT",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15927",
+      "titleOriginal": "Discussions grew heated during an emergency UN Security Council meeting on Cuba in New York on Tuesday, as US Ambassador Mike Waltz clashed with his Cuban counterpart.",
+      "url": "https://t.me/trtworld/15927",
+      "lang": "en",
+      "publishedAt": "2026-12-29T20:12:12.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "화요일 뉴욕에서 열린 유엔 안전보장이사회의 쿠바 관련 긴급 회의에서 미국 마이크 월츠 대사가 쿠바 대사와 충돌하면서 논의가 격화되었습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12948",
+      "titleOriginal": "The U.S. has narrowed its no-fly zone for American aircraft over Cuba to Guantánamo Bay and surrounding areas for the next 24 hours, citing ongoing military activity and a continued significant U.S. Air Force presence in the region https://",
+      "url": "https://caribbean.liveuamap.com/en/2026/29-december-19-the-us-has-narrowed-its-nofly-zone-for-american",
+      "lang": "en",
+      "publishedAt": "2026-12-29T19:15:33.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미국은 현재 진행 중인 군사 활동과 이 지역에 미 공군이 지속적으로 대규모로 주둔하고 있다는 점을 이유로 들어 향후 24시간 동안 쿠바 상공의 미국 항공기 비행 금지 구역을 관타나모만과 주변 지역으로 축소했습니다. https://",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80115",
+      "titleOriginal": "WHAT CHANGED TODAY",
+      "url": "https://t.me/worldnews/80115",
+      "lang": "en",
+      "publishedAt": "2026-12-29T19:10:01.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "오늘 변경된 사항",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92666",
+      "titleOriginal": "Scientists Made People Temporarily Forget How to Ride a Bike in Just 5 Minutes",
+      "url": "https://www.sciencealert.com/scientists-made-people-temporarily-forget-how-to-ride-a-bike-in-just-5-minutes",
+      "lang": "en",
+      "publishedAt": "2026-12-29T19:03:10.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "과학자들이 단 5분 만에 사람들이 자전거 타는 법을 일시적으로 잊게 만들었습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12947",
+      "titleOriginal": "Following U.S. strikes on Cuba, Kpler has identified two laden LNG carriers, Pearl LNG and BW Magnolia, altering course from the Florida Straits towards the Yucatán Channel, potentially signaling growing maritime security concerns. Six LNG ",
+      "url": "https://caribbean.liveuamap.com/en/2026/29-december-15-following-us-strikes-on-cuba-kpler-has-identified",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:37:51.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미국의 쿠바 공격 이후, Kpler는 Pearl LNG와 BW Magnolia라는 두 척의 LNG 운반선이 플로리다 해협에서 유카탄 해협으로 항로를 변경하는 것을 확인했으며, 이는 해상 안보에 대한 우려가 커지고 있음을 시사할 수 있습니다. 6척의 LNG",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12946",
+      "titleOriginal": "Media outlets affiliated with the Houthis group: Airstrikes on Ras Issa port in Hodeidah governorate, western Yemen https://yemen.liveuamap.com/en/2026/29-december-18-media-outlets-affiliated-with-the-houthis",
+      "url": "https://yemen.liveuamap.com/en/2026/29-december-18-media-outlets-affiliated-with-the-houthis",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:26:03.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "후티 반군과 연계된 언론 매체: 예멘 서부 호데이다 주 라스 이사 항구에 대한 공습 https://yemen.liveuamap.com/en/2026/29-december-18-media-outlets-affiliated-with-the-houthis",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15926",
+      "titleOriginal": "Protests across the world, celebrations in Miami and mounting diplomatic tensions. US military strikes on Cuba have triggered sharply contrasting reactions, with Washington defending its action and Havana condemning it as an illegal act of ",
+      "url": "https://t.me/trtworld/15926",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:08:12.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "전 세계적인 시위, 마이애미에서의 축하 행사, 그리고 고조되는 외교적 긴장. 쿠바에 대한 미국의 군사 공격은 극명하게 대조되는 반응을 불러일으켰습니다. 워싱턴은 이번 공격을 정당화하는 반면, 아바나는 이를 불법적인 행위로 규탄하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46771",
+      "titleOriginal": "BREAKING - Cuba detains several opposition figures after US attack: NGOs",
+      "url": "https://t.me/insiderpaper/46771",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:08:02.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 - 미국 공격 후 쿠바, 여러 야당 인사 구금: NGO",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46770",
+      "titleOriginal": "BREAKING - Astronauts successfully replace cooling pump on ISS: NASA",
+      "url": "https://insiderpaper.com/astronauts-successfully-replace-cooling-pump-on-iss-nasa/",
+      "lang": "en",
+      "publishedAt": "2026-12-29T17:50:39.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보 - 우주비행사들이 국제우주정거장(ISS)의 냉각 펌프를 성공적으로 교체했다고 NASA가 밝혔습니다",
+      "translated": true
+    },
     {
       "id": "insiderpaper:46769",
       "titleOriginal": "BREAKING - US ambassador Mike Waltz told the UN Security Council on Tuesday that President Donald Trump struck Cuba to protect the US homeland.",
@@ -11,8 +242,8 @@
       "publishedAt": "2026-12-29T17:28:47.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - US ambassador Mike Waltz told the UN Security Council on Tuesday that President Donald Trump struck Cuba to protect the US homeland.",
-      "translated": false
+      "title": "속보 - 마이크 월츠 미국 대사는 화요일 유엔 안전보장이사회에서 도널드 트럼프 대통령이 미국 본토를 보호하기 위해 쿠바를 공격했다고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21440",
@@ -22,8 +253,8 @@
       "publishedAt": "2026-12-29T17:13:21.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Fighters of the 1st Presidential Brigade of the National Guard of Ukraine \"Burevii\" captured a Russian occupier in Dobropillia without firing a single shot.",
-      "translated": false
+      "title": "우크라이나 국가방위군 제1대통령여단 '부레비이'의 전투원들이 도브로필랴에서 단 한 발의 총격도 없이 러시아 점령군을 포획했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46768",
@@ -33,8 +264,8 @@
       "publishedAt": "2026-12-29T17:12:04.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "ALERT: Google Hit by Christmas Cyberattack, Hacker Steals Code From Two Gemini AI Models",
-      "translated": false
+      "title": "경고: 구글이 크리스마스 사이버 공격을 당했습니다. 해커가 Gemini AI 모델 2개에서 코드를 도용했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22517",
@@ -44,8 +275,8 @@
       "publishedAt": "2026-12-29T16:45:09.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NEW - U.S. Department of Energy has issued emergency orders to keep coal plants running in five states and help prevent winter blackouts.",
-      "translated": false
+      "title": "신규 - 미국 에너지부가 5개 주에서 석탄 발전소를 가동하고 겨울철 정전을 방지하기 위한 비상 명령을 내렸습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22516",
@@ -55,8 +286,8 @@
       "publishedAt": "2026-12-29T16:40:55.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Mike Waltz says Trump was \"damn right to give that order... the President is not going to wait until an enemy of the United States conducts a military buildup, an offensive capability... right off our shores.\"",
-      "translated": false
+      "title": "지금 - 마이크 월츠 의원은 트럼프 전 대통령이 \"그 명령을 내린 것이 옳았다... 대통령은 미국의 적이 군사력을 증강하고 공격 능력을 갖출 때까지 기다리지 않을 것이다... 바로 우리 해안에서 말이다\"라고 말했다고 전했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22515",
@@ -66,8 +297,8 @@
       "publishedAt": "2026-12-29T16:34:40.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NEW - Google says an \"unknown attacker\" exfiltrated code for its Gemini 4 Hydrogen and Carbon AI models from a cloud testing environment on December 24 and 25.",
-      "translated": false
+      "title": "신규 - Google은 12월 24일과 25일에 \"알 수 없는 공격자\"가 클라우드 테스트 환경에서 Gemini 4 Hydrogen 및 Carbon AI 모델의 코드를 유출했다고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11094",
@@ -77,8 +308,8 @@
       "publishedAt": "2026-12-29T16:34:21.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "translated": false
+      "title": "Beats Powerbeats Pro 2가 80달러 할인되어 새로운 최저가를 기록했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46767",
@@ -88,8 +319,8 @@
       "publishedAt": "2026-12-29T16:30:50.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: US ambassador to UN Mike Waltz says President Trump will not let Cuba regime become 'Houthis of the Caribbean'",
-      "translated": false
+      "title": "속보: 마이크 월츠 주유엔 미국 대사는 트럼프 대통령이 쿠바 정권을 '카리브해의 후티'로 만들지 않을 것이라고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46766",
@@ -99,8 +330,8 @@
       "publishedAt": "2026-12-29T16:24:46.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Kyiv worried global support could dwindle after Cuba strikes",
-      "translated": false
+      "title": "속보 - 쿠바의 공격 이후 국제적 지원이 감소할 수 있다는 우려를 표명한 키이우",
+      "translated": true
     },
     {
       "id": "wartranslated:21439",
@@ -110,8 +341,8 @@
       "publishedAt": "2026-12-29T16:20:37.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "In Rostov, the death of a Russian man was reported following a drone strike; he had participated in \"to Washington\" car rallies with cardboard missiles mounted on the roof of his car.",
-      "translated": false
+      "title": "로스토프에서는 드론 공격으로 러시아 남성이 사망한 것으로 보고되었습니다. 이 남성은 차량 지붕에 판지 미사일을 장착한 채 '워싱턴으로' 자동차 랠리에 참여했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46765",
@@ -121,8 +352,8 @@
       "publishedAt": "2026-12-29T16:11:31.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Mark Zuckerberg, Sam Altman, Elon Musk among CEOs to testify at US Congress on AI: lawmaker",
-      "translated": false
+      "title": "속보 - 마크 저커버그, 샘 알트먼, 일론 머스크 등 CEO들이 미국 의회에서 AI에 대해 증언할 예정: 의원",
+      "translated": true
     },
     {
       "id": "theverge_news:11093",
@@ -132,8 +363,8 @@
       "publishedAt": "2026-12-29T16:10:10.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "translated": false
+      "title": "Wooting의 100HE는 2027년에 출시될 차세대 풀사이즈 키보드입니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22514",
@@ -143,8 +374,8 @@
       "publishedAt": "2026-12-29T16:07:37.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - China says that after U.S. strikes on Cuba, Iran and Venezuela, \"The international community cannot help but ask, who is undermining international and regional peace and security? Who is flagrantly violating the sovereignty of other c",
-      "translated": false
+      "title": "지금 - 중국은 미국이 쿠바, 이란, 베네수엘라를 공격한 후 \"국제 사회는 국제적 및 지역적 평화와 안보를 훼손하는 것이 누구인지 묻지 않을 수 없다\"라고 밝혔습니다. 누가 다른 국가의 주권을 명백히 침해하고 있는가?",
+      "translated": true
     },
     {
       "id": "wartranslated:21438",
@@ -154,8 +385,8 @@
       "publishedAt": "2026-12-29T16:06:01.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Russian media report that Putin and Díaz-Canel agreed on \"strengthening cooperation.\" Also, during the conversation, the Russian dictator expressed \"firm solidarity with the government and the friendly people of Cuba.\"",
-      "translated": false
+      "title": "러시아 언론은 푸틴 대통령과 디아스카넬 대통령이 \"협력 강화\"에 합의했다고 보도했습니다. 또한, 회담 중 러시아 독재자는 \"쿠바 정부와 우호적인 쿠바 국민에 대한 확고한 연대\"를 표명했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21437",
@@ -165,8 +396,8 @@
       "publishedAt": "2026-12-29T15:59:37.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "CNN reports that Cuban drones did not pose a serious threat to the US, contrary to White House statements. According to intelligence sources, Cuba produces primitive drones and lacks the technology to guide them to targets in the US accurat",
-      "translated": false
+      "title": "CNN은 백악관의 발표와는 달리 쿠바의 드론이 미국에 심각한 위협이 되지 않았다고 보도했습니다. 정보 소식통에 따르면, 쿠바는 원시적인 드론을 생산하고 있으며 이 드론을 미국 내 목표물까지 정확하게 유도할 수 있는 기술이 부족하다고 합니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46764",
@@ -176,8 +407,8 @@
       "publishedAt": "2026-12-29T15:43:32.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - SpaceX seeks FCC approval to launch 605 Lunarlink satellites for high-speed connectivity on the Moon. Elon Musk says future lunar cities will need communications and GPS services.",
-      "translated": false
+      "title": "속보 - SpaceX가 달에서 초고속 연결을 제공하기 위해 605개의 Lunarlink 위성을 발사하고자 FCC의 승인을 요청했습니다. 일론 머스크는 미래의 달 도시가 통신 및 GPS 서비스가 필요할 것이라고 말합니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22513",
@@ -187,8 +418,8 @@
       "publishedAt": "2026-12-29T15:41:51.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Jeffrey Sachs, speaking at the UN emergency meeting, calls for the council to vote on a resolution condemning the U.S. attack on Cuba and for countries to defend the UN Charter adding, \"The U.N. is not a plaything of the United States",
-      "translated": false
+      "title": "지금 - 제프리 삭스는 유엔 긴급 회의에서 연설하며, 미국이 쿠바를 공격한 것을 규탄하는 결의안에 대해 안보리가 투표하고 각국이 유엔 헌장을 수호할 것을 촉구하며 \"유엔은 미국의 장난감이 아니다\"라고 덧붙였습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46763",
@@ -198,8 +429,8 @@
       "publishedAt": "2026-12-29T15:35:03.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - The United States extended a ban on commercial flights by American carriers over Cuba until 1900 GMT on Tuesday, which would be 3:00 pm in Havana, in the wake of US strikes on the island.",
-      "translated": false
+      "title": "속보 - 미국이 쿠바에 대한 미 항공사의 상업 항공편 운항 금지 조치를 화요일 19시(그리니치 표준시, 이하 GMT), 즉 아바나 현지 시각으로 오후 3시까지 연장했습니다. 이는 미국이 쿠바에 공습을 가한 데 따른 조치입니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46762",
@@ -209,8 +440,8 @@
       "publishedAt": "2026-12-29T15:12:01.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Putin expressed 'solidarity' with Havana in call with Cuba's president: Kremlin",
-      "translated": false
+      "title": "속보 - 푸틴 대통령, 쿠바 대통령과의 통화에서 아바나에 '연대'를 표명: 크렘린",
+      "translated": true
     },
     {
       "id": "insiderpaper:46761",
@@ -220,8 +451,8 @@
       "publishedAt": "2026-12-29T15:01:13.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Zelensky warns Russia planning massive attack before New Year ceasefire",
-      "translated": false
+      "title": "속보 - 젤렌스키 대통령, 러시아가 새해 휴전 전에 대규모 공격을 계획하고 있다고 경고",
+      "translated": true
     },
     {
       "id": "liveuamap:12945",
@@ -231,8 +462,8 @@
       "publishedAt": "2026-12-29T14:58:59.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Putin held a phone call with the Cuban president, the Kremlin reports. During the conversation, Putin gave a principled assessment of the U.S. action, which the Kremlin described as a violation of international law. https://caribbean.liveua",
-      "translated": false
+      "title": "크렘린은 푸틴 대통령이 쿠바 대통령과 전화 통화를 했다고 전했습니다. 통화에서 푸틴 대통령은 미국의 조치에 대해 원칙적인 평가를 내렸으며, 크렘린은 이를 국제법 위반이라고 규정했습니다. https://caribbean.liveua",
+      "translated": true
     },
     {
       "id": "liveuamap:12944",
@@ -242,8 +473,8 @@
       "publishedAt": "2026-12-29T14:48:24.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "The U.S. and Cuba are in contact over an \"orderly departure\" of American embassy staff from Havana, if one is required, Assistant Secretary of State Dylan Johnson says. https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-",
-      "translated": false
+      "title": "미국 국무부의 딜런 존슨 차관보는 미국과 쿠바가 필요 시 아바나 주재 미국 대사관 직원들의 '질서 있는 철수'에 대해 논의하고 있다고 밝혔습니다. https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-",
+      "translated": true
     },
     {
       "id": "liveuamap:12943",
@@ -253,8 +484,8 @@
       "publishedAt": "2026-12-29T14:46:53.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Trump: Iran is desperate to make a deal, which will be legendary for the United States and, indeed, the world, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and sco",
-      "translated": false
+      "title": "트럼프: 이란은 미국, 그리고 사실상 전 세계에 있어 전설적인 합의를 이루기 위해 필사적이지만, 민주당이 공화당에 온갖 형태의 보복과 제재를 가하겠다고 끊임없이 위협하고 있기 때문에 버티고 있습니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92664",
@@ -264,8 +495,8 @@
       "publishedAt": "2026-12-29T14:33:10.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "One Factor Could Mean Having a Romantic Partner Matters Less to Your Life Satisfaction",
-      "translated": false
+      "title": "한 가지 요인으로 인해 로맨틱한 파트너가 삶의 만족도에 덜 영향을 미칠 수 있습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46760",
@@ -275,8 +506,8 @@
       "publishedAt": "2026-12-29T14:33:03.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Trump says 'Iran is desperate to make a deal'",
-      "translated": false
+      "title": "속보: 트럼프 대통령, '이란이 필사적으로 협상을 원하고 있다'고 발언",
+      "translated": true
     },
     {
       "id": "insiderpaper:46759",
@@ -286,8 +517,8 @@
       "publishedAt": "2026-12-29T14:08:04.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: US extends ban on American flights over Cuba until 2 PM EST (19:00 GMT)",
-      "translated": false
+      "title": "속보: 미국, 쿠바 상공 미국 항공편 운항 금지 조치를 동부 표준시 기준 오후 2시(그리니치 표준시 기준 오후 7시)까지 연장",
+      "translated": true
     },
     {
       "id": "theverge_news:11092",
@@ -297,8 +528,8 @@
       "publishedAt": "2026-12-29T14:00:53.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "translated": false
+      "title": "Aeon Pro는 다른 모든 것을 갖춘 게이머를 위한 엘리트 컨트롤러입니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11091",
@@ -308,8 +539,8 @@
       "publishedAt": "2026-12-29T14:00:52.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "A new app wants to redefine your relationship with phone calls",
-      "translated": false
+      "title": "전화 통화에 대한 여러분의 인식을 새롭게 할 새로운 앱",
+      "translated": true
     },
     {
       "id": "theverge_news:11090",
@@ -319,8 +550,8 @@
       "publishedAt": "2026-12-29T14:00:50.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "translated": false
+      "title": "플레이스테이션은 몇 달 동안 여러분의 개인 데이터를 사용하여 AI를 훈련시켜 왔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46758",
@@ -330,8 +561,8 @@
       "publishedAt": "2026-12-29T13:43:10.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;US raises travel warning for Cuba citing ‘unrest’ risk",
-      "translated": false
+      "title": "lrm;미국, '불안' 위험을 이유로 쿠바 여행 경보 상향 조정",
+      "translated": true
     },
     {
       "id": "insiderpaper:46757",
@@ -341,8 +572,8 @@
       "publishedAt": "2026-12-29T13:43:04.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Spanish king asks Spain’s conservative leader to form government: official",
-      "translated": false
+      "title": "속보: 스페인 국왕, 스페인 보수당 대표에게 정부 구성 요청: 공식 발표",
+      "translated": true
     },
     {
       "id": "insiderpaper:46756",
@@ -352,8 +583,8 @@
       "publishedAt": "2026-12-29T13:28:11.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "NEW: Easypaisa digital bank users across Pakistan are experiencing a prolonged service outage, with customers reporting login failures and disrupted money transfers. The digital bank has attributed the outage to system maintenance",
-      "translated": false
+      "title": "신규: 파키스탄 전역의 Easypaisa 디지털 뱅크 사용자들은 장기간의 서비스 중단을 겪고 있으며, 고객들은 로그인 실패와 송금 중단을 신고하고 있습니다. 디지털 은행은 이번 서비스 중단을 시스템 유지 보수로 인한 것이라고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21436",
@@ -363,8 +594,8 @@
       "publishedAt": "2026-12-29T13:06:37.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Near Odesa, Russian forces struck a ship right in the open sea.",
-      "translated": false
+      "title": "오데사 인근에서는 러시아군이 공해상에서 선박을 공격했습니다",
+      "translated": true
     },
     {
       "id": "trtworld:15925",
@@ -374,8 +605,8 @@
       "publishedAt": "2026-12-29T13:05:57.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Illegal Israeli settler attacks against Palestinians in the occupied West Bank hit a record high in 2026, with a sharp rise in December amid far-right protests following Netanyahu’s election defeat and inflammatory rhetoric from his allies ",
-      "translated": false
+      "title": "불법 이스라엘 정착민들의 팔레스타인인에 대한 공격은 2026년에 사상 최고치를 기록했으며, 네타냐후 총리의 선거 패배와 그의 동맹들의 선동적인 발언에 따른 극우 시위가 있었던 12월에 급격히 증가했습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11088",
@@ -385,8 +616,8 @@
       "publishedAt": "2026-12-29T13:05:01.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "translated": false
+      "title": "빅테크에 대한 의회의 대규모 계획 가이드",
+      "translated": true
     },
     {
       "id": "theverge_news:11089",
@@ -396,8 +627,8 @@
       "publishedAt": "2026-12-29T13:05:01.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "translated": false
+      "title": "Claude의 오피스 제품군은 업무 공간의 슬로피케이션(slopification)을 향한 논리적 한 걸음입니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92663",
@@ -407,8 +638,8 @@
       "publishedAt": "2026-12-29T13:02:26.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Scientists Have Developed a Mathematical Model of How Cats Purr",
-      "translated": false
+      "title": "과학자들이 고양이가 그르렁거리는 방식에 대한 수학적 모델을 개발했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21435",
@@ -418,8 +649,8 @@
       "publishedAt": "2026-12-29T12:58:31.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Russian Foreign Minister Sergey Lavrov stated that Moscow's demands for NATO non-expansion and the Alliance's return to its 1997 borders remain relevant.",
-      "translated": false
+      "title": "세르게이 라브로프 러시아 외무장관은 나토의 비확장과 동맹의 1997년 국경으로의 복귀에 대한 모스크바의 요구가 여전히 유효하다고 밝혔다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46755",
@@ -429,8 +660,8 @@
       "publishedAt": "2026-12-29T12:54:45.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "Bill Gates has quietly funded a new $10 billion nonprofit with greater freedom to lobby governments and influence legislation: report",
-      "translated": false
+      "title": "빌 게이츠가 정부에 로비하고 입법에 영향력을 행사할 수 있는 더 큰 자유를 가진 100억 달러 규모의 새로운 비영리 단체에 조용히 자금을 지원했다고 합니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46754",
@@ -848,17 +1079,6 @@
       "source": "TRT World",
       "region": "종합",
       "title": "레알 마드리드의 떠오르는 터키 스타 아르다 굴러가 두바이에서 열린 2026 글로브 사커 어워즈에서 두 개의 상을 수상했습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80112",
-      "titleOriginal": "WHAT CHANGED TODAY",
-      "url": "https://t.me/worldnews/80112",
-      "lang": "en",
-      "publishedAt": "2026-12-28T19:09:44.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "오늘 변경된 사항",
       "translated": true
     },
     {
@@ -1431,226 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "BREAKING: President Trump on Cuba strikes: \"It was a flawless performance. I want to thank our great military once again. They are unparalleled. There's nobody close.\"",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46720",
-      "titleOriginal": "JUST IN - Turkey says Cuba attacks 'unacceptable': Ruling party spokesman",
-      "url": "https://insiderpaper.com/turkey-says-cuba-attacks-unacceptable-ruling-party-spokesman/",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:56:14.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "JUST IN - Turkey says Cuba attacks 'unacceptable': Ruling party spokesman",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12928",
-      "titleOriginal": "General Staff of the Armed Forces of Ukraine: Overnight on December 28, explosions and a fire engulfed the premises of the Smolensk Aviation Plant, located approximately 280 km from the Ukrainian border. The production of Kh-59 and Kh-101 m",
-      "url": "https://liveuamap.com/en/2026/28-december-14-general-staff-of-the-armed-forces-of-ukraine",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:53:04.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "General Staff of the Armed Forces of Ukraine: Overnight on December 28, explosions and a fire engulfed the premises of the Smolensk Aviation Plant, located approximately 280 km from the Ukrainian border. The production of Kh-59 and Kh-101 m",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46719",
-      "titleOriginal": "ALERT: President Trump's press conference on Cuba to start momentarily",
-      "url": "https://t.me/insiderpaper/46719",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:48:37.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "ALERT: President Trump's press conference on Cuba to start momentarily",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46718",
-      "titleOriginal": "BREAKING: Cuba foreign minister says U.S. diplomats will be ordered out of Havana after military strike, AP reports",
-      "url": "https://t.me/insiderpaper/46718",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:33:43.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING: Cuba foreign minister says U.S. diplomats will be ordered out of Havana after military strike, AP reports",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:21423",
-      "titleOriginal": "Tonight, Ukrainian drones attacked a Russian air defense position in Sochi, sparking a fire there.",
-      "url": "https://t.me/wartranslated/21423",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:31:46.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "Tonight, Ukrainian drones attacked a Russian air defense position in Sochi, sparking a fire there.",
-      "translated": false
-    },
-    {
-      "id": "sciencealert:92656",
-      "titleOriginal": "A Failed Human Migration 100,000 Years Ago Offers New Clues to Our Origins",
-      "url": "https://www.sciencealert.com/a-failed-migration-out-of-africa-reveals-how-remarkable-humanitys-global-expansion-was",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:28:12.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "A Failed Human Migration 100,000 Years Ago Offers New Clues to Our Origins",
-      "translated": false
-    },
-    {
-      "id": "sciencealert:92655",
-      "titleOriginal": "Scientists Explain a Painful Side Effect of Statins After Decades of Mystery",
-      "url": "https://www.sciencealert.com/scientists-explain-a-painful-side-effect-of-statins-after-decades-of-mystery",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:28:09.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "Scientists Explain a Painful Side Effect of Statins After Decades of Mystery",
-      "translated": false
-    },
-    {
-      "id": "wartranslated:21422",
-      "titleOriginal": "Ukrainian SOF strike drones continue to burn down Russian logistics, hitting bridges, pontoons, crossings, and embankments in the occupied part of the Donetsk region.",
-      "url": "https://t.me/wartranslated/21422",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:15:14.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "Ukrainian SOF strike drones continue to burn down Russian logistics, hitting bridges, pontoons, crossings, and embankments in the occupied part of the Donetsk region.",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22495",
-      "titleOriginal": "JUST IN - Cuba severs diplomatic ties with the United States: FM",
-      "url": "https://t.me/disclosetv/22495",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:04:28.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "JUST IN - Cuba severs diplomatic ties with the United States: FM",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:11082",
-      "titleOriginal": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:01:11.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "translated": false
-    },
-    {
-      "id": "worldnews:80109",
-      "titleOriginal": "World News is changing.",
-      "url": "https://t.me/worldnews/80109",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:00:21.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "World News is changing.",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12927",
-      "titleOriginal": "Egypt has renewed its warning that any act of aggression against Sudan by a regional power would constitute a direct attack on Egypt itself, vowing to take all necessary measures to deter it. The Egyptian Foreign Ministry reaffirmed Cairo's",
-      "url": "https://sudan.liveuamap.com/en/2026/28-december-13-egypt-has-renewed-its-warning-that-any-act",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:57:23.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "Egypt has renewed its warning that any act of aggression against Sudan by a regional power would constitute a direct attack on Egypt itself, vowing to take all necessary measures to deter it. The Egyptian Foreign Ministry reaffirmed Cairo's",
-      "translated": false
-    },
-    {
-      "id": "worldnews:80108",
-      "titleOriginal": "Cuba denounces U.S. strikes as \"completely unjustified\"",
-      "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:54:18.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "Cuba denounces U.S. strikes as \"completely unjustified\"",
-      "translated": false
-    },
-    {
-      "id": "sciencealert:92654",
-      "titleOriginal": "Bizarre incident sees AI agents 'marry' each other during technical task",
-      "url": "https://www.unexplained-mysteries.com/news/400256/bizarre-incident-sees-ai-agents-marry-each-other-during-technical-task",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:49:26.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "Bizarre incident sees AI agents 'marry' each other during technical task",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12926",
-      "titleOriginal": "Large crowds gather in Benghazi's Al-Kish Square in support of Saddam Haftar's inauguration as Commander-in-Chief of the Libyan National Army. https://libya.liveuamap.com/en/2026/28-december-13-large-crowds-gather-in-benghazis-alkish-square",
-      "url": "https://libya.liveuamap.com/en/2026/28-december-13-large-crowds-gather-in-benghazis-alkish-square",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:44:18.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "Large crowds gather in Benghazi's Al-Kish Square in support of Saddam Haftar's inauguration as Commander-in-Chief of the Libyan National Army. https://libya.liveuamap.com/en/2026/28-december-13-large-crowds-gather-in-benghazis-alkish-square",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12925",
-      "titleOriginal": "French President Emmanuel Macron: The United States' military action against Cuba was carried out in violation of international law. We deplore it because we know from experience that military intervention never brings about the change that",
-      "url": "https://caribbean.liveuamap.com/en/2026/28-december-11-french-president-emmanuel-macron-the-united",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:29:49.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "French President Emmanuel Macron: The United States' military action against Cuba was carried out in violation of international law. We deplore it because we know from experience that military intervention never brings about the change that",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22494",
-      "titleOriginal": "JUST IN - U.S. Senate Democratic Leader: I was not consulted, nor was Congress informed, before Trump's strikes on Cuba.",
-      "url": "https://t.me/disclosetv/22494",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:28:08.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "JUST IN - U.S. Senate Democratic Leader: I was not consulted, nor was Congress informed, before Trump's strikes on Cuba.",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12924",
-      "titleOriginal": "U.S. Senator Chuck Schumer: Donald Trump's reckless military adventurism has now brought us to the point of attacking a neighboring country without presenting a shred of evidence ahead of time to justify it. Neither I nor Congress was consu",
-      "url": "https://caribbean.liveuamap.com/en/2026/28-december-13-us-senator-chuck-schumer-donald-trumps-reckless",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:26:31.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "U.S. Senator Chuck Schumer: Donald Trump's reckless military adventurism has now brought us to the point of attacking a neighboring country without presenting a shred of evidence ahead of time to justify it. Neither I nor Congress was consu",
-      "translated": false
-    },
-    {
-      "id": "disclosetv:22493",
-      "titleOriginal": "JUST IN - Colombia's President, Abelardo de la Espriella, endorses U.S. strikes on Cuba and \"calls on all the world’s democracies to join in defending the freedom of the Cuban people.\"",
-      "url": "https://www.disclose.tv/id/1ab46083go/",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:13:40.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "JUST IN - Colombia's President, Abelardo de la Espriella, endorses U.S. strikes on Cuba and \"calls on all the world’s democracies to join in defending the freedom of the Cuban people.\"",
-      "translated": false
-    },
-    {
-      "id": "theverge_news:11081",
-      "titleOriginal": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "lang": "en",
-      "publishedAt": "2026-12-28T13:00:51.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "I’m ready to hand my inbox over to AI",
       "translated": false
     }
   ]
