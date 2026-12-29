@@ -1,8 +1,250 @@
 {
-  "updatedAt": "2026-12-28T18:39:39.632Z",
+  "updatedAt": "2026-12-29T02:11:37.320Z",
   "count": 150,
-  "translatedCount": 54,
+  "translatedCount": 92,
   "items": [
+    {
+      "id": "insiderpaper:46744",
+      "titleOriginal": "BREAKING: US military says it destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
+      "url": "https://t.me/insiderpaper/46744",
+      "lang": "en",
+      "publishedAt": "2026-12-28T23:54:13.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 미국 군 당국이 호르무즈 해협에 기뢰를 매설하려 한 혐의를 받는 이란의 해상 드론을 파괴했다고 밝혔습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22512",
+      "titleOriginal": "NEW - Stocks of crude oil in the U.S. strategic petroleum reserve fall to lowest level on record.",
+      "url": "https://t.me/disclosetv/22512",
+      "lang": "en",
+      "publishedAt": "2026-12-28T23:19:51.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - 미국의 전략 비축유(SPR) 원유 재고가 사상 최저 수준으로 하락했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46743",
+      "titleOriginal": "BREAKING: NIH Director vows a crackdown on scientific fraud after SI (AI) reportedly flagged an “avalanche” of evidence of potential misconduct and faulty data in published research.",
+      "url": "https://t.me/insiderpaper/46743",
+      "lang": "en",
+      "publishedAt": "2026-12-28T23:12:00.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: NIH(미국 국립보건원) 원장이 SI(AI)가 발표된 연구에서 잠재적인 부정행위와 잘못된 데이터에 대한 '눈사태'와 같은 증거를 포착했다고 보고된 후 과학적 사기 행위에 대한 단속을 약속했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22511",
+      "titleOriginal": "JUST IN - NIH Director announces a crackdown on scientific fraud after AI uncovers an \"avalanche\" of evidence of potential misconduct and faulty data in published research.",
+      "url": "https://t.me/disclosetv/22511",
+      "lang": "en",
+      "publishedAt": "2026-12-28T22:54:37.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "방금 입수한 소식 - NIH(미국 국립보건원) 원장이 AI가 발표된 연구에서 잠재적인 부정행위와 잘못된 데이터에 대한 '눈사태'와 같은 증거를 밝혀낸 후 과학적 사기에 대한 단속을 발표했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46742",
+      "titleOriginal": "BREAKING: FDA ends all emergency use authorizations for COVID-19 medical devices, including diagnostic tests and protective equipment.",
+      "url": "https://t.me/insiderpaper/46742",
+      "lang": "en",
+      "publishedAt": "2026-12-28T22:37:34.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: FDA가 진단 검사와 보호 장비를 포함한 모든 코로나19 의료기기에 대한 긴급 사용 승인을 종료합니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46741",
+      "titleOriginal": "NEW: Anthropic confirms Claude Desktop secretly collected detailed information from some users’ computers, including hardware, network and system data, as part of a now-disabled test.",
+      "url": "https://t.me/insiderpaper/46741",
+      "lang": "en",
+      "publishedAt": "2026-12-28T22:20:13.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "신규: Anthropic은 현재 비활성화된 테스트의 일환으로 Claude Desktop이 일부 사용자의 컴퓨터에서 하드웨어, 네트워크 및 시스템 데이터를 포함한 상세 정보를 비밀리에 수집했음을 확인했습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22510",
+      "titleOriginal": "JUST IN - Moonfare, a Berlin-based digital investment platform, has reported a security incident involving \"unauthorised access\" to some of its systems, confirming that \"some investors’ information was accessed.\"",
+      "url": "https://t.me/disclosetv/22510",
+      "lang": "en",
+      "publishedAt": "2026-12-28T22:14:35.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "최신 소식 - 베를린에 본사를 둔 디지털 투자 플랫폼인 Moonfare가 일부 시스템에 대한 \"무단 액세스\"와 관련된 보안 사고를 보고했으며, \"일부 투자자 정보가 유출되었다\"고 확인했습니다",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46740",
+      "titleOriginal": "BREAKING: Australian Prime Minister says he opposes US strikes on Cuba",
+      "url": "https://t.me/insiderpaper/46740",
+      "lang": "en",
+      "publishedAt": "2026-12-28T21:46:57.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "속보: 호주 총리, 쿠바에 대한 미국 공격에 반대한다고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22509",
+      "titleOriginal": "NEW - \"AI Godfather,\" Geoffrey Hinton, warns about dangers of AI, calls for it to be regulated and open weight models banned, \"If we develop superintelligence without thinking hard about what kind of intelligence we want to share the planet",
+      "url": "https://t.me/disclosetv/22509",
+      "lang": "en",
+      "publishedAt": "2026-12-28T20:58:21.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "신규 - \"AI의 대부\"인 제프리 힌턴(Geoffrey Hinton)이 AI의 위험성에 대해 경고하고, 규제 및 개방형 가중치 모델 금지를 촉구합니다. \"우리가 어떤 종류의 지능을 지구와 공유하고 싶은지에 대해 깊이 고민하지 않은 채 초지능을 개발한다면,",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12942",
+      "titleOriginal": "The Russian Mission to the United Nations: The Security Council will hold an emergency meeting on the situation in Cuba on Tuesday, at the request of Moscow and Beijing. https://caribbean.liveuamap.com/en/2026/28-december-20-the-russian-mis",
+      "url": "https://caribbean.liveuamap.com/en/2026/28-december-20-the-russian-mission-to-the-united-nations",
+      "lang": "en",
+      "publishedAt": "2026-12-28T20:47:21.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "유엔 주재 러시아 대표부: 안전보장이사회는 모스크바와 베이징의 요청에 따라 화요일에 쿠바 상황에 대한 긴급 회의를 개최할 예정입니다. https://caribbean.liveuamap.com/en/2026/28-december-20-the-russian-mis",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22508",
+      "titleOriginal": "JUST IN - Bill Gates quietly started a new nonprofit which can \"more actively participate in politics\" and seeded it with more than $10 billion last year — Bloomberg",
+      "url": "https://t.me/disclosetv/22508",
+      "lang": "en",
+      "publishedAt": "2026-12-28T20:46:10.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "최신 소식 - 빌 게이츠가 '정치에 보다 적극적으로 참여'할 수 있는 새로운 비영리 단체를 조용히 설립하고 지난해 100억 달러 이상을 투자했습니다 — 블룸버그",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12941",
+      "titleOriginal": "Marco Rubio is currently briefing the following members of Congress on the strikes against Cuba, according to a senior administration official: the Gang of Eight; Senate Foreign Relations Committee Chair Jim Risch and ranking member Jeanne ",
+      "url": "https://caribbean.liveuamap.com/en/2026/28-december-19-marco-rubio-is-currently-briefing-the-following",
+      "lang": "en",
+      "publishedAt": "2026-12-28T20:01:48.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "고위 행정부 관료에 따르면, 마르코 루비오 상원의원은 현재 쿠바에 대한 공격과 관련해 다음과 같은 의회 의원들에게 브리핑을 하고 있습니다. '8인회(Gang of Eight)', 상원 외교위원회 위원장 짐 리슈(Jim Risch) 의원과 소수당 간사 진 샤힌(Jeanne Shaheen)",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12940",
+      "titleOriginal": "A War Powers Resolution to bar U.S. military hostilities against Cuba will be brought forward by House Democrats next week, Democratic leader Hakeem Jeffries says — CBS News. https://caribbean.liveuamap.com/en/2026/28-december-19-a-war-powe",
+      "url": "https://caribbean.liveuamap.com/en/2026/28-december-19-a-war-powers-resolution-to-bar-us-military",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:54:51.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "민주당 원내대표 하킴 제프리스(Hakeem Jeffries)는 다음 주 하원 민주당 의원들이 쿠바에 대한 미국의 군사적 적대 행위를 금지하는 전쟁 권한 결의안을 발의할 것이라고 밝혔습니다 — CBS 뉴스. https://caribbean.liveuamap.com/en/2026/28-de",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46739",
+      "titleOriginal": "WATCH: Hawaii’s Kīlauea volcano erupts in its 59th episode, shooting lava 650 feet into the air and sending a volcanic plume up to 23,000 feet above sea level.",
+      "url": "https://t.me/insiderpaper/46739",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:28:18.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "동영상 시청: 하와이의 킬라우에아 화산이 59번째 분화를 일으키며 용암을 650피트(약 198m) 높이로 뿜어내고 화산 연기 기둥을 해발 23,000피트(약 7,010m) 높이까지 내뿜고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15921",
+      "titleOriginal": "Russian President Vladimir Putin has acknowledged that a Russian cruise missile violated Finnish airspace on December 23, describing the incident as “of course, unintentional” and blaming a technical malfunction.",
+      "url": "https://t.me/trtworld/15921",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:24:29.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "블라디미르 푸틴 러시아 대통령은 러시아 순항미사일이 12월 23일 핀란드 영공을 침범한 사실을 인정하며 이 사건을 \"물론 의도적이지 않았다\"고 설명하고 기술적 결함을 원인으로 지목했다",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15920",
+      "titleOriginal": "Real Madrid’s rising Turkish star Arda Guler has secured two accolades at the 2026 Globe Soccer Awards in Dubai.",
+      "url": "https://t.me/trtworld/15920",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:11:50.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "레알 마드리드의 떠오르는 터키 스타 아르다 굴러가 두바이에서 열린 2026 글로브 사커 어워즈에서 두 개의 상을 수상했습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80112",
+      "titleOriginal": "WHAT CHANGED TODAY",
+      "url": "https://t.me/worldnews/80112",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:09:44.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "오늘 변경된 사항",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92658",
+      "titleOriginal": "DNA Study of 117-Year-Old Woman Reveals Clues to Her Exceptionally Long Life",
+      "url": "https://www.sciencealert.com/dna-study-of-117-year-old-woman-reveals-clues-to-her-exceptionally-long-life",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:08:19.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "117세 여성의 DNA 연구가 그녀의 놀랍도록 긴 수명의 비밀을 밝혀냅니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12939",
+      "titleOriginal": "The Jordanian military evacuates 18 sick children from the Gaza Strip to receive treatment in Jordanian hospitals. https://israelpalestine.liveuamap.com/en/2026/28-december-18-the-jordanian-military-evacuates-18-sick-children",
+      "url": "https://israelpalestine.liveuamap.com/en/2026/28-december-18-the-jordanian-military-evacuates-18-sick-children",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:59:03.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "요르단군은 가자지구에서 아픈 어린이 18명을 이송하여 요르단 병원에서 치료를 받도록 했습니다. https://israelpalestine.liveuamap.com/en/2026/28-december-18-the-jordanian-military-evacuates-18-sick-child",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46738",
+      "titleOriginal": "JUST IN - Cuban president says island 'will never attack the US'",
+      "url": "https://t.me/insiderpaper/46738",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:53:26.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "최신 소식 - 쿠바 대통령, \"쿠바는 결코 미국을 공격하지 않을 것\"이라고 밝혀",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12938",
+      "titleOriginal": "Cuban President Miguel Díaz-Canel: Our commitment to peace and friendship between peoples does not mean that we will act cowardly in the face of any aggression. We will always respond forcefully to any aggression in exercising our legitimat",
+      "url": "https://caribbean.liveuamap.com/en/2026/28-december-18-cuban-president-miguel-dazcanel-our-commitment",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:47:51.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "미겔 디아스카넬 쿠바 대통령: 민족 간의 평화와 우정에 대한 우리의 헌신이 어떤 침략에 직면해서도 비겁하게 행동하겠다는 의미는 아닙니다. 우리는 정당한 권리를 행사하는 과정에서 발생하는 모든 침략에 대해 항상 강력하게 대응할 것입니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12937",
+      "titleOriginal": "Trump on Cuba: The attack on Cuba was very popular within the United States, especially among the Hispanic community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, ",
+      "url": "https://caribbean.liveuamap.com/en/2026/28-december-18-trump-on-cuba-the-attack-on-cuba-was-very",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:42:38.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "쿠바에 대한 트럼프의 발언: 쿠바에 대한 공격은 미국 내에서, 특히 히스패닉 커뮤니티에서 매우 인기가 있었습니다. 곧 전직 프랑스 대통령이 될 에마뉘엘 마크롱은 쿠바와 전혀 관련이 없으며, 앞으로도 결코 관련이 없을 것입니다",
+      "translated": true
+    },
     {
       "id": "disclosetv:22507",
       "titleOriginal": "JUST IN - Trump tells Macron to focus on France, not Cuba.",
@@ -11,8 +253,8 @@
       "publishedAt": "2026-12-28T18:29:01.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "JUST IN - Trump tells Macron to focus on France, not Cuba.",
-      "translated": false
+      "title": "속보 - 트럼프 대통령, 마크롱 대통령에게 쿠바가 아닌 프랑스에 집중하라고 말하다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46737",
@@ -22,8 +264,8 @@
       "publishedAt": "2026-12-28T18:02:08.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "Trump bombs Cuba, warns leaders US could ‘go all the way’",
-      "translated": false
+      "title": "트럼프, 쿠바에 폭격을 가하고 미국이 '끝까지 갈 수 있다'고 지도자들에게 경고",
+      "translated": true
     },
     {
       "id": "insiderpaper:46736",
@@ -33,8 +275,8 @@
       "publishedAt": "2026-12-28T17:29:52.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Putin acknowledges 'responsibility' over missile incursion into Finland",
-      "translated": false
+      "title": "속보 - 푸틴 대통령, 핀란드 미사일 침범에 대한 '책임' 인정",
+      "translated": true
     },
     {
       "id": "theverge_news:11085",
@@ -44,8 +286,8 @@
       "publishedAt": "2026-12-28T17:19:03.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "translated": false
+      "title": "Apple Watch Series 12가 새해를 앞두고 최저가로 돌아왔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46735",
@@ -55,8 +297,8 @@
       "publishedAt": "2026-12-28T17:12:09.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Finnish President Stubb says Putin apologised for Russian cruise missile entering Finland",
-      "translated": false
+      "title": "속보 - 스투브 핀란드 대통령, 푸틴 대통령이 러시아 순항미사일의 핀란드 진입에 대해 사과했다고 밝혀",
+      "translated": true
     },
     {
       "id": "liveuamap:12936",
@@ -66,8 +308,8 @@
       "publishedAt": "2026-12-28T17:10:49.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Russia and China have requested an emergency meeting of the UN Security Council over the U.S. strike on Cuba, Russia's permanent mission to the UN reports. https://caribbean.liveuamap.com/en/2026/28-december-17-russia-and-china-have-request",
-      "translated": false
+      "title": "러시아의 유엔 주재 상임대표부가 쿠바에 대한 미국의 공격과 관련해 러시아와 중국이 유엔 안전보장이사회의 긴급 회의를 요청했다고 전했습니다. https://caribbean.liveuamap.com/en/2026/28-december-17-russia-and-china-have-reque",
+      "translated": true
     },
     {
       "id": "disclosetv:22506",
@@ -77,8 +319,8 @@
       "publishedAt": "2026-12-28T16:58:37.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NEW - FAA extends travel ban on all U.S. airlines and registered aircraft from flying into Cuban airspace until 9am EST Tuesday 29 Dec.",
-      "translated": false
+      "title": "신규 - 미국 연방항공청(FAA)이 모든 미국 항공사와 등록 항공기의 쿠바 영공 비행 금지 조치를 12월 29일 화요일 오전 9시(미 동부 표준시)까지 연장했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46733",
@@ -88,8 +330,8 @@
       "publishedAt": "2026-12-28T16:40:58.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Argentina government says it supports Cubans' 'freedom' and President Trump",
-      "translated": false
+      "title": "속보: 아르헨티나 정부, 쿠바인들의 '자유'와 트럼프 대통령을 지지한다고 밝혀",
+      "translated": true
     },
     {
       "id": "trtworld:15919",
@@ -99,8 +341,8 @@
       "publishedAt": "2026-12-28T16:39:48.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "President Trump warns Cuba against retaliating for overnight US air strikes, threatening a “crippling and overwhelming” attack and vowing to prevent any threats to Washington’s interests in the Western Hemisphere",
-      "translated": false
+      "title": "트럼프 대통령이 전날 밤 이뤄진 미국의 공습에 대한 쿠바의 보복을 경고하며 \"치명적이고 압도적인\" 공격을 가할 것이라고 위협하고 서반구에서 미국의 이익에 대한 어떠한 위협도 막겠다고 다짐했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21431",
@@ -110,8 +352,8 @@
       "publishedAt": "2026-12-28T16:33:57.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Meanwhile, nothing has changed for the Russians - they are still out of gasoline. And now they are also complaining that there is no diesel either.",
-      "translated": false
+      "title": "한편, 러시아인들에게는 아무런 변화가 없습니다. 여전히 휘발유가 부족한 상황입니다. 그리고 이제는 디젤도 없다고 불평하고 있습니다",
+      "translated": true
     },
     {
       "id": "liveuamap:12935",
@@ -121,8 +363,8 @@
       "publishedAt": "2026-12-28T16:30:32.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Mexican President Claudia Sheinbaum: The Cuban people are suffering greatly because of the blockade, a commercial blockade that has lasted for years, but also because of the blockade on oil and fuel. The suffering of the Cuban people is imm",
-      "translated": false
+      "title": "멕시코 클라우디아 셰인바움 대통령: 쿠바 국민은 수년간 지속된 무역 봉쇄뿐만 아니라 석유 및 연료 봉쇄로 인해 큰 고통을 겪고 있습니다. 쿠바 국민의 고통은 이루 말할 수 없습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46732",
@@ -132,8 +374,8 @@
       "publishedAt": "2026-12-28T16:27:42.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - The Quadrantid meteor shower, known for its bright fireballs, will light up the night sky to close out 2026 and welcome 2027",
-      "translated": false
+      "title": "최신 소식 - 밝은 불덩어리로 유명한 사분의자리 유성우가 2026년을 마무리하고 2027년을 맞이하는 밤하늘을 밝힐 예정입니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22505",
@@ -143,8 +385,8 @@
       "publishedAt": "2026-12-28T16:08:11.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump: \"We're not finished.\"",
-      "translated": false
+      "title": "지금 - 트럼프: \"우리는 아직 끝나지 않았습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22504",
@@ -154,8 +396,8 @@
       "publishedAt": "2026-12-28T16:07:27.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trumps says U.S. knocked out 2 regimes in Iran, and that the new [third] regime is \"not very honorable, I think they've made tremendous mistakes, but they're better than the people who are no longer with us.\"",
-      "translated": false
+      "title": "현재 - 트럼프 대통령은 미국이 이란의 두 정권을 무너뜨렸으며, 새로운 [세 번째] 정권은 \"썩 훌륭하지는 않지만, 그들이 엄청난 실수를 저질렀다고 생각한다. 하지만 그들은 더 이상 우리와 함께하지 않는 사람들보다는 낫다\"라고 말했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22503",
@@ -165,8 +407,8 @@
       "publishedAt": "2026-12-28T16:07:22.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "JUST IN - Trump says Secretary Rubio has presented Cuban leaders with a \"outline of our vision for how to achieve a new and free future for the Cuban people,\" adding that \"we're willing to talk to them for a short period of time, but then w",
-      "translated": false
+      "title": "속보 - 트럼프 대통령은 루비오 장관이 쿠바 지도자들에게 \"쿠바 국민을 위한 새롭고 자유로운 미래를 달성하기 위한 우리의 비전에 대한 개요\"를 제시했다고 말하며, \"우리는 짧은 기간 동안 그들과 대화할 의향이 있지만, 그 후에는",
+      "translated": true
     },
     {
       "id": "disclosetv:22502",
@@ -176,8 +418,8 @@
       "publishedAt": "2026-12-28T16:05:24.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump says U.S. has intelligence on which countries gave weapons to Cuba, tells reporter that he won't be giving that information to him, \"it's none of your business.\"",
-      "translated": false
+      "title": "현재 - 트럼프 대통령은 미국이 쿠바에 무기를 제공한 국가에 대한 정보를 갖고 있다고 말하며, 기자에게 그 정보를 제공하지 않을 것이라고 말했습니다. \"그건 당신과 상관없는 일입니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22501",
@@ -187,8 +429,8 @@
       "publishedAt": "2026-12-28T16:04:53.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump says that Cubans in U.S. are \"dancing in the street right now,\" and U.S. Congressman says that \"future generations will think of President Trump as the liberator of the Western Hemisphere.\"",
-      "translated": false
+      "title": "현재 - 트럼프 대통령은 미국에 있는 쿠바인들이 \"지금 거리에서 춤을 추고 있다\"고 말했고, 미국 하원의원은 \"미래 세대는 트럼프 대통령을 서반구의 해방자로 기억할 것\"이라고 말했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22500",
@@ -198,8 +440,8 @@
       "publishedAt": "2026-12-28T16:04:45.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "JUST IN - Trump says there was no evidence that Cuba planned to attack the U.S., but there was stockpiles of very sophisticated weapons, \"so we had a very strong indication that based upon that fact that something would have happened at som",
-      "translated": false
+      "title": "방금 입수 - 트럼프 대통령은 쿠바가 미국을 공격할 계획이었다는 증거는 없었지만, 매우 정교한 무기가 비축되어 있었기 때문에 \"그 사실에 근거하여 언젠가 무언가 일어날 것이라는 매우 강력한 징후가 있었다\"고 말했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22499",
@@ -209,8 +451,8 @@
       "publishedAt": "2026-12-28T16:02:40.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Secretary Rubio: \"It is simply intolerable that in this hemisphere, someone would possess weapons 90 miles from our shores, that could threaten the interests of the United States and the national security of our country.\"",
-      "translated": false
+      "title": "지금 - 루비오 상원의원: \"이 반구에서 미국 영토로부터 145km 떨어진 곳에 미국의 이익과 국가 안보를 위협할 수 있는 무기를 보유하는 것은 도저히 용납할 수 없는 일입니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22498",
@@ -220,8 +462,8 @@
       "publishedAt": "2026-12-28T16:01:53.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump says the U.S. \"military objective has been accomplished,\" but if Cuba retaliates \"they will be met with a force like they've never seen.\"",
-      "translated": false
+      "title": "현재 - 트럼프 대통령은 미국의 \"군사적 목표가 달성되었다\"고 말했지만, 쿠바가 보복할 경우 \"그들은 그들이 이제껏 경험한 적 없는 수준의 무력에 직면하게 될 것\"이라고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22497",
@@ -231,8 +473,8 @@
       "publishedAt": "2026-12-28T16:01:21.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump says that \"virtually every violent and radical left-wing group in the Western Hemisphere has relied at some point on the support from this corrupt and violent Cuban regime.\"",
-      "translated": false
+      "title": "현재 - 트럼프 대통령은 \"서반구의 사실상 모든 폭력적이고 급진적인 좌파 단체가 어느 시점에서 이 부패하고 폭력적인 쿠바 정권의 지원에 의존해 왔다\"고 말했습니다",
+      "translated": true
     },
     {
       "id": "disclosetv:22496",
@@ -242,8 +484,8 @@
       "publishedAt": "2026-12-28T15:58:44.000Z",
       "source": "Disclose.tv",
       "region": "속보",
-      "title": "NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
-      "translated": false
+      "title": "지금 - 트럼프 대통령은 쿠바에 대한 공격을 \"완벽한 성과\"라고 말합니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21430",
@@ -253,8 +495,8 @@
       "publishedAt": "2026-12-28T15:51:46.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "In less than two years of his presidency, Trump has authorized military strikes against eight countries: ▪️ Somalia: February 1, 2025. ▪️ Iraq: March 13, 2025. ▪️ Yemen: March 15 – May 6, 2025. ▪️ Iran: June 22, 2025. ▪️ Syria: December 19,",
-      "translated": false
+      "title": "트럼프 대통령은 취임 후 2년이 채 안 되는 기간 동안 8개국에 대한 군사 공격을 승인했습니다. ▪️ 소말리아: 2025년 2월 1일. ▪️ 이라크: 2025년 3월 13일. ▪️ 예멘: 2025년 3월 15일 ~ 5월 6일. ▪️ 이란: 2025년 6월 22일. ▪️ 시리아: 2025",
+      "translated": true
     },
     {
       "id": "theverge_news:11084",
@@ -264,8 +506,8 @@
       "publishedAt": "2026-12-28T15:50:40.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "translated": false
+      "title": "스프링어 네이처(Springer Nature)의 웹사이트가 사이버 공격을 받은 후 며칠 동안 오프라인 상태였습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21429",
@@ -275,8 +517,8 @@
       "publishedAt": "2026-12-28T15:45:21.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "\"Ideally, we want to see a free Cuba. They’ll do what we tell them to. And Mexico will be next.\" - said Trump.",
-      "translated": false
+      "title": "이상적으로는 우리가 자유로운 쿠바를 보고 싶습니다. 그들은 우리가 시키는 대로 할 겁니다. 그리고 다음은 멕시코가 될 것입니다.\"라고 트럼프 대통령은 말했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21428",
@@ -286,8 +528,8 @@
       "publishedAt": "2026-12-28T15:40:47.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Slovak Prime Minister Robert Fico has landed in Moscow for talks with Putin.",
-      "translated": false
+      "title": "슬로바키아의 로베르트 피초 총리가 푸틴 대통령과의 회담을 위해 모스크바에 도착했다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46731",
@@ -297,8 +539,8 @@
       "publishedAt": "2026-12-28T15:36:56.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - Trump says Rubio holding talks with Cuba’s top leaders ‘today and tomorrow’",
-      "translated": false
+      "title": "속보 - 트럼프 대통령, 루비오 상원의원이 '오늘과 내일' 쿠바 최고 지도자들과 회담을 가질 것이라고 밝힘",
+      "translated": true
     },
     {
       "id": "insiderpaper:46730",
@@ -308,8 +550,8 @@
       "publishedAt": "2026-12-28T15:35:55.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "\"Cuba will be free.\" - President Donald J. Trump.",
-      "translated": false
+      "title": "쿠바는 자유로워질 것입니다.\" - 도널드 J. 트럼프 대통령",
+      "translated": true
     },
     {
       "id": "liveuamap:12934",
@@ -319,8 +561,8 @@
       "publishedAt": "2026-12-28T15:34:38.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Trump: We have not observed any activity at Pickaxe Mountain in Iran, and we are closely monitoring the area surrounding the site. https://iran.liveuamap.com/en/2026/28-december-15-trump-we-have-not-observed-any-activity-at",
-      "translated": false
+      "title": "트럼프: 우리는 이란의 픽액스산에서 어떠한 활동도 관찰하지 못했으며, 해당 지역 주변을 면밀히 감시하고 있습니다. https://iran.liveuamap.com/en/2026/28-december-15-trump-we-have-not-observed-any-activity-at",
+      "translated": true
     },
     {
       "id": "liveuamap:12933",
@@ -330,8 +572,8 @@
       "publishedAt": "2026-12-28T15:30:45.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Russian President Putin acknowledged during a phone call with Finnish President Alexander Stubb that the missile that violated Finnish airspace on December 23 was Russian and entered Finnish territory due to a technical malfunction. https:/",
-      "translated": false
+      "title": "푸틴 러시아 대통령은 알렉산더 스투브 핀란드 대통령과의 전화 통화에서 12월 23일 핀란드 영공을 침범한 미사일이 러시아 미사일이며 기술적 결함으로 인해 핀란드 영토에 진입했다고 인정했습니다. https:/",
+      "translated": true
     },
     {
       "id": "insiderpaper:46729",
@@ -341,8 +583,8 @@
       "publishedAt": "2026-12-28T15:30:21.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - Trump says US 'may go all the way' on Cuba",
-      "translated": false
+      "title": "속보 - 트럼프 대통령, 미국이 쿠바 문제에 대해 '끝까지 갈 수도 있다'고 발언",
+      "translated": true
     },
     {
       "id": "insiderpaper:46728",
@@ -352,8 +594,8 @@
       "publishedAt": "2026-12-28T15:29:10.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: President Trump says the Cuban regime spent large sums of money to stir up unrest in US state of Minnesota and fund the Black Lives Matter movement.",
-      "translated": false
+      "title": "속보: 트럼프 대통령은 쿠바 정부가 미국 미네소타주에서 소요 사태를 일으키고 '흑인 생명도 소중하다(Black Lives Matter)' 운동에 자금을 지원하기 위해 막대한 금액을 지출했다고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21427",
@@ -363,8 +605,8 @@
       "publishedAt": "2026-12-28T15:28:57.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "The moment a Russian Geran-5 jet-powered drone crashed in Poland.",
-      "translated": false
+      "title": "러시아의 제란-5 제트 엔진 드론이 폴란드에 추락한 순간",
+      "translated": true
     },
     {
       "id": "liveuamap:12932",
@@ -374,8 +616,8 @@
       "publishedAt": "2026-12-28T15:27:01.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "General Dan Caine: U.S. Air Force A-10 and F-15E strike aircraft and \"other assets\" are currently circling near Cuba, ready to strike if ordered. https://caribbean.liveuamap.com/en/2026/28-december-15-general-dan-caine-us-air-force-a10-and-",
-      "translated": false
+      "title": "댄 케인 장군: 현재 미국 공군의 A-10 및 F-15E 공격기 및 '기타 자산'이 쿠바 인근을 선회하며 명령이 떨어지면 공격할 준비를 하고 있습니다. https://caribbean.liveuamap.com/en/2026/28-december-15-general-dan-caine-us",
+      "translated": true
     },
     {
       "id": "insiderpaper:46727",
@@ -385,8 +627,8 @@
       "publishedAt": "2026-12-28T15:23:43.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING - US jets still airborne to protect interests in Cuba: top general",
-      "translated": false
+      "title": "속보 - 미국 전투기가 여전히 쿠바 내 미국의 이익을 보호하기 위해 비행 중이라고 밝힌 미군 최고위 장성",
+      "translated": true
     },
     {
       "id": "liveuamap:12931",
@@ -396,8 +638,8 @@
       "publishedAt": "2026-12-28T15:23:23.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "Trump on Cuba: I will probably be talking to the Cuban leadership, and we'll see what happens. And if it doesn't happen to our satisfaction, we're not finished. https://caribbean.liveuamap.com/en/2026/28-december-15-trump-on-cuba-i-will-pro",
-      "translated": false
+      "title": "쿠바에 대한 트럼프의 발언: 저는 아마도 쿠바 지도부와 대화를 나눌 것이며, 어떻게 될지 지켜볼 것입니다. 그리고 우리가 만족할 만한 결과가 나오지 않는다면, 우리는 아직 끝난 것이 아닙니다. https://caribbean.liveuamap.com/en/2026/28-december-",
+      "translated": true
     },
     {
       "id": "insiderpaper:46726",
@@ -407,8 +649,8 @@
       "publishedAt": "2026-12-28T15:22:54.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Secretary Rubio says process of change in Cuba 'must begin'",
-      "translated": false
+      "title": "속보: 루비오 장관, 쿠바의 변화 과정은 '시작되어야 한다'고 밝혀",
+      "translated": true
     },
     {
       "id": "liveuamap:12930",
@@ -418,8 +660,8 @@
       "publishedAt": "2026-12-28T15:20:45.000Z",
       "source": "Liveuamap",
       "region": "분쟁",
-      "title": "General Dan Caine: The U.S. military was \"prepared\" to evacuate Americans from the U.S. Embassy in Havana if ordered to do so. https://caribbean.liveuamap.com/en/2026/28-december-15-general-dan-caine-the-us-military-was-prepared",
-      "translated": false
+      "title": "댄 케인 장군: 미국군은 명령이 내려질 경우 아바나 주재 미국 대사관에서 미국인들을 대피시킬 \"준비\"가 되어 있었습니다. https://caribbean.liveuamap.com/en/2026/28-december-15-general-dan-caine-the-us-military-was",
+      "translated": true
     },
     {
       "id": "wartranslated:21426",
@@ -1409,248 +1651,6 @@
       "source": "WorldNews",
       "region": "종합",
       "title": "젤렌스키 대통령, 우크라이나가 처음으로 자국산 미사일만으로 러시아 공장 공격했다고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80088",
-      "titleOriginal": "Spain Arrests NGO Leaders for Allegedly Financing Hamas",
-      "url": "https://www.moroccoworldnews.com/2026/12/352735/spain-arrests-ngo-leaders-for-allegedly-financing-hamas/",
-      "lang": "en",
-      "publishedAt": "2026-12-27T18:19:28.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "스페인, 하마스 자금 지원 혐의로 NGO 지도자 체포",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21412",
-      "titleOriginal": "The Elektrodetal plant in Karachev, Bryansk Oblast, was attacked overnight, reportedly with Neptune missiles and at least two FP-7 ballistic missiles.",
-      "url": "https://t.me/wartranslated/21412",
-      "lang": "en",
-      "publishedAt": "2026-12-27T18:17:09.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "브랸스크주 카라체프에 위치한 엘렉트로데탈 공장이 밤새 공격을 받았으며, 네프튠 미사일과 FP-7 탄도미사일 최소 2발이 사용된 것으로 알려졌다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12906",
-      "titleOriginal": "A drone crashed near Erbil without exploding before reaching one of the Khabat Organization of Iranian Kurdistan's civilian camps, Bakhtiyar Azizi, a senior member of the Kurdish opposition group, told Rudaw English on Sunday. He added that",
-      "url": "https://iraq.liveuamap.com/en/2026/27-december-17-a-drone-crashed-near-erbil-without-exploding",
-      "lang": "en",
-      "publishedAt": "2026-12-27T18:06:37.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "이란 쿠르디스탄의 카밧 조직이 운영하는 민간인 캠프 중 한 곳에 도달하기 전에 폭발하지 않고 에르빌 인근에 추락한 드론이 있다고 쿠르드족 반정부 단체의 고위 인사인 바흐티야르 아지지가 지난 10일 루다우 잉글리시(Rudaw English)에 밝혔다. 그는 다음과 같이 덧붙였다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80087",
-      "titleOriginal": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-      "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-      "lang": "en",
-      "publishedAt": "2026-12-27T17:59:29.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "러시아의 공습으로 우크라이나에서 10명 사망, 폴란드와 몰도바는 드론 침입 신고",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92647",
-      "titleOriginal": "Scientists Figured Out How Much Alcohol You're Going to Drink This Holiday Season",
-      "url": "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas",
-      "lang": "en",
-      "publishedAt": "2026-12-27T16:44:42.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "과학자들이 이번 연말연시에 여러분이 마실 술의 양을 알아냈습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12905",
-      "titleOriginal": "Joint statement by Saudi Arabia, Qatar, Egypt, Kuwait, Pakistan, and Turkey: We express our deep concern over recent developments along Sudan's eastern border. https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-saudi-arab",
-      "url": "https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-saudi-arabia-qatar-egypt",
-      "lang": "en",
-      "publishedAt": "2026-12-27T16:30:39.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "사우디아라비아, 카타르, 이집트, 쿠웨이트, 파키스탄, 튀르키예의 공동 성명: 우리는 수단의 동부 국경을 따라 최근 발생한 사태에 대해 깊은 우려를 표명합니다. https://sudan.liveuamap.com/en/2026/27-december-16-joint-statement-by-",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80086",
-      "titleOriginal": "Iran says it will continue nuclear activities 'stronger than before'",
-      "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
-      "lang": "en",
-      "publishedAt": "2026-12-27T16:29:10.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "이란, \"이전보다 더 강력하게\" 핵 활동을 계속하겠다고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21407",
-      "titleOriginal": "Oko Gora says attacks on objects in Russia rose 55% in 2026 compared to 2025. The average range was 644 km and the maximum 2,804 km. At least one object was attacked on 261 days of the year, and the longest unbroken streak lasted 27 days.",
-      "url": "https://t.me/wartranslated/21407",
-      "lang": "en",
-      "publishedAt": "2026-12-27T16:13:29.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "오코 고라는 2026년 러시아 내 시설에 대한 공격이 2025년과 비교해 55% 증가했다고 밝혔습니다. 평균 사거리는 644km, 최대 사거리는 2,804km였습니다. 1년 중 261일 동안 적어도 한 곳의 시설이 공격을 받았으며, 가장 긴 연속 공격 기간은 27일이었습니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12904",
-      "titleOriginal": "The Caribbean Community (CARICOM) says it is willing to help ease rising tensions between the United States and Cuba. https://caribbean.liveuamap.com/en/2026/27-december-15-the-caribbean-community-caricom-says-it-is",
-      "url": "https://caribbean.liveuamap.com/en/2026/27-december-15-the-caribbean-community-caricom-says-it-is",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:40:50.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "카리브 공동체(CARICOM)는 미국과 쿠바 간의 긴장 고조를 완화하는 데 기꺼이 협력할 의향이 있다고 밝혔습니다. https://caribbean.liveuamap.com/en/2026/27-december-15-the-caribbean-community-caricom-says-it-",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12903",
-      "titleOriginal": "Sudanese Army repels attacks by \"Rapid Support Forces,\" announces control of Al-Qilab, Basunda and Keniya https://sudan.liveuamap.com/en/2026/27-december-14-sudanese-army-repels-attacks-by-rapid-support",
-      "url": "https://sudan.liveuamap.com/en/2026/27-december-14-sudanese-army-repels-attacks-by-rapid-support",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:38:30.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "수단 육군이 '신속대응군'의 공격을 격퇴하고 킬랍, 바순다, 케니야를 장악했다고 발표했습니다. https://sudan.liveuamap.com/en/2026/27-december-14-sudanese-army-repels-attacks-by-rapid-support",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46699",
-      "titleOriginal": "BREAKING - Caribbean bloc offers to act as 'diplomatic' mediator between Cuba and the United States: statement",
-      "url": "https://t.me/insiderpaper/46699",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:35:20.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 카리브해 연합이 쿠바와 미국 간 '외교적' 중재자 역할을 제안: 성명",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21406",
-      "titleOriginal": "Ukrainian Liutyi drone is flying low somewhere over Russia's Krasnodar Krai, DroneBomber reports.",
-      "url": "https://t.me/wartranslated/21406",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:22:33.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "드론봄버(DroneBomber)가 전한 바에 따르면, 우크라이나의 리우티이(Liutyi) 드론이 러시아 크라스노다르 크라이 상공 어딘가를 저공 비행하고 있다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92646",
-      "titleOriginal": "DNA Reveals a Mysterious Population Collapse in The Congo Rainforest 1,400 Years Ago",
-      "url": "https://www.sciencealert.com/dna-reveals-a-mysterious-population-collapse-in-the-congo-rainforest-1400-years-ago",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:14:06.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "DNA가 1,400년 전 콩고 열대우림에서 일어난 신비한 인구 감소를 밝혀내다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21404",
-      "titleOriginal": "For the first time, Ukrainian forces hit a target in Russia using only Ukrainian ballistic missile capabilities, Zelensky says. The target was the Elektrodetal plant in Bryansk region, and today's operation combined FP-5, Neptune, Sapsan an",
-      "url": "https://t.me/wartranslated/21404",
-      "lang": "en",
-      "publishedAt": "2026-12-27T14:52:24.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "젤렌스키 대통령은 우크라이나군이 처음으로 우크라이나의 탄도미사일 능력만으로 러시아 내 목표물을 타격했다고 밝혔습니다. 공격 목표는 브랸스크 지역의 '엘렉트로데탈' 공장이었으며, 이날 작전에는 FP-5, 네프튠, 삽산 등이 동원되었습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80085",
-      "titleOriginal": "Putin Says He Has ‘Certain Chemistry’ With Trump",
-      "url": "https://www.kyivpost.com/post/94057",
-      "lang": "en",
-      "publishedAt": "2026-12-27T14:44:24.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "푸틴 대통령, 트럼프 대통령과 '특정 화학적 반응'이 있다고 말해",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46698",
-      "titleOriginal": "JUST IN: Nobel laureate Geoffrey Hinton, known as the “Godfather of AI,” warns of a “very bleak future” if AI risks are not controlled, citing cyberattacks, AI-designed biological viruses, mass unemployment and the possibility of AI taking ",
-      "url": "https://t.me/insiderpaper/46698",
-      "lang": "en",
-      "publishedAt": "2026-12-27T14:02:51.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "방금 입수한 소식: 'AI의 대부'로 알려진 노벨상 수상자 제프리 힌턴이 사이버 공격, AI가 설계한 생물학적 바이러스, 대량 실업, AI가 인류를 지배할 가능성을 언급하며 AI의 위험이 통제되지 않을 경우 '매우 암울한 미래'가 펼쳐질 것이라고 경고했습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11077",
-      "titleOriginal": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "lang": "en",
-      "publishedAt": "2026-12-27T14:00:44.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "최신 Yoto Mini는 아이가 가장 좋아하는 (그리고 유일한) 기기입니다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12902",
-      "titleOriginal": "Poland's Government Security Center (RCB): \"WARNING! Russian air attack on Ukraine. The situation is being monitored. The readiness of Poland's Air Defense System has been raised. Expect further updates.\" The alert was sent to recipients in",
-      "url": "https://liveuamap.com/en/2026/27-december-13-polands-government-security-center-rcb-warning",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:54:18.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "폴란드 정부 보안 센터(RCB): \"경고! 우크라이나에 대한 러시아의 공습. 현재 상황을 모니터링하고 있습니다. 폴란드 방공 시스템의 대비 태세가 강화되었습니다. 추가 업데이트를 기다려 주십시오.\" 경보는 다음 지역의 수신자에게 전송되었습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80084",
-      "titleOriginal": "\"Unless you engage directly with Putin, this war is not going to end\": Finnish president explains why he called Putin in autumn",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069569/",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:29:10.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "푸틴과 직접 대화하지 않으면 이 전쟁은 끝나지 않을 것입니다.\" 핀란드 대통령이 가을에 푸틴에게 전화를 건 이유를 설명하다",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12901",
-      "titleOriginal": "Sustained airstrikes are targeting Houthi positions and incoming reinforcements along several fronts around the city of Taiz. https://yemen.liveuamap.com/en/2026/27-december-13-sustained-airstrikes-are-targeting-houthi",
-      "url": "https://yemen.liveuamap.com/en/2026/27-december-13-sustained-airstrikes-are-targeting-houthi",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:27:41.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "지속적인 공습이 타이즈시 주변 여러 전선에서 후티 반군의 진지와 지원군을 목표로 하고 있습니다. https://yemen.liveuamap.com/en/2026/27-december-13-sustained-airstrikes-are-targeting-houthi",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12900",
-      "titleOriginal": "Iraqi Counter-Terrorism Service: Our units are deployed across all governorates in coordination with the Office of the Commander-in-Chief of the Armed Forces. https://iraq.liveuamap.com/en/2026/27-december-13-iraqi-counterterrorism-service-",
-      "url": "https://iraq.liveuamap.com/en/2026/27-december-13-iraqi-counterterrorism-service-our-units-are",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:26:52.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "이라크 대테러부대: 우리 부대는 이라크군 총사령부와 협력하여 모든 주에 배치되어 있습니다. https://iraq.liveuamap.com/en/2026/27-december-13-iraqi-counterterrorism-service-",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12899",
-      "titleOriginal": "Houthi forces spokesman Brigadier General Yahya Al-Saeed: We have secured the center of Al-Musha district and most of its villages, as well as parts of Al-Sa'la district, including Hamdan, Thabat, Dar al-Nasr, Al-Krifa, Al-Qafe'a, Nabi Shua",
-      "url": "https://yemen.liveuamap.com/en/2026/27-december-12-houthi-forces-spokesman-brigadier-general",
-      "lang": "en",
-      "publishedAt": "2026-12-27T13:02:19.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "후티 반군 대변인 야히야 알사이드 준장: 우리는 알무샤 지구 중심부와 대부분의 마을, 그리고 함단, 사바트, 다르알나스르, 알크리파, 알카페아, 나비슈아를 포함한 알사알라 지구 일부 지역을 확보했습니다",
       "translated": true
     }
   ]
