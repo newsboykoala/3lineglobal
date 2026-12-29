@@ -1,8 +1,107 @@
 {
-  "updatedAt": "2026-12-29T02:11:37.320Z",
+  "updatedAt": "2026-12-29T09:54:10.632Z",
   "count": 150,
-  "translatedCount": 92,
+  "translatedCount": 84,
   "items": [
+    {
+      "id": "insiderpaper:46748",
+      "titleOriginal": "BREAKING: China urged companies to step up cybersecurity measures, following a spate of hacking incidents powered by AI that has resulted in significant financial losses",
+      "url": "https://insiderpaper.com/china-tells-firms-to-boost-cybersecurity-after-ai-hacking/",
+      "lang": "en",
+      "publishedAt": "2026-12-29T09:40:29.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "BREAKING: China urged companies to step up cybersecurity measures, following a spate of hacking incidents powered by AI that has resulted in significant financial losses",
+      "translated": false
+    },
+    {
+      "id": "sciencealert:92660",
+      "titleOriginal": "30-Year Study Challenges What We Thought About Ultra-Processed Foods",
+      "url": "https://www.sciencealert.com/ultra-processed-foods-may-not-be-as-bad-for-you-as-we-thought-depending-on-one-factor",
+      "lang": "en",
+      "publishedAt": "2026-12-29T09:33:20.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "30-Year Study Challenges What We Thought About Ultra-Processed Foods",
+      "translated": false
+    },
+    {
+      "id": "insiderpaper:46747",
+      "titleOriginal": "BREAKING: UK foreign minister says Britain 'can't support' US Cuba strikes",
+      "url": "https://t.me/insiderpaper/46747",
+      "lang": "en",
+      "publishedAt": "2026-12-29T08:38:08.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "BREAKING: UK foreign minister says Britain 'can't support' US Cuba strikes",
+      "translated": false
+    },
+    {
+      "id": "insiderpaper:46746",
+      "titleOriginal": "JUST IN - Several of Singapore’s leading private hospitals have restricted access to their websites following a cybersecurity breach, Bloomberg reports.",
+      "url": "https://t.me/insiderpaper/46746",
+      "lang": "en",
+      "publishedAt": "2026-12-29T08:07:17.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "JUST IN - Several of Singapore’s leading private hospitals have restricted access to their websites following a cybersecurity breach, Bloomberg reports.",
+      "translated": false
+    },
+    {
+      "id": "trtworld:15923",
+      "titleOriginal": "\"Stop the wars, the world needs peace\"",
+      "url": "https://t.me/trtworld/15923",
+      "lang": "en",
+      "publishedAt": "2026-12-29T07:59:47.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "\"Stop the wars, the world needs peace\"",
+      "translated": false
+    },
+    {
+      "id": "insiderpaper:46745",
+      "titleOriginal": "BREAKING: China warns Cuba situation could become 'even more dangerous' - AFP",
+      "url": "https://t.me/insiderpaper/46745",
+      "lang": "en",
+      "publishedAt": "2026-12-29T07:21:04.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "BREAKING: China warns Cuba situation could become 'even more dangerous' - AFP",
+      "translated": false
+    },
+    {
+      "id": "worldnews:80114",
+      "titleOriginal": "WORLD IN 5 POINTS",
+      "url": "https://t.me/worldnews/80114",
+      "lang": "en",
+      "publishedAt": "2026-12-29T07:04:46.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "WORLD IN 5 POINTS",
+      "translated": false
+    },
+    {
+      "id": "trtworld:15922",
+      "titleOriginal": "Follow our Daily News Brief for Tuesday, December 29th",
+      "url": "http://trt.world/cvst",
+      "lang": "en",
+      "publishedAt": "2026-12-29T06:08:08.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "Follow our Daily News Brief for Tuesday, December 29th",
+      "translated": false
+    },
+    {
+      "id": "sciencealert:92659",
+      "titleOriginal": "Treasure Trove of Rare Earth Minerals Ready to Be Unlocked From an Unexpected Source, Scientists Say",
+      "url": "https://www.sciencealert.com/treasure-trove-of-rare-earth-minerals-ready-to-be-unlocked-from-an-unexpected-source-scientists-say",
+      "lang": "en",
+      "publishedAt": "2026-12-29T05:02:12.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "Treasure Trove of Rare Earth Minerals Ready to Be Unlocked From an Unexpected Source, Scientists Say",
+      "translated": false
+    },
     {
       "id": "insiderpaper:46744",
       "titleOriginal": "BREAKING: US military says it destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
@@ -873,17 +972,6 @@
       "translated": false
     },
     {
-      "id": "worldnews:80110",
-      "titleOriginal": "WORLD IN 5 POINTS",
-      "url": "https://t.me/worldnews/80110",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:01:01.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "WORLD IN 5 POINTS",
-      "translated": false
-    },
-    {
       "id": "worldnews:80109",
       "titleOriginal": "World News is changing.",
       "url": "https://t.me/worldnews/80109",
@@ -1563,94 +1651,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "신규 - 트럼프 전 대통령은 AI 칩 판매를 중국에 제한하는 법안에 서명하지는 않겠지만 \"이 잘못된 법안이 통과되도록 허용\"할 것이라고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21417",
-      "titleOriginal": "Preliminary reports say missiles struck the aviation plant in Smolensk, which works for Russia’s defense industry.",
-      "url": "https://t.me/wartranslated/21417",
-      "lang": "en",
-      "publishedAt": "2026-12-27T21:35:31.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "예비 보고서에 따르면, 미사일이 러시아 방위 산업을 위해 가동되는 스몰렌스크의 항공기 공장을 강타했다고 합니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46700",
-      "titleOriginal": "BREAKING: President Trump says \"we have a chance to free Cuba\" – Fox",
-      "url": "https://t.me/insiderpaper/46700",
-      "lang": "en",
-      "publishedAt": "2026-12-27T21:08:34.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 트럼프 대통령이 \"우리는 쿠바를 해방시킬 기회가 있다\"고 말했습니다 – 폭스뉴스",
-      "translated": true
-    },
-    {
-      "id": "disclosetv:22470",
-      "titleOriginal": "NOW - Trump: \"We have a chance to free Cuba.\"",
-      "url": "https://t.me/disclosetv/22470",
-      "lang": "en",
-      "publishedAt": "2026-12-27T20:43:47.000Z",
-      "source": "Disclose.tv",
-      "region": "속보",
-      "title": "지금 - 트럼프: \"우리는 쿠바를 해방시킬 기회를 얻었습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21416",
-      "titleOriginal": "A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia.",
-      "url": "http://patreon.com/c/WarTranslated",
-      "lang": "en",
-      "publishedAt": "2026-12-27T20:31:41.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "현재 크림반도와 러시아 남부에 대규모 드론 및 미사일 공격이 진행되고 있으며, 크림반도 다리도 공격 대상에 포함되어 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80090",
-      "titleOriginal": "Russian drone that crashed in Poland was armed with a warhead",
-      "url": "https://tvpworld.com/97237169/crashed-russian-drone-in-poland-was-very-likely-a-geran-5-with-a-warhead",
-      "lang": "en",
-      "publishedAt": "2026-12-27T20:09:25.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "폴란드에 추락한 러시아 드론, 탄두 장착",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12908",
-      "titleOriginal": "Sudanese Defense Minister: Our border came under attack by 5,000 fighters and 500 combat vehicles from deep inside Ethiopian territory. https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
-      "url": "https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
-      "lang": "en",
-      "publishedAt": "2026-12-27T19:41:32.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "수단 국방장관: 에티오피아 영토 깊숙한 곳에서 5,000명의 전투원과 500대의 전투 차량이 우리 국경을 공격했습니다. https://sudan.liveuamap.com/en/2026/27-december-19-sudanese-defense-minister-our-border-came",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12907",
-      "titleOriginal": "Russian Defense Minister Andrei Belousov congratulated Lieutenant General Saddam Haftar on his appointment as Commander-in-Chief of the Libyan National Army. https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei",
-      "url": "https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei-belousov-congratulated",
-      "lang": "en",
-      "publishedAt": "2026-12-27T19:06:28.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "러시아의 안드레이 벨로우소프 국방부 장관이 사담 하프타르 중장을 리비아 국민군의 총사령관으로 임명된 것을 축하했습니다. https://libya.liveuamap.com/en/2026/27-december-18-russian-defense-minister-andrei",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80089",
-      "titleOriginal": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
-      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/?-v11=",
-      "lang": "en",
-      "publishedAt": "2026-12-27T18:29:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "젤렌스키 대통령, 우크라이나가 처음으로 자국산 미사일만으로 러시아 공장 공격했다고 밝혀",
       "translated": true
     }
   ]
