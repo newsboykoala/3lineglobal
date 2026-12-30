@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-29T23:09:41.608Z",
+  "updatedAt": "2026-12-30T03:39:14.813Z",
   "count": 150,
-  "translatedCount": 119,
+  "translatedCount": 150,
   "items": [
+    {
+      "id": "liveuamap:12953",
+      "titleOriginal": "U.S. Department of State on Cuba: Given the heightened tensions in Cuba, all Americans in Cuba should shelter in place and limit their visibility in public spaces. The security environment in Cuba is complex and can change quickly. The FAA ",
+      "url": "https://caribbean.liveuamap.com/en/2026/30-december-02-us-department-of-state-on-cuba-given-the-heightened",
+      "lang": "en",
+      "publishedAt": "2026-12-30T03:37:00.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "쿠바에 대한 미국 국무부의 입장: 쿠바의 긴장이 고조됨에 따라, 쿠바에 있는 모든 미국인은 현재 있는 곳에 머물며 공공장소에서의 노출을 제한해야 합니다. 쿠바의 치안 상황은 복잡하며 빠르게 변할 수 있습니다. 미국 연방항공청(FAA)",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12952",
+      "titleOriginal": "WSJ: Since the strike, Rubio has had a brief conversation with Raúl Rodríguez Castro, grandson of former Cuban President Raúl Castro. He intends to hold more talks in the coming days, according to people familiar with the conversation. http",
+      "url": "https://caribbean.liveuamap.com/en/2026/30-december-02-wsj-since-the-strike-rubio-has-had-a-brief",
+      "lang": "en",
+      "publishedAt": "2026-12-30T02:39:35.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "월스트리트저널: 파업 이후 루비오 상원의원은 전 쿠바 대통령인 라울 카스트로의 손자인 라울 로드리게스 카스트로와 짧은 대화를 나눴습니다. 대화에 정통한 사람들에 따르면, 그는 앞으로 며칠 동안 더 많은 대화를 가질 계획이라고 합니다. http",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80116",
+      "titleOriginal": "BREAKING: Kyiv hit by ballistic missiles",
+      "url": "https://t.me/worldnews/80116",
+      "lang": "en",
+      "publishedAt": "2026-12-30T02:08:47.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "속보: 키이우에 탄도미사일 공격",
+      "translated": true
+    },
+    {
+      "id": "theverge_news:11096",
+      "titleOriginal": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "lang": "en",
+      "publishedAt": "2026-12-29T23:25:36.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "트럼프 대통령의 쿠바 제재로 주요 에너지 수송 경로가 위험에 처하다",
+      "translated": true
+    },
     {
       "id": "theverge_news:11095",
       "titleOriginal": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -671,8 +715,8 @@
       "publishedAt": "2026-12-29T12:43:50.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - Multiple Dutch banks including, BNG Bank and Ayvens Bank, have shut down some of their online banking services amid cybersecurity threats, Reuters reports.",
-      "translated": false
+      "title": "최신 소식 - 로이터 통신에 따르면 BNG Bank와 Ayvens Bank를 포함한 여러 네덜란드 은행이 사이버 보안 위협으로 인해 일부 온라인 뱅킹 서비스를 중단했습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46753",
@@ -682,8 +726,8 @@
       "publishedAt": "2026-12-29T12:25:51.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "A US-born 11-year-old boy has been enthroned as Mongolia’s highest Buddhist spiritual leader, a decade after the Dalai Lama recognized him as a reincarnation of his predecessor",
-      "translated": false
+      "title": "미국에서 태어난 11세 소년이 달라이 라마가 그의 전임자의 환생으로 인정한 지 10년 만에 몽골의 최고 불교 영적 지도자로 즉위했습니다",
+      "translated": true
     },
     {
       "id": "sciencealert:92662",
@@ -693,8 +737,8 @@
       "publishedAt": "2026-12-29T12:22:49.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Afterlife study sees psychic mediums claim to have contacted aliens",
-      "translated": false
+      "title": "사후 세계 연구에서 영매사들이 외계인과 접촉했다고 주장하는 것을 확인",
+      "translated": true
     },
     {
       "id": "theverge_news:11087",
@@ -704,8 +748,8 @@
       "publishedAt": "2026-12-29T12:05:02.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "translated": false
+      "title": "2026년에 화제를 불러일으킨 영화들",
+      "translated": true
     },
     {
       "id": "sciencealert:92661",
@@ -715,8 +759,8 @@
       "publishedAt": "2026-12-29T11:52:25.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "NASA Is Monitoring a Vast, Growing Anomaly in Earth's Magnetic Field",
-      "translated": false
+      "title": "NASA가 지구 자기장의 거대하고 커져가는 이상 현상을 관측하고 있습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46752",
@@ -726,8 +770,8 @@
       "publishedAt": "2026-12-29T11:48:06.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;BREAKING: Cuban authorities have detained prominent dissident Manuel Cuesta following the US strikes against a naval shipyard in Havana, his group said Tuesday.",
-      "translated": false
+      "title": "lrm;속보: 쿠바 당국이 미국이 아바나의 해군 조선소를 공격한 데 이어 저명한 반체제 인사 마누엘 쿠에스타를 구금했다고 그의 단체가 화요일에 밝혔습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21434",
@@ -737,8 +781,8 @@
       "publishedAt": "2026-12-29T11:38:24.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "In the Toretsk direction, Russians on a quad bike panicked due to an approaching Ukrainian FPV drone and crashed at high speed into other Russians.",
-      "translated": false
+      "title": "토레츠크 방면에서 러시아군이 쿼드바이크를 타고 가던 중 다가오는 우크라이나 FPV 드론을 보고 당황하여 고속으로 다른 러시아군에게 돌진했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21433",
@@ -748,8 +792,8 @@
       "publishedAt": "2026-12-29T11:29:23.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "Russians attacked Zaporizhzhia. Russians destroyed residential buildings, a dormitory, a gas station, and an enterprise. There are dead and injured; rescuers are working at the scenes. Russians continue to terrorize the civilian population.",
-      "translated": false
+      "title": "러시아군이 자포리자를 공격했습니다. 러시아군은 주거 건물, 기숙사, 주유소, 기업을 파괴했습니다. 사망자와 부상자가 발생했으며, 구조대원들이 현장에서 구조 작업을 진행하고 있습니다. 러시아군은 민간인을 계속해서 공포에 떨게 하고 있습니다",
+      "translated": true
     },
     {
       "id": "theverge_news:11086",
@@ -759,8 +803,8 @@
       "publishedAt": "2026-12-29T11:15:50.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "translated": false
+      "title": "Anthropic, 사용자의 기기를 몰래 스캔한 Claude 기능을 제거하다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46751",
@@ -770,8 +814,8 @@
       "publishedAt": "2026-12-29T11:15:41.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "INDIA: At least nine banks have reported cybersecurity incidents in December 2026.",
-      "translated": false
+      "title": "인도: 2023년 12월, 최소 9개 은행이 사이버 보안 사고를 신고했습니다",
+      "translated": true
     },
     {
       "id": "wartranslated:21432",
@@ -781,8 +825,8 @@
       "publishedAt": "2026-12-29T11:09:48.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "The head of the Russian delegation at the negotiations, Medinsky, stated that a 700-for-700 prisoner exchange between Russia and Ukraine will take place from the 30th to the 31st.",
-      "translated": false
+      "title": "러시아 대표단의 수장인 메딘스키는 러시아와 우크라이나 간에 700대 700의 포로 교환이 30일부터 31일까지 이뤄질 것이라고 밝혔습니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46750",
@@ -792,8 +836,8 @@
       "publishedAt": "2026-12-29T10:40:42.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "lrm;A “carefully staged” border appearance by Bangladesh’s ousted prime minister Sheikh Hasina may have been facilitated by her host India, Dhaka said Tuesday, warning of the impact on already fraught bilateral ties.",
-      "translated": false
+      "title": "lrm;방글라데시의 실각한 셰이크 하시나 총리가 \"조심스럽게 연출된\" 국경 방문을 한 데 대해 인도 정부가 이를 지원했을 수 있다고 방글라데시 정부가 10일(화) 밝혔다. 또한, 이미 긴장된 양국 관계에 미칠 영향에 대해 경고했다",
+      "translated": true
     },
     {
       "id": "trtworld:15924",
@@ -803,8 +847,8 @@
       "publishedAt": "2026-12-29T10:25:22.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Protesters took to the streets in cities across the US on December 28 to oppose US strikes on Cuba, chanting “Hands off Cuba” and calling for an end to the attacks. Demonstrators braved wet and windy weather in some cities, with organisers ",
-      "translated": false
+      "title": "시위대는 12월 28일 미국 전역의 도시에서 거리로 나와 \"쿠바에 손대지 말라\"고 외치며 쿠바에 대한 미국의 공격에 반대하고 공격 중단을 촉구했습니다. 시위대는 일부 도시에서 비바람이 부는 날씨에도 불구하고 시위를 강행했으며, 주최 측은",
+      "translated": true
     },
     {
       "id": "insiderpaper:46748",
@@ -814,8 +858,8 @@
       "publishedAt": "2026-12-29T09:40:29.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: China urged companies to step up cybersecurity measures, following a spate of hacking incidents powered by AI that has resulted in significant financial losses",
-      "translated": false
+      "title": "속보: 중국, AI 기반 해킹 사건이 잇따라 발생해 막대한 재정적 손실을 초래한 데 따라 기업들에 사이버 보안 조치 강화 촉구",
+      "translated": true
     },
     {
       "id": "sciencealert:92660",
@@ -825,8 +869,8 @@
       "publishedAt": "2026-12-29T09:33:20.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "30-Year Study Challenges What We Thought About Ultra-Processed Foods",
-      "translated": false
+      "title": "초가공 식품에 대한 우리의 생각을 뒤집는 30년 연구",
+      "translated": true
     },
     {
       "id": "insiderpaper:46747",
@@ -836,8 +880,8 @@
       "publishedAt": "2026-12-29T08:38:08.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: UK foreign minister says Britain 'can't support' US Cuba strikes",
-      "translated": false
+      "title": "속보: 영국 외무장관, 영국이 미국의 쿠바 공격을 '지지할 수 없다'고 밝혀",
+      "translated": true
     },
     {
       "id": "insiderpaper:46746",
@@ -847,8 +891,8 @@
       "publishedAt": "2026-12-29T08:07:17.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - Several of Singapore’s leading private hospitals have restricted access to their websites following a cybersecurity breach, Bloomberg reports.",
-      "translated": false
+      "title": "속보 - 블룸버그의 보도에 따르면, 싱가포르의 주요 민간 병원 여러 곳이 사이버 보안 침해 사건이 발생한 후 웹사이트 접근을 제한하고 있습니다",
+      "translated": true
     },
     {
       "id": "trtworld:15923",
@@ -858,8 +902,8 @@
       "publishedAt": "2026-12-29T07:59:47.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "\"Stop the wars, the world needs peace\"",
-      "translated": false
+      "title": "전쟁을 멈춰라, 세상에는 평화가 필요하다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46745",
@@ -869,8 +913,8 @@
       "publishedAt": "2026-12-29T07:21:04.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: China warns Cuba situation could become 'even more dangerous' - AFP",
-      "translated": false
+      "title": "속보: 중국, 쿠바 상황이 '더욱 위험해질 수 있다'고 경고 - AFP",
+      "translated": true
     },
     {
       "id": "worldnews:80114",
@@ -880,8 +924,8 @@
       "publishedAt": "2026-12-29T07:04:46.000Z",
       "source": "WorldNews",
       "region": "종합",
-      "title": "WORLD IN 5 POINTS",
-      "translated": false
+      "title": "5가지 포인트로 알아보는 세계 소식",
+      "translated": true
     },
     {
       "id": "trtworld:15922",
@@ -891,8 +935,8 @@
       "publishedAt": "2026-12-29T06:08:08.000Z",
       "source": "TRT World",
       "region": "종합",
-      "title": "Follow our Daily News Brief for Tuesday, December 29th",
-      "translated": false
+      "title": "12월 29일 화요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
     },
     {
       "id": "sciencealert:92659",
@@ -902,8 +946,8 @@
       "publishedAt": "2026-12-29T05:02:12.000Z",
       "source": "ScienceAlert",
       "region": "과학",
-      "title": "Treasure Trove of Rare Earth Minerals Ready to Be Unlocked From an Unexpected Source, Scientists Say",
-      "translated": false
+      "title": "과학자들에 따르면, 예상치 못한 곳에서 희토류 광물의 보고가 발견될 준비가 되어 있다고 합니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46744",
@@ -1562,8 +1606,8 @@
       "publishedAt": "2026-12-28T15:20:17.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "This morning, the US struck Cuba using F-35 fighter jets, targeting a naval shipyard and a military facility in the port of Havana, and announced the destruction of Cuba's strike drone and missile program. In response, Cuba has currently se",
-      "translated": false
+      "title": "오늘 아침 미국은 F-35 전투기를 동원해 아바나 항의 해군 조선소와 군사 시설을 공격했으며, 쿠바의 공격용 드론 및 미사일 프로그램을 파괴했다고 발표했습니다. 이에 대응하여 쿠바는 현재..",
+      "translated": true
     },
     {
       "id": "insiderpaper:46725",
@@ -1573,8 +1617,8 @@
       "publishedAt": "2026-12-28T15:17:47.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "JUST IN - President Trump: \"All options are always on the table to protect and defend the American people. And we're willing to talk to them [Cuba] for a short period of time, but then we're going to act.\"",
-      "translated": false
+      "title": "속보 - 트럼프 대통령: \"미국 국민을 보호하고 지키기 위해 모든 옵션이 항상 준비되어 있습니다. 그리고 우리는 잠시 동안 그들[쿠바]과 대화할 의향이 있지만, 그 후에는 행동에 나설 것입니다",
+      "translated": true
     },
     {
       "id": "insiderpaper:46724",
@@ -1584,8 +1628,8 @@
       "publishedAt": "2026-12-28T15:15:48.000Z",
       "source": "Insider Paper",
       "region": "속보",
-      "title": "BREAKING: Trump warns Cuba of 'crippling, devastating' attack if it retaliates",
-      "translated": false
+      "title": "속보: 트럼프 대통령, 쿠바가 보복할 경우 '치명적이고 파괴적인' 공격을 가하겠다고 경고",
+      "translated": true
     },
     {
       "id": "theverge_news:11083",
@@ -1595,8 +1639,8 @@
       "publishedAt": "2026-12-28T15:15:21.000Z",
       "source": "The Verge",
       "region": "테크",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "translated": false
+      "title": "트럼프, AI 수출 규제 강화 법안 서명 거부 — 하지만 법제화는 허용",
+      "translated": true
     },
     {
       "id": "wartranslated:21425",
@@ -1606,52 +1650,8 @@
       "publishedAt": "2026-12-28T15:12:18.000Z",
       "source": "War Translated",
       "region": "분쟁",
-      "title": "A member of the Ukrainian negotiating team, Arakhamia, announced that another 700 people will return to Ukraine on December 30.",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46723",
-      "titleOriginal": "BREAKING - Trump says Cuba was being used as base by ‘foreign powers’",
-      "url": "https://insiderpaper.com/trump-says-cuba-was-being-used-as-base-by-foreign-powers/",
-      "lang": "en",
-      "publishedAt": "2026-12-28T15:09:28.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING - Trump says Cuba was being used as base by ‘foreign powers’",
-      "translated": false
-    },
-    {
-      "id": "liveuamap:12929",
-      "titleOriginal": "Trump on Cuba: Our patience is not unlimited. We want something to happen. We want Cuba to be fixed. We want Cuba to be open, free, and we want our people to be able to go back. https://caribbean.liveuamap.com/en/2026/28-december-15-trump-o",
-      "url": "https://caribbean.liveuamap.com/en/2026/28-december-15-trump-on-cuba-our-patience-is-not-unlimited",
-      "lang": "en",
-      "publishedAt": "2026-12-28T15:09:00.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "Trump on Cuba: Our patience is not unlimited. We want something to happen. We want Cuba to be fixed. We want Cuba to be open, free, and we want our people to be able to go back. https://caribbean.liveuamap.com/en/2026/28-december-15-trump-o",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46722",
-      "titleOriginal": "JUST IN - UN chief says US strikes on Cuba a 'violation of international law'",
-      "url": "https://t.me/insiderpaper/46722",
-      "lang": "en",
-      "publishedAt": "2026-12-28T15:06:59.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "JUST IN - UN chief says US strikes on Cuba a 'violation of international law'",
-      "translated": false
-    },
-    {
-      "id": "insiderpaper:46721",
-      "titleOriginal": "BREAKING: President Trump on Cuba strikes: \"It was a flawless performance. I want to thank our great military once again. They are unparalleled. There's nobody close.\"",
-      "url": "https://t.me/insiderpaper/46721",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:57:32.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "BREAKING: President Trump on Cuba strikes: \"It was a flawless performance. I want to thank our great military once again. They are unparalleled. There's nobody close.\"",
-      "translated": false
+      "title": "우크라이나 협상팀의 일원인 아라함미아는 12월 30일에 700명이 더 우크라이나로 돌아올 것이라고 발표했습니다",
+      "translated": true
     }
   ]
 }
