@@ -1,8 +1,74 @@
 {
-  "updatedAt": "2026-12-31T00:35:03.227Z",
+  "updatedAt": "2026-12-31T07:43:37.928Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "trtworld:15933",
+      "titleOriginal": "Follow our Daily News Brief for Thursday, December 31st",
+      "url": "http://trt.world/cvsj",
+      "lang": "en",
+      "publishedAt": "2026-12-31T07:23:49.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "12월 31일 목요일 데일리 뉴스 브리프를 확인하세요",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80121",
+      "titleOriginal": "WORLD IN 5 POINTS",
+      "url": "https://t.me/worldnews/80121",
+      "lang": "en",
+      "publishedAt": "2026-12-31T07:04:38.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "5가지 포인트로 알아보는 세계 소식",
+      "translated": true
+    },
+    {
+      "id": "insiderpaper:46794",
+      "titleOriginal": "Peter Walker, best known as the iconic “Marlboro Man,” has died aged 99.",
+      "url": "https://t.me/insiderpaper/46794",
+      "lang": "en",
+      "publishedAt": "2026-12-31T06:47:04.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "상징적인 '말보로 맨'으로 가장 잘 알려진 피터 워커가 99세의 나이로 사망했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92674",
+      "titleOriginal": "Breakthrough Lets Physicists 'See' an Atom's Quantum State Without Shining Light on It",
+      "url": "https://www.sciencealert.com/breakthrough-lets-physicists-see-an-atoms-quantum-state-without-shining-light-on-it",
+      "lang": "en",
+      "publishedAt": "2026-12-31T05:30:24.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "물리학자들이 원자에 빛을 비추지 않고도 원자의 양자 상태를 '볼 수 있게' 해주는 획기적인 발견",
+      "translated": true
+    },
+    {
+      "id": "trtworld:15932",
+      "titleOriginal": "A man parachuted from Italy’s iconic Leaning Tower of Pisa carrying what appears to be a Palestinian flag. He reportedly entered the monument with a standard admission ticket, bypassed security checks and now faces a fine of up to $10,500.",
+      "url": "https://t.me/trtworld/15932",
+      "lang": "en",
+      "publishedAt": "2026-12-31T04:33:02.000Z",
+      "source": "TRT World",
+      "region": "종합",
+      "title": "한 남성이 팔레스타인 국기로 보이는 것을 들고 이탈리아의 상징적인 피사의 사탑에서 낙하산을 타고 뛰어내렸습니다. 그는 일반 입장권을 소지하고 기념탑에 입장했으며, 보안 검색을 통과하지 않고 이제 최대 10,500달러의 벌금에 처해질 것으로 알려졌습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80120",
+      "titleOriginal": "BREAKING: Missile toward Riyadh intercepted",
+      "url": "https://t.me/worldnews/80120",
+      "lang": "en",
+      "publishedAt": "2026-12-31T02:08:54.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "속보: 리야드를 향한 미사일이 요격됨",
+      "translated": true
+    },
     {
       "id": "theverge_news:11104",
       "titleOriginal": "The EPA won’t pull the plug on its online archive just yet",
@@ -818,17 +884,6 @@
       "translated": true
     },
     {
-      "id": "worldnews:80117",
-      "titleOriginal": "WORLD IN 5 POINTS",
-      "url": "https://t.me/worldnews/80117",
-      "lang": "en",
-      "publishedAt": "2026-12-30T07:05:27.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "5가지 포인트로 알아보는 세계 소식",
-      "translated": true
-    },
-    {
       "id": "trtworld:15928",
       "titleOriginal": "Follow our Daily News Brief for Wednesday, December 30th",
       "url": "http://trt.world/cvsq",
@@ -1596,61 +1651,6 @@
       "source": "ScienceAlert",
       "region": "과학",
       "title": "NASA가 지구 자기장의 거대하고 커져가는 이상 현상을 관측하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46752",
-      "titleOriginal": "lrm;BREAKING: Cuban authorities have detained prominent dissident Manuel Cuesta following the US strikes against a naval shipyard in Havana, his group said Tuesday.",
-      "url": "https://insiderpaper.com/cuban-dissident-group-says-its-leader-detained-after-us-strike/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:48:06.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;속보: 쿠바 당국이 미국이 아바나의 해군 조선소를 공격한 데 이어 저명한 반체제 인사 마누엘 쿠에스타를 구금했다고 그의 단체가 화요일에 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21434",
-      "titleOriginal": "In the Toretsk direction, Russians on a quad bike panicked due to an approaching Ukrainian FPV drone and crashed at high speed into other Russians.",
-      "url": "https://t.me/wartranslated/21434",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:38:24.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "토레츠크 방면에서 러시아군이 쿼드바이크를 타고 가던 중 다가오는 우크라이나 FPV 드론을 보고 당황하여 고속으로 다른 러시아군에게 돌진했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21433",
-      "titleOriginal": "Russians attacked Zaporizhzhia. Russians destroyed residential buildings, a dormitory, a gas station, and an enterprise. There are dead and injured; rescuers are working at the scenes. Russians continue to terrorize the civilian population.",
-      "url": "https://t.me/wartranslated/21433",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:29:23.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아군이 자포리자를 공격했습니다. 러시아군은 주거 건물, 기숙사, 주유소, 기업을 파괴했습니다. 사망자와 부상자가 발생했으며, 구조대원들이 현장에서 구조 작업을 진행하고 있습니다. 러시아군은 민간인을 계속해서 공포에 떨게 하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "theverge_news:11086",
-      "titleOriginal": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:15:50.000Z",
-      "source": "The Verge",
-      "region": "테크",
-      "title": "Anthropic, 사용자의 기기를 몰래 스캔한 Claude 기능을 제거하다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46751",
-      "titleOriginal": "INDIA: At least nine banks have reported cybersecurity incidents in December 2026.",
-      "url": "https://t.me/insiderpaper/46751",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:15:41.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "인도: 2023년 12월, 최소 9개 은행이 사이버 보안 사고를 신고했습니다",
       "translated": true
     }
   ]
