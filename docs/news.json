@@ -1,8 +1,52 @@
 {
-  "updatedAt": "2026-12-31T16:00:32.695Z",
+  "updatedAt": "2026-12-31T22:02:55.643Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "theverge_news:11108",
+      "titleOriginal": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "lang": "en",
+      "publishedAt": "2026-12-31T19:30:01.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "캘리포니아 폭풍우로 인해 로즈 퍼레이드가 연기될 만큼 심각했던 이유",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80122",
+      "titleOriginal": "WHAT CHANGED TODAY",
+      "url": "https://t.me/worldnews/80122",
+      "lang": "en",
+      "publishedAt": "2026-12-31T19:09:29.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "오늘 변경된 사항",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92681",
+      "titleOriginal": "Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn",
+      "url": "https://www.sciencealert.com/three-days-of-the-year-stand-out-for-heart-related-deaths-in-the-us-experts-warn",
+      "lang": "en",
+      "publishedAt": "2026-12-31T18:51:26.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "전문가들이 경고하는 미국 내 심장 관련 사망이 두드러지는 1년에 3일",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12969",
+      "titleOriginal": "President Trump told Axios in a brief phone call Thursday that he hasn't decided yet whether to relaunch major strikes against Iran https://iran.liveuamap.com/en/2026/31-december-18-president-trump-told-axios-in-a-brief-phone",
+      "url": "https://iran.liveuamap.com/en/2026/31-december-18-president-trump-told-axios-in-a-brief-phone",
+      "lang": "en",
+      "publishedAt": "2026-12-31T18:22:05.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "트럼프 대통령은 목요일 짧은 전화 통화에서 Axios에 아직 이란에 대한 대규모 공격을 재개할지 여부를 결정하지 않았다고 밝혔습니다. https://iran.liveuamap.com/en/2026/31-december-18-president-trump-told-axios-in-a-bri",
+      "translated": true
+    },
     {
       "id": "insiderpaper:46805",
       "titleOriginal": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
@@ -364,17 +408,6 @@
       "source": "ScienceAlert",
       "region": "과학",
       "title": "알츠하이머병의 초기 징후가 말하는 방식에 숨어 있을 수 있습니다",
-      "translated": true
-    },
-    {
-      "id": "worldnews:80118",
-      "titleOriginal": "WHAT CHANGED TODAY",
-      "url": "https://t.me/worldnews/80118",
-      "lang": "en",
-      "publishedAt": "2026-12-30T19:09:33.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "오늘 변경된 사항",
       "translated": true
     },
     {
@@ -1618,39 +1651,6 @@
       "source": "Liveuamap",
       "region": "분쟁",
       "title": "미국 국무부의 딜런 존슨 차관보는 미국과 쿠바가 필요 시 아바나 주재 미국 대사관 직원들의 '질서 있는 철수'에 대해 논의하고 있다고 밝혔습니다. https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12943",
-      "titleOriginal": "Trump: Iran is desperate to make a deal, which will be legendary for the United States and, indeed, the world, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and sco",
-      "url": "https://iran.liveuamap.com/en/2026/29-december-14-trump-iran-is-desperate-to-make-a-deal-which",
-      "lang": "en",
-      "publishedAt": "2026-12-29T14:46:53.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "트럼프: 이란은 미국, 그리고 사실상 전 세계에 있어 전설적인 합의를 이루기 위해 필사적이지만, 민주당이 공화당에 온갖 형태의 보복과 제재를 가하겠다고 끊임없이 위협하고 있기 때문에 버티고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92664",
-      "titleOriginal": "One Factor Could Mean Having a Romantic Partner Matters Less to Your Life Satisfaction",
-      "url": "https://www.sciencealert.com/one-factor-could-mean-having-a-romantic-partner-matters-less-to-your-life-satisfaction",
-      "lang": "en",
-      "publishedAt": "2026-12-29T14:33:10.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "한 가지 요인으로 인해 로맨틱한 파트너가 삶의 만족도에 덜 영향을 미칠 수 있습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46760",
-      "titleOriginal": "BREAKING: Trump says 'Iran is desperate to make a deal'",
-      "url": "https://t.me/insiderpaper/46760",
-      "lang": "en",
-      "publishedAt": "2026-12-29T14:33:03.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 트럼프 대통령, '이란이 필사적으로 협상을 원하고 있다'고 발언",
       "translated": true
     }
   ]
