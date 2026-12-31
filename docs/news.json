@@ -1,8 +1,107 @@
 {
-  "updatedAt": "2026-12-30T19:06:12.373Z",
+  "updatedAt": "2026-12-31T00:35:03.227Z",
   "count": 150,
   "translatedCount": 150,
   "items": [
+    {
+      "id": "theverge_news:11104",
+      "titleOriginal": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "lang": "en",
+      "publishedAt": "2026-12-30T23:00:52.000Z",
+      "source": "The Verge",
+      "region": "테크",
+      "title": "EPA는 아직 온라인 아카이브를 중단하지 않을 것입니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22527",
+      "titleOriginal": "JUST IN - NSA is urging organizations to rapidly transition away from vulnerable cryptographic algorithms, including elliptic curve cryptography, following mathematical breakthroughs at leading U.S. AI labs.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "lang": "en",
+      "publishedAt": "2026-12-30T22:35:39.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "최신 소식 - 미국 국가안보국(NSA)이 주요 미국 AI 연구소에서 이루어진 수학적 돌파구에 따라 타원곡선 암호화(ECC)를 포함한 취약한 암호화 알고리즘에서 신속하게 전환할 것을 조직에 촉구하고 있습니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22526",
+      "titleOriginal": "NOW - Californian AG, Rob Bonta, says that \"companies cannot break the law and use innovation as an excuse... it's our duty and our responsibility to make sure children are safe offline and online,\" as Snap Inc agrees to pay up to $500M set",
+      "url": "https://www.disclose.tv/id/mta9qac05w/",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:50:25.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "현재 - 캘리포니아주 법무장관 롭 본타(Rob Bonta)는 \"기업이 법을 위반하고 혁신을 핑계로 삼을 수 없다... 아이들이 오프라인과 온라인에서 안전하도록 하는 것이 우리의 의무이자 책임\"이라고 말하며, Snap Inc.가 최대 5억 달러의 합의금을 지불하기로 합의했습니다",
+      "translated": true
+    },
+    {
+      "id": "liveuamap:12968",
+      "titleOriginal": "The Israeli military is on alert for a possible decision by President Trump to launch strikes against Iran. Plans drawn up jointly with U.S. CENTCOM envision a joint offensive, with Israel expected to join if Washington decides to attack, I",
+      "url": "https://iran.liveuamap.com/en/2026/30-december-21-the-israeli-military-is-on-alert-for-a-possible",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:43:00.000Z",
+      "source": "Liveuamap",
+      "region": "분쟁",
+      "title": "이스라엘군은 트럼프 대통령이 이란에 대한 공격을 개시할 가능성에 대비해 경계 태세를 갖추고 있다. 미국 중부사령부(CENTCOM)와 공동으로 수립한 계획은 공동 공격을 상정하고 있으며, 워싱턴이 공격을 결정할 경우 이스라엘이 동참할 것으로 예상됩니다",
+      "translated": true
+    },
+    {
+      "id": "disclosetv:22525",
+      "titleOriginal": "JUST IN - Trump to convene meeting with national security team as he considers to resume major combat operations against Iran.",
+      "url": "https://www.disclose.tv/id/eq8u9esund/",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:11:54.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "속보 - 트럼프 대통령, 이란에 대한 주요 전투 작전 재개를 고려하며 국가 안보팀과의 회의 소집 예정",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21465",
+      "titleOriginal": "At 11:01 PM Kyiv time, the New Year truce began, which will end at 11:01 PM on January 1. This is the second of three stages of the planned ceasefire. At the same time, monitoring channels warn that after it ends, Russia may be preparing a ",
+      "url": "https://t.me/wartranslated/21465",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:08:11.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "키이우 시간으로 오후 11시 1분에 새해 휴전이 시작되었으며, 1월 1일 오후 11시 1분에 종료될 예정입니다. 이번 휴전은 계획된 휴전의 세 단계 중 두 번째 단계입니다. 동시에, 모니터링 채널들은 휴전이 종료된 후 러시아가 다음과 같은 조치를 준비하고 있을 수 있다고 경고합니다",
+      "translated": true
+    },
+    {
+      "id": "wartranslated:21464",
+      "titleOriginal": "Deputy Head of the Office of the President, Iryna Vereshchuk, reported that Russia has confirmed the captivity of 178 Ukrainian civilian women. Ukraine handed their list over to the Russian side and proposed a mechanism for their priority r",
+      "url": "http://patreon.com/c/WarTranslated",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:04:45.000Z",
+      "source": "War Translated",
+      "region": "분쟁",
+      "title": "이리나 베레슈크 대통령실 부실장은 러시아가 우크라이나 민간인 여성 178명이 억류 중임을 확인했다고 밝혔습니다. 우크라이나는 러시아 측에 이들의 명단을 전달하고 이들의 우선 석방을 위한 메커니즘을 제안했습니다",
+      "translated": true
+    },
+    {
+      "id": "sciencealert:92673",
+      "titleOriginal": "An Early Signal of Alzheimer's May Be Hidden in The Way You Speak",
+      "url": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:10:42.000Z",
+      "source": "ScienceAlert",
+      "region": "과학",
+      "title": "알츠하이머병의 초기 징후가 말하는 방식에 숨어 있을 수 있습니다",
+      "translated": true
+    },
+    {
+      "id": "worldnews:80118",
+      "titleOriginal": "WHAT CHANGED TODAY",
+      "url": "https://t.me/worldnews/80118",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:09:33.000Z",
+      "source": "WorldNews",
+      "region": "종합",
+      "title": "오늘 변경된 사항",
+      "translated": true
+    },
     {
       "id": "liveuamap:12967",
       "titleOriginal": "Cuba's ambassador to the UN told Bloomberg: We have not held any talks with Washington before or after the attack, and we remain ready to negotiate. https://caribbean.liveuamap.com/en/2026/30-december-18-cubas-ambassador-to-the-un-told-bloo",
@@ -950,17 +1049,6 @@
       "translated": true
     },
     {
-      "id": "worldnews:80115",
-      "titleOriginal": "WHAT CHANGED TODAY",
-      "url": "https://t.me/worldnews/80115",
-      "lang": "en",
-      "publishedAt": "2026-12-29T19:10:01.000Z",
-      "source": "WorldNews",
-      "region": "종합",
-      "title": "오늘 변경된 사항",
-      "translated": true
-    },
-    {
       "id": "sciencealert:92666",
       "titleOriginal": "Scientists Made People Temporarily Forget How to Ride a Bike in Just 5 Minutes",
       "url": "https://www.sciencealert.com/scientists-made-people-temporarily-forget-how-to-ride-a-bike-in-just-5-minutes",
@@ -1563,94 +1651,6 @@
       "source": "Insider Paper",
       "region": "속보",
       "title": "인도: 2023년 12월, 최소 9개 은행이 사이버 보안 사고를 신고했습니다",
-      "translated": true
-    },
-    {
-      "id": "wartranslated:21432",
-      "titleOriginal": "The head of the Russian delegation at the negotiations, Medinsky, stated that a 700-for-700 prisoner exchange between Russia and Ukraine will take place from the 30th to the 31st.",
-      "url": "https://t.me/wartranslated/21432",
-      "lang": "en",
-      "publishedAt": "2026-12-29T11:09:48.000Z",
-      "source": "War Translated",
-      "region": "분쟁",
-      "title": "러시아 대표단의 수장인 메딘스키는 러시아와 우크라이나 간에 700대 700의 포로 교환이 30일부터 31일까지 이뤄질 것이라고 밝혔습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46750",
-      "titleOriginal": "lrm;A “carefully staged” border appearance by Bangladesh’s ousted prime minister Sheikh Hasina may have been facilitated by her host India, Dhaka said Tuesday, warning of the impact on already fraught bilateral ties.",
-      "url": "https://insiderpaper.com/bangladesh-concerned-india-helped-hasinas-staged-return-bid/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T10:40:42.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "lrm;방글라데시의 실각한 셰이크 하시나 총리가 \"조심스럽게 연출된\" 국경 방문을 한 데 대해 인도 정부가 이를 지원했을 수 있다고 방글라데시 정부가 10일(화) 밝혔다. 또한, 이미 긴장된 양국 관계에 미칠 영향에 대해 경고했다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15924",
-      "titleOriginal": "Protesters took to the streets in cities across the US on December 28 to oppose US strikes on Cuba, chanting “Hands off Cuba” and calling for an end to the attacks. Demonstrators braved wet and windy weather in some cities, with organisers ",
-      "url": "https://t.me/trtworld/15924",
-      "lang": "en",
-      "publishedAt": "2026-12-29T10:25:22.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "시위대는 12월 28일 미국 전역의 도시에서 거리로 나와 \"쿠바에 손대지 말라\"고 외치며 쿠바에 대한 미국의 공격에 반대하고 공격 중단을 촉구했습니다. 시위대는 일부 도시에서 비바람이 부는 날씨에도 불구하고 시위를 강행했으며, 주최 측은",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46748",
-      "titleOriginal": "BREAKING: China urged companies to step up cybersecurity measures, following a spate of hacking incidents powered by AI that has resulted in significant financial losses",
-      "url": "https://insiderpaper.com/china-tells-firms-to-boost-cybersecurity-after-ai-hacking/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T09:40:29.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 중국, AI 기반 해킹 사건이 잇따라 발생해 막대한 재정적 손실을 초래한 데 따라 기업들에 사이버 보안 조치 강화 촉구",
-      "translated": true
-    },
-    {
-      "id": "sciencealert:92660",
-      "titleOriginal": "30-Year Study Challenges What We Thought About Ultra-Processed Foods",
-      "url": "https://www.sciencealert.com/ultra-processed-foods-may-not-be-as-bad-for-you-as-we-thought-depending-on-one-factor",
-      "lang": "en",
-      "publishedAt": "2026-12-29T09:33:20.000Z",
-      "source": "ScienceAlert",
-      "region": "과학",
-      "title": "초가공 식품에 대한 우리의 생각을 뒤집는 30년 연구",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46747",
-      "titleOriginal": "BREAKING: UK foreign minister says Britain 'can't support' US Cuba strikes",
-      "url": "https://t.me/insiderpaper/46747",
-      "lang": "en",
-      "publishedAt": "2026-12-29T08:38:08.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보: 영국 외무장관, 영국이 미국의 쿠바 공격을 '지지할 수 없다'고 밝혀",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46746",
-      "titleOriginal": "JUST IN - Several of Singapore’s leading private hospitals have restricted access to their websites following a cybersecurity breach, Bloomberg reports.",
-      "url": "https://t.me/insiderpaper/46746",
-      "lang": "en",
-      "publishedAt": "2026-12-29T08:07:17.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 블룸버그의 보도에 따르면, 싱가포르의 주요 민간 병원 여러 곳이 사이버 보안 침해 사건이 발생한 후 웹사이트 접근을 제한하고 있습니다",
-      "translated": true
-    },
-    {
-      "id": "trtworld:15923",
-      "titleOriginal": "\"Stop the wars, the world needs peace\"",
-      "url": "https://t.me/trtworld/15923",
-      "lang": "en",
-      "publishedAt": "2026-12-29T07:59:47.000Z",
-      "source": "TRT World",
-      "region": "종합",
-      "title": "전쟁을 멈춰라, 세상에는 평화가 필요하다",
       "translated": true
     }
   ]
