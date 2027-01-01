@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-31T22:02:55.643Z",
+  "updatedAt": "2027-01-01T03:02:34.671Z",
   "count": 150,
-  "translatedCount": 150,
+  "translatedCount": 145,
   "items": [
+    {
+      "id": "disclosetv:22531",
+      "titleOriginal": "NOW - Reporter: \"Do you think you can end the war in Iran without putting boots on the ground?\"",
+      "url": "https://t.me/disclosetv/22531",
+      "lang": "en",
+      "publishedAt": "2027-01-01T01:56:56.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "NOW - Reporter: \"Do you think you can end the war in Iran without putting boots on the ground?\"",
+      "translated": false
+    },
+    {
+      "id": "disclosetv:22530",
+      "titleOriginal": "NEW - At least 31 dead and 25 missing, after an avalanche in Kashmir.",
+      "url": "https://www.disclose.tv/id/xx6new4inu/",
+      "lang": "en",
+      "publishedAt": "2027-01-01T01:43:27.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "NEW - At least 31 dead and 25 missing, after an avalanche in Kashmir.",
+      "translated": false
+    },
+    {
+      "id": "disclosetv:22529",
+      "titleOriginal": "NOW - Rubio and Musk walk in together at Trump's New Year's Eve party at Mar-a-Lago.",
+      "url": "https://t.me/disclosetv/22529",
+      "lang": "en",
+      "publishedAt": "2027-01-01T01:41:30.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "NOW - Rubio and Musk walk in together at Trump's New Year's Eve party at Mar-a-Lago.",
+      "translated": false
+    },
+    {
+      "id": "disclosetv:22528",
+      "titleOriginal": "JUST IN - CENTCOM denies reports of renewed U.S. attacks against Iran tonight: \"Fake news. No U.S. strikes.\" — NewsNation",
+      "url": "https://t.me/disclosetv/22528",
+      "lang": "en",
+      "publishedAt": "2027-01-01T00:25:36.000Z",
+      "source": "Disclose.tv",
+      "region": "속보",
+      "title": "JUST IN - CENTCOM denies reports of renewed U.S. attacks against Iran tonight: \"Fake news. No U.S. strikes.\" — NewsNation",
+      "translated": false
+    },
+    {
+      "id": "insiderpaper:46806",
+      "titleOriginal": "BREAKING: Trump says he has signed an order implementing the Communist Control Act of 1954, targeting organizations seeking to illegally overthrow the U.S. government or conspire with Cuba’s communist regime.",
+      "url": "https://t.me/insiderpaper/46806",
+      "lang": "en",
+      "publishedAt": "2026-12-31T23:52:52.000Z",
+      "source": "Insider Paper",
+      "region": "속보",
+      "title": "BREAKING: Trump says he has signed an order implementing the Communist Control Act of 1954, targeting organizations seeking to illegally overthrow the U.S. government or conspire with Cuba’s communist regime.",
+      "translated": false
+    },
     {
       "id": "theverge_news:11108",
       "titleOriginal": "What made California storms bad enough to postpone the Rose Parade",
@@ -1596,61 +1651,6 @@
       "source": "Disclose.tv",
       "region": "속보",
       "title": "지금 - 제프리 삭스는 유엔 긴급 회의에서 연설하며, 미국이 쿠바를 공격한 것을 규탄하는 결의안에 대해 안보리가 투표하고 각국이 유엔 헌장을 수호할 것을 촉구하며 \"유엔은 미국의 장난감이 아니다\"라고 덧붙였습니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46763",
-      "titleOriginal": "BREAKING - The United States extended a ban on commercial flights by American carriers over Cuba until 1900 GMT on Tuesday, which would be 3:00 pm in Havana, in the wake of US strikes on the island.",
-      "url": "https://insiderpaper.com/us-extends-ban-on-american-commercial-flights-over-cuba-until-1900-gmt/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:35:03.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 미국이 쿠바에 대한 미 항공사의 상업 항공편 운항 금지 조치를 화요일 19시(그리니치 표준시, 이하 GMT), 즉 아바나 현지 시각으로 오후 3시까지 연장했습니다. 이는 미국이 쿠바에 공습을 가한 데 따른 조치입니다",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46762",
-      "titleOriginal": "BREAKING - Putin expressed 'solidarity' with Havana in call with Cuba's president: Kremlin",
-      "url": "https://insiderpaper.com/putin-expressed-solidarity-with-havana-in-call-with-cubas-president-kremlin/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:12:01.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 푸틴 대통령, 쿠바 대통령과의 통화에서 아바나에 '연대'를 표명: 크렘린",
-      "translated": true
-    },
-    {
-      "id": "insiderpaper:46761",
-      "titleOriginal": "BREAKING - Zelensky warns Russia planning massive attack before New Year ceasefire",
-      "url": "https://insiderpaper.com/zelensky-warns-russia-planning-massive-attack-before-new-year-ceasefire/",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:01:13.000Z",
-      "source": "Insider Paper",
-      "region": "속보",
-      "title": "속보 - 젤렌스키 대통령, 러시아가 새해 휴전 전에 대규모 공격을 계획하고 있다고 경고",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12945",
-      "titleOriginal": "Putin held a phone call with the Cuban president, the Kremlin reports. During the conversation, Putin gave a principled assessment of the U.S. action, which the Kremlin described as a violation of international law. https://caribbean.liveua",
-      "url": "https://caribbean.liveuamap.com/en/2026/29-december-14-putin-held-a-phone-call-with-the-cuban-president",
-      "lang": "en",
-      "publishedAt": "2026-12-29T14:58:59.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "크렘린은 푸틴 대통령이 쿠바 대통령과 전화 통화를 했다고 전했습니다. 통화에서 푸틴 대통령은 미국의 조치에 대해 원칙적인 평가를 내렸으며, 크렘린은 이를 국제법 위반이라고 규정했습니다. https://caribbean.liveua",
-      "translated": true
-    },
-    {
-      "id": "liveuamap:12944",
-      "titleOriginal": "The U.S. and Cuba are in contact over an \"orderly departure\" of American embassy staff from Havana, if one is required, Assistant Secretary of State Dylan Johnson says. https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-",
-      "url": "https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-are-in-contact-over-an-orderly",
-      "lang": "en",
-      "publishedAt": "2026-12-29T14:48:24.000Z",
-      "source": "Liveuamap",
-      "region": "분쟁",
-      "title": "미국 국무부의 딜런 존슨 차관보는 미국과 쿠바가 필요 시 아바나 주재 미국 대사관 직원들의 '질서 있는 철수'에 대해 논의하고 있다고 밝혔습니다. https://caribbean.liveuamap.com/en/2026/29-december-11-the-us-and-cuba-",
       "translated": true
     }
   ]
